@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fbf8f1" id="themeColorMeta" />
+    <meta name="description"
+        content="Read Demon's Diary (魔天记 · Mo Tian Ji) in English and Burmese. A calm, offline-capable reader made for phones." />
+
+    <!-- Home-screen web app (iOS Safari & Chrome, Android) -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Demon's Diary" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="format-detection" content="telephone=no" />
+
+    <title>Demon's Diary Reader</title>
+    <link rel="icon" type="image/svg+xml" href="./icons/favicon.svg" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <link rel="manifest" href="./app-manifest.json" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..700&family=Noto+Serif+Myanmar:wght@400;600&family=Padauk:wght@400;700&display=swap" />
+    <!-- ?v= must match the reader-offline-vN number in sw.js; bump both on every release so a
+         fresh page never runs with a stale cached app.js/styles.css. -->
+    <link rel="stylesheet" href="./styles.css?v=1" />
+
+    <!-- Apply the saved theme before first paint to avoid a flash of the wrong colours. -->
+    <script>
+        (function () {
+            try {
+                var scope = location.pathname.split("/").filter(Boolean)[0] || "local";
+                var raw = localStorage.getItem("novel_reader_settings_" + scope + "_v2");
+                var s = raw ? JSON.parse(raw) : {};
+                var map = { "eink-warm": "sepia", "eink-contrast": "eink", "eink-night": "night" };
+                var t = map[s.theme] || s.theme || "system";
+                /* The previous reader's default "eink" looked like Paper (see app.js). */
+                if (s.theme === "eink" && !("fontFamily" in s)) t = "light";
+                if (t === "system" || ["light", "sepia", "eink", "dark", "night"].indexOf(t) < 0) {
+                    t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+                }
+                document.documentElement.setAttribute("data-theme", t);
+            } catch (_) { }
+        })();
+    </script>
+</head>
+
+<body>
+    <!-- Icon sprite (Lucide-style, 24px grid, 1.75 stroke) -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+        <symbol id="i-list" viewBox="0 0 24 24">
+            <path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01" />
+        </symbol>
+        <symbol id="i-x" viewBox="0 0 24 24">
+            <path d="M18 6 6 18M6 6l12 12" />
+        </symbol>
+        <symbol id="i-bookmark" viewBox="0 0 24 24">
+            <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+        </symbol>
+        <symbol id="i-chevron-left" viewBox="0 0 24 24">
+            <path d="m15 18-6-6 6-6" />
+        </symbol>
+        <symbol id="i-chevron-right" viewBox="0 0 24 24">
+            <path d="m9 18 6-6-6-6" />
+        </symbol>
+        <symbol id="i-play" viewBox="0 0 24 24">
+            <path d="M7 4.5v15l12-7.5z" />
+        </symbol>
+        <symbol id="i-pause" viewBox="0 0 24 24">
+            <path d="M8 5v14M16 5v14" />
+        </symbol>
+        <symbol id="i-search" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+        </symbol>
+        <symbol id="i-check" viewBox="0 0 24 24">
+            <path d="M20 6 9 17l-5-5" />
+        </symbol>
+        <symbol id="i-download" viewBox="0 0 24 24">
+            <path d="M12 4v11M7 10.5l5 5 5-5M5 20h14" />
+        </symbol>
+        <symbol id="i-minus" viewBox="0 0 24 24">
+            <path d="M5 12h14" />
+        </symbol>
+        <symbol id="i-plus" viewBox="0 0 24 24">
+            <path d="M5 12h14M12 5v14" />
+        </symbol>
+        <symbol id="i-languages" viewBox="0 0 24 24">
+            <path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6" />
+        </symbol>
+        <symbol id="i-share" viewBox="0 0 24 24">
+            <path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M16 6l-4-4-4 4M12 2v13" />
+        </symbol>
+        <symbol id="i-arrow-right" viewBox="0 0 24 24">
+            <path d="M5 12h14M13 6l6 6-6 6" />
+        </symbol>
+    </svg>
+
+    <a href="#chapterBody" class="skip-link">Skip to chapter text</a>
+
+    <!-- Hairline reading progress, visible while the bars are hidden -->
+    <div class="progress-line" aria-hidden="true"><span id="progressLineFill"></span></div>
+
+    <!-- ═══════════ TOP BAR ═══════════ -->
+    <header class="topbar" id="topbar">
+        <button class="icon-btn" id="openLibraryBtn" type="button" aria-haspopup="dialog"
+            aria-controls="libraryDialog" aria-label="Contents" title="Contents">
+            <svg class="icon" aria-hidden="true"><use href="#i-list" /></svg>
+        </button>
+
+        <div class="topbar-title" aria-hidden="true">
+            <span class="topbar-eyebrow" id="topbarEyebrow">Demon's Diary</span>
+            <span class="topbar-name" id="topbarName">魔天记</span>
+        </div>
+
+        <button class="icon-btn bookmark-toggle" id="bookmarkBtn" type="button" aria-pressed="false"
+            aria-label="Bookmark this chapter" title="Bookmark this chapter">
+            <svg class="icon" aria-hidden="true"><use href="#i-bookmark" /></svg>
+        </button>
+        <button class="icon-btn text-btn" id="openSettingsBtn" type="button" aria-haspopup="dialog"
+            aria-controls="settingsDialog" aria-label="Reading settings" title="Reading settings">
+            <span class="aa" aria-hidden="true">A<span>a</span></span>
+        </button>
+    </header>
+
+    <!-- ═══════════ READING SURFACE ═══════════ -->
+    <main class="reader" id="reader">
+        <article class="chapter" id="chapter" aria-labelledby="chapterTitle">
+            <header class="chapter-head" id="chapterHead">
+                <p class="chapter-eyebrow" id="chapterEyebrow"></p>
+                <h1 class="chapter-title" id="chapterTitle">Demon's Diary</h1>
+                <p class="chapter-sub" id="chapterSub" lang="zh">魔天记</p>
+                <div class="chapter-ornament" aria-hidden="true"></div>
+            </header>
+
+            <div class="chapter-body" id="chapterBody" tabindex="-1">
+                <div class="skeleton" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <p class="sr-only" role="status">Loading…</p>
+            </div>
+
+            <footer class="chapter-end" id="chapterEnd" hidden></footer>
+        </article>
+    </main>
+
+    <!-- ═══════════ BOTTOM BAR ═══════════ -->
+    <nav class="bottombar" id="bottombar" aria-label="Chapter navigation">
+        <button class="icon-btn" id="prevBtn" type="button" aria-label="Previous chapter" title="Previous chapter">
+            <svg class="icon" aria-hidden="true"><use href="#i-chevron-left" /></svg>
+        </button>
+
+        <div class="scrubber">
+            <input class="scrubber-range" id="scrubber" type="range" min="0" max="1000" step="1" value="0"
+                aria-label="Position in chapter" aria-valuetext="0%" />
+            <div class="scrubber-meta" aria-hidden="true">
+                <span id="chapterPercent">0%</span>
+                <span id="chapterPosition"></span>
+            </div>
+        </div>
+
+        <button class="icon-btn" id="autoScrollBtn" type="button" aria-pressed="false" aria-label="Start auto-scroll"
+            title="Start auto-scroll">
+            <svg class="icon icon-play" aria-hidden="true"><use href="#i-play" /></svg>
+            <svg class="icon icon-pause" aria-hidden="true"><use href="#i-pause" /></svg>
+        </button>
+        <button class="icon-btn" id="nextBtn" type="button" aria-label="Next chapter" title="Next chapter">
+            <svg class="icon" aria-hidden="true"><use href="#i-chevron-right" /></svg>
+        </button>
+    </nav>
+
+    <!-- Auto-scroll pill (shown while auto-scroll runs) -->
+    <div class="autoscroll-pill" id="autoScrollPill" role="group" aria-label="Auto-scroll" hidden>
+        <button class="pill-btn" id="autoSlowerBtn" type="button" aria-label="Scroll slower">
+            <svg class="icon" aria-hidden="true"><use href="#i-minus" /></svg>
+        </button>
+        <button class="pill-btn pill-main" id="autoPauseBtn" type="button" aria-label="Pause auto-scroll">
+            <svg class="icon" aria-hidden="true"><use href="#i-pause" /></svg>
+            <span id="autoSpeedPill">32</span>
+        </button>
+        <button class="pill-btn" id="autoFasterBtn" type="button" aria-label="Scroll faster">
+            <svg class="icon" aria-hidden="true"><use href="#i-plus" /></svg>
+        </button>
+    </div>
+
+    <!-- ═══════════ LIBRARY (contents) ═══════════ -->
+    <dialog class="sheet library-sheet" id="libraryDialog" aria-labelledby="libraryTitle">
+        <div class="sheet-panel">
+            <div class="sheet-grabber" aria-hidden="true"></div>
+            <header class="library-head">
+                <div class="seal" aria-hidden="true">魔天</div>
+                <div class="library-brand">
+                    <h2 id="libraryTitle">Demon's Diary</h2>
+                    <p class="library-byline">Wang Yu · <span lang="zh">忘语</span></p>
+                </div>
+                <button class="icon-btn" id="closeLibraryBtn" type="button" aria-label="Close contents" autofocus>
+                    <svg class="icon" aria-hidden="true"><use href="#i-x" /></svg>
+                </button>
+            </header>
+
+            <div class="library-stats" id="libraryStats">
+                <div class="stats-line">
+                    <span><strong id="statRead">0</strong> of <span id="statTotal">0</span> read</span>
+                    <span class="stats-muted" id="statReading"></span>
+                </div>
+                <div class="stats-bar" aria-hidden="true"><span id="statBar"></span></div>
+            </div>
+
+            <fieldset class="segmented" id="libraryLanguage">
+                <legend class="sr-only">Language</legend>
+            </fieldset>
+
+            <label class="search-field">
+                <svg class="icon" aria-hidden="true"><use href="#i-search" /></svg>
+                <span class="sr-only">Search chapters</span>
+                <input id="searchInput" type="search" placeholder="Search title or chapter number" autocomplete="off"
+                    autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="search" />
+            </label>
+
+            <div class="chips" id="filterChips" role="group" aria-label="Show chapters"></div>
+
+            <div class="library-scroll" id="libraryScroll">
+                <ol class="chapter-list" id="chapterList" aria-label="Chapters"></ol>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- ═══════════ SETTINGS ═══════════ -->
+    <dialog class="sheet settings-sheet" id="settingsDialog" aria-labelledby="settingsTitle">
+        <div class="sheet-panel">
+            <div class="sheet-grabber" aria-hidden="true"></div>
+            <header class="settings-head">
+                <h2 id="settingsTitle">Reading settings</h2>
+                <button class="icon-btn" id="closeSettingsBtn" type="button" aria-label="Close settings" autofocus>
+                    <svg class="icon" aria-hidden="true"><use href="#i-x" /></svg>
+                </button>
+            </header>
+
+            <div class="settings-scroll">
+                <!-- Theme -->
+                <div class="setting" role="radiogroup" aria-labelledby="themeLabel">
+                    <span class="setting-label" id="themeLabel">Theme</span>
+                    <div class="swatches" id="themeSwatches">
+                        <label class="swatch" data-swatch="system">
+                            <input type="radio" name="theme" value="system" />
+                            <span class="swatch-dot" aria-hidden="true"></span>
+                            <span class="swatch-name">Auto</span>
+                        </label>
+                        <label class="swatch" data-swatch="light">
+                            <input type="radio" name="theme" value="light" />
+                            <span class="swatch-dot" aria-hidden="true"></span>
+                            <span class="swatch-name">Paper</span>
+                        </label>
+                        <label class="swatch" data-swatch="sepia">
+                            <input type="radio" name="theme" value="sepia" />
+                            <span class="swatch-dot" aria-hidden="true"></span>
+                            <span class="swatch-name">Sepia</span>
+                        </label>
+                        <label class="swatch" data-swatch="eink">
+                            <input type="radio" name="theme" value="eink" />
+                            <span class="swatch-dot" aria-hidden="true"></span>
+                            <span class="swatch-name">E‑Ink</span>
+                        </label>
+                        <label class="swatch" data-swatch="dark">
+                            <input type="radio" name="theme" value="dark" />
+                            <span class="swatch-dot" aria-hidden="true"></span>
+                            <span class="swatch-name">Dusk</span>
+                        </label>
+                        <label class="swatch" data-swatch="night">
+                            <input type="radio" name="theme" value="night" />
+                            <span class="swatch-dot" aria-hidden="true"></span>
+                            <span class="swatch-name">Night</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Text size -->
+                <div class="setting setting-row">
+                    <span class="setting-label" id="fontSizeLabel">Text size</span>
+                    <div class="stepper" role="group" aria-labelledby="fontSizeLabel">
+                        <button class="stepper-btn" id="fontSmallerBtn" type="button" aria-label="Smaller text">
+                            <span class="a-small" aria-hidden="true">A</span>
+                        </button>
+                        <output class="stepper-value" id="fontSizeValue" aria-live="polite">20</output>
+                        <button class="stepper-btn" id="fontLargerBtn" type="button" aria-label="Larger text">
+                            <span class="a-large" aria-hidden="true">A</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Typeface -->
+                <div class="setting setting-row">
+                    <span class="setting-label" id="typefaceLabel">Typeface</span>
+                    <div class="segmented segmented-inline segmented-fixed" role="radiogroup"
+                        aria-labelledby="typefaceLabel">
+                        <input type="radio" name="fontFamily" id="ffSerif" value="serif" />
+                        <label for="ffSerif" class="ff-serif">Serif</label>
+                        <input type="radio" name="fontFamily" id="ffSans" value="sans" />
+                        <label for="ffSans" class="ff-sans">Sans</label>
+                    </div>
+                </div>
+
+                <!-- Line spacing -->
+                <div class="setting setting-row">
+                    <span class="setting-label" id="spacingLabel">Line spacing</span>
+                    <div class="segmented segmented-inline segmented-fixed spacing-options" role="radiogroup"
+                        aria-labelledby="spacingLabel">
+                        <input type="radio" name="lineHeight" id="lh1" value="1.5" />
+                        <label for="lh1"><span class="lh-glyph lh-1" aria-hidden="true"></span><span
+                                class="sr-only">Compact</span></label>
+                        <input type="radio" name="lineHeight" id="lh2" value="1.7" />
+                        <label for="lh2"><span class="lh-glyph lh-2" aria-hidden="true"></span><span
+                                class="sr-only">Normal</span></label>
+                        <input type="radio" name="lineHeight" id="lh3" value="1.9" />
+                        <label for="lh3"><span class="lh-glyph lh-3" aria-hidden="true"></span><span
+                                class="sr-only">Relaxed</span></label>
+                        <input type="radio" name="lineHeight" id="lh4" value="2.1" />
+                        <label for="lh4"><span class="lh-glyph lh-4" aria-hidden="true"></span><span
+                                class="sr-only">Loose</span></label>
+                    </div>
+                </div>
+
+                <!-- Justify -->
+                <div class="setting setting-row">
+                    <label class="setting-label" for="justifyToggle">Justify text</label>
+                    <input class="switch" id="justifyToggle" type="checkbox" role="switch" />
+                </div>
+
+                <!-- Page width (wide screens only) -->
+                <div class="setting setting-wide">
+                    <label class="setting-label" for="widthRange">Page width <span class="setting-value"
+                            id="widthValue"></span></label>
+                    <input class="range" id="widthRange" type="range" min="520" max="1000" step="20" />
+                </div>
+
+                <!-- Language -->
+                <div class="setting setting-row" id="languageSetting">
+                    <span class="setting-label" id="chapterLanguageLabel">Language</span>
+                    <div class="segmented segmented-inline segmented-fixed" id="chapterLanguage" role="radiogroup"
+                        aria-labelledby="chapterLanguageLabel"></div>
+                </div>
+
+                <!-- Auto-scroll -->
+                <div class="setting setting-row">
+                    <span class="setting-label" id="speedLabel">Auto-scroll speed</span>
+                    <div class="stepper stepper-compact" role="group" aria-labelledby="speedLabel">
+                        <button class="stepper-btn" id="speedDownBtn" type="button" aria-label="Slower">
+                            <svg class="icon" aria-hidden="true"><use href="#i-minus" /></svg>
+                        </button>
+                        <output class="stepper-value" id="speedValue">32</output>
+                        <button class="stepper-btn" id="speedUpBtn" type="button" aria-label="Faster">
+                            <svg class="icon" aria-hidden="true"><use href="#i-plus" /></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Offline -->
+                <div class="setting setting-card">
+                    <div class="card-text">
+                        <span class="setting-label">Offline reading</span>
+                        <p class="setting-note" id="offlineStatus">Checking…</p>
+                    </div>
+                    <button class="btn" id="offlineBtn" type="button">
+                        <svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>
+                        <span id="offlineBtnLabel">Download</span>
+                    </button>
+                </div>
+
+                <!-- Install -->
+                <div class="setting setting-card" id="installCard" hidden>
+                    <div class="card-text">
+                        <span class="setting-label">Add to Home Screen</span>
+                        <p class="setting-note" id="installNote">Open it like an app, full screen, even offline.</p>
+                    </div>
+                    <button class="btn" id="installBtn" type="button" hidden>Install</button>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Toast (download progress & short messages) -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+        <div class="toast-row">
+            <span class="toast-label" id="toastLabel"></span>
+            <button class="icon-btn toast-close" id="toastClose" type="button" aria-label="Dismiss">
+                <svg class="icon" aria-hidden="true"><use href="#i-x" /></svg>
+            </button>
+        </div>
+        <div class="toast-bar" id="toastBarWrap"><span id="toastBar"></span></div>
+        <p class="toast-detail" id="toastDetail"></p>
+    </div>
+
+    <!-- Vendored libs (pinned + SRI) -->
+    <script src="./vendor/marked.min.js"
+        integrity="sha384-/TQbtLCAerC3jgaim+N78RZSDYV7ryeoBCVqTuzRrFec2akfBkHS7ACQ3PQhvMVi"
+        crossorigin="anonymous"></script>
+    <script src="./vendor/purify.min.js"
+        integrity="sha384-XQqX/4yiUGu+oyr87jvWzRuqBUK/adrY0DunhL+tID9m/9dwSpV8h9Fk/Sg6ifVQ"
+        crossorigin="anonymous"></script>
+    <script src="./app.js?v=1"></script>
+</body>
+
+</html>
