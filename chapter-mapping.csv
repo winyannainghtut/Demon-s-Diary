@@ -29,7 +29,7 @@ url_number,title_number,chapter_title,source_url,validation_status,file
 28,28,Chapter 28 - Sect Chores,https://wuxiadreams.com/novel/demon-s-diary/chapter-28,ok,chapter-0028.md
 29,29,Chapter 29 - Spirit Farms,https://wuxiadreams.com/novel/demon-s-diary/chapter-29,ok,chapter-0029.md
 30,30,Chapter 30 - First success of training,https://wuxiadreams.com/novel/demon-s-diary/chapter-30,ok,chapter-0030.md
-31,31,Chapter 31 - Small Competition,https://wuxiadreams.com/novel/demon-s-diary/chapter-31,error,chapter-0031.md
+31,31,Chapter 31 - Small Competition,https://wuxiadreams.com/novel/demon-s-diary/chapter-31,warn,chapter-0031.md
 32,32,Chapter 32 - Evaluation,https://wuxiadreams.com/novel/demon-s-diary/chapter-32,ok,chapter-0032.md
 33,33,Chapter 33 - The Three-Star Shield,https://wuxiadreams.com/novel/demon-s-diary/chapter-33,ok,chapter-0033.md
 34,34,Chapter 34 - Grey Market,https://wuxiadreams.com/novel/demon-s-diary/chapter-34,ok,chapter-0034.md
@@ -51,7 +51,7 @@ url_number,title_number,chapter_title,source_url,validation_status,file
 50,50,Chapter 50 - Mechanical Plating,https://wuxiadreams.com/novel/demon-s-diary/chapter-50,ok,chapter-0050.md
 51,51,Chapter 51 - Victory,https://wuxiadreams.com/novel/demon-s-diary/chapter-51,ok,chapter-0051.md
 52,52,Chapter 52 Sudden Change,https://wuxiadreams.com/novel/demon-s-diary/chapter-52,ok,chapter-0052.md
-53,53,Chapter 53 - Spirit Scarlet Serpent Dragon,https://wuxiadreams.com/novel/demon-s-diary/chapter-53,error,chapter-0053.md
+53,53,Chapter 53 - Spirit Scarlet Serpent Dragon,https://wuxiadreams.com/novel/demon-s-diary/chapter-53,warn,chapter-0053.md
 54,54,Chapter 54 - Spirit Communication Technique,https://wuxiadreams.com/novel/demon-s-diary/chapter-54,ok,chapter-0054.md
 55,55,Chapter 55 - Glyph Crossbow and Shooting Sun Arrows,https://wuxiadreams.com/novel/demon-s-diary/chapter-55,ok,chapter-0055.md
 56,56,Chapter 56 - Elder Ghost,https://wuxiadreams.com/novel/demon-s-diary/chapter-56,ok,chapter-0056.md
@@ -151,7 +151,7 @@ url_number,title_number,chapter_title,source_url,validation_status,file
 150,150,Chapter 150 - Ranking,https://wuxiadreams.com/novel/demon-s-diary/chapter-150,ok,chapter-0150.md
 151,151,Chapter 151 - Reward,https://wuxiadreams.com/novel/demon-s-diary/chapter-151,ok,chapter-0151.md
 152,152,Chapter 152 - Wall of Shadows and Nihou,https://wuxiadreams.com/novel/demon-s-diary/chapter-152,ok,chapter-0152.md
-153,153,Book 2- Chapter 153: Pure Aura Qi,https://wuxiadreams.com/novel/demon-s-diary/chapter-153,error,chapter-0153.md
+153,153,Book 2- Chapter 153: Pure Aura Qi,https://wuxiadreams.com/novel/demon-s-diary/chapter-153,warn,chapter-0153.md
 154,154,Chapter 154 - Demonic Heart Method,https://wuxiadreams.com/novel/demon-s-diary/chapter-154,ok,chapter-0154.md
 155,155,Chapter 155 - Dragon Scale Armor,https://wuxiadreams.com/novel/demon-s-diary/chapter-155,ok,chapter-0155.md
 156,156,Chapter 156 - Marriage,https://wuxiadreams.com/novel/demon-s-diary/chapter-156,ok,chapter-0156.md
@@ -183,7 +183,7 @@ url_number,title_number,chapter_title,source_url,validation_status,file
 182,182,Chapter 182 - Prison Breakout,https://wuxiadreams.com/novel/demon-s-diary/chapter-182,ok,chapter-0182.md
 183,183,Chapter 183 - Mister Sun,https://wuxiadreams.com/novel/demon-s-diary/chapter-183,ok,chapter-0183.md
 184,184,Chapter 184 - Gold Spirit Guests,https://wuxiadreams.com/novel/demon-s-diary/chapter-184,ok,chapter-0184.md
-185,185,Chapter 185 - Secret,https://wuxiadreams.com/novel/demon-s-diary/chapter-185,error,chapter-0185.md
+185,185,Chapter 185 - Secret,https://wuxiadreams.com/novel/demon-s-diary/chapter-185,warn,chapter-0185.md
 186,186,Chapter 186 - Qiu Longzhi,https://wuxiadreams.com/novel/demon-s-diary/chapter-186,ok,chapter-0186.md
 187,187,Chapter 187 - Xuan Zhi and Empress Dong,https://wuxiadreams.com/novel/demon-s-diary/chapter-187,ok,chapter-0187.md
 188,188,Chapter 188 Fan Baizi,https://wuxiadreams.com/novel/demon-s-diary/chapter-188,ok,chapter-0188.md
@@ -240,11 +240,11 @@ url_number,title_number,chapter_title,source_url,validation_status,file
 239,239,Chapter 239 - Complete Mastery of the Icicle Technique,https://wuxiadreams.com/novel/demon-s-diary/chapter-239,ok,chapter-0239.md
 240,240,Chapter 240 - Basic Mastery in Pill Refining,https://wuxiadreams.com/novel/demon-s-diary/chapter-240,ok,chapter-0240.md
 241,241,Chapter 241 - A New Journey,https://wuxiadreams.com/novel/demon-s-diary/chapter-241,ok,chapter-0241.md
-242,242,Chapter 242 - Demonic Ants,https://wuxiadreams.com/novel/demon-s-diary/chapter-242,error,chapter-0242.md
+242,242,Chapter 242 - Demonic Ants,https://wuxiadreams.com/novel/demon-s-diary/chapter-242,warn,chapter-0242.md
 243,243,Chapter 243: Return to the Sect,https://wuxiadreams.com/novel/demon-s-diary/chapter-243,ok,chapter-0243.md
 244,244,Chapter 244 - The Spirit Pool,https://wuxiadreams.com/novel/demon-s-diary/chapter-244,ok,chapter-0244.md
 245,245,Chapter 245 - Advancing to Spirit Master,https://wuxiadreams.com/novel/demon-s-diary/chapter-245,ok,chapter-0245.md
-246,246,Chapter 246 - Commotion,https://wuxiadreams.com/novel/demon-s-diary/chapter-246,error,chapter-0246.md
+246,246,Chapter 246 - Commotion,https://wuxiadreams.com/novel/demon-s-diary/chapter-246,warn,chapter-0246.md
 247,247,Chapter 247 - Precious Treasure,https://wuxiadreams.com/novel/demon-s-diary/chapter-247,ok,chapter-0247.md
 248,248,Chapter 248 - The Soul Eating Mace and the Skeleton,https://wuxiadreams.com/novel/demon-s-diary/chapter-248,ok,chapter-0248.md
 249,249,Chapter 249 - Ten Thousand Bones Demon,https://wuxiadreams.com/novel/demon-s-diary/chapter-249,ok,chapter-0249.md
@@ -263,7 +263,7 @@ url_number,title_number,chapter_title,source_url,validation_status,file
 262,262,Chapter 262 - Attack of the Sea Race,https://wuxiadreams.com/novel/demon-s-diary/chapter-262,ok,chapter-0262.md
 263,263,Chapter 263 - Initial Battle with the Sea Race,https://wuxiadreams.com/novel/demon-s-diary/chapter-263,ok,chapter-0263.md
 264,264,Chapter 264- Li Sha,https://wuxiadreams.com/novel/demon-s-diary/chapter-264,ok,chapter-0264.md
-265,265,Chapter 265 - The Crystal Level Spirit Master Steps In,https://wuxiadreams.com/novel/demon-s-diary/chapter-265,error,chapter-0265.md
+265,265,Chapter 265 - The Crystal Level Spirit Master Steps In,https://wuxiadreams.com/novel/demon-s-diary/chapter-265,warn,chapter-0265.md
 266,266,Chapter 266- Egg of the Sacred Beast,https://wuxiadreams.com/novel/demon-s-diary/chapter-266,ok,chapter-0266.md
 267,267,Chapter 267 - Reinforcements,https://wuxiadreams.com/novel/demon-s-diary/chapter-267,ok,chapter-0267.md
 268,268,Chapter 268 - Sneak Attack,https://wuxiadreams.com/novel/demon-s-diary/chapter-268,ok,chapter-0268.md
@@ -280,7 +280,7 @@ url_number,title_number,chapter_title,source_url,validation_status,file
 279,279,Chapter 279 - The Blue Ocean Great Art,https://wuxiadreams.com/novel/demon-s-diary/chapter-279,ok,chapter-0279.md
 280,280,Chapter 280 - A Fierce Battle,https://wuxiadreams.com/novel/demon-s-diary/chapter-280,warn,chapter-0280.md
 281,281,Chapter 281 - A Fierce Battle,https://wuxiadreams.com/novel/demon-s-diary/chapter-281,warn,chapter-0281.md
-282,282,Chapter 282,https://wuxiadreams.com/novel/demon-s-diary/chapter-282,error,chapter-0282.md
+282,282,Chapter 282,https://wuxiadreams.com/novel/demon-s-diary/chapter-282,warn,chapter-0282.md
 283,283,Chapter 283 - the Scarlet Dragon’s bones,https://wuxiadreams.com/novel/demon-s-diary/chapter-283,ok,chapter-0283.md
 284,284,Chapter 284 - Refining the Treasure,https://wuxiadreams.com/novel/demon-s-diary/chapter-284,ok,chapter-0284.md
 285,285,Chapter 285 - Golden Moon Sword,https://wuxiadreams.com/novel/demon-s-diary/chapter-285,ok,chapter-0285.md
@@ -289,14 +289,14 @@ url_number,title_number,chapter_title,source_url,validation_status,file
 288,288,Chapter 288,https://wuxiadreams.com/novel/demon-s-diary/chapter-288,warn,chapter-0288.md
 289,289,Chapter 289,https://wuxiadreams.com/novel/demon-s-diary/chapter-289,ok,chapter-0289.md
 290,290,Chapter 290,https://wuxiadreams.com/novel/demon-s-diary/chapter-290,warn,chapter-0290.md
-291,291,Chapter 291,https://wuxiadreams.com/novel/demon-s-diary/chapter-291,error,chapter-0291.md
+291,291,Chapter 291,https://wuxiadreams.com/novel/demon-s-diary/chapter-291,warn,chapter-0291.md
 292,292,Chapter 292,https://wuxiadreams.com/novel/demon-s-diary/chapter-292,warn,chapter-0292.md
 293,293,Chapter 293,https://wuxiadreams.com/novel/demon-s-diary/chapter-293,warn,chapter-0293.md
 294,294,Chapter 294,https://wuxiadreams.com/novel/demon-s-diary/chapter-294,warn,chapter-0294.md
 295,295,Chapter 295,https://wuxiadreams.com/novel/demon-s-diary/chapter-295,warn,chapter-0295.md
 296,296,Chapter 296,https://wuxiadreams.com/novel/demon-s-diary/chapter-296,warn,chapter-0296.md
 297,297,Chapter 297,https://wuxiadreams.com/novel/demon-s-diary/chapter-297,warn,chapter-0297.md
-298,298,Chapter 298,https://wuxiadreams.com/novel/demon-s-diary/chapter-298,error,chapter-0298.md
+298,298,Chapter 298,https://wuxiadreams.com/novel/demon-s-diary/chapter-298,warn,chapter-0298.md
 299,299,Chapter 299,https://wuxiadreams.com/novel/demon-s-diary/chapter-299,ok,chapter-0299.md
 300,300,Chapter 300,https://wuxiadreams.com/novel/demon-s-diary/chapter-300,warn,chapter-0300.md
 301,301,Chapter 301,https://wuxiadreams.com/novel/demon-s-diary/chapter-301,warn,chapter-0301.md
@@ -306,19 +306,19 @@ url_number,title_number,chapter_title,source_url,validation_status,file
 305,305,Chapter 305: Demon Calling Spell,https://wuxiadreams.com/novel/demon-s-diary/chapter-305,ok,chapter-0305.md
 306,306,Chapter 306: Snow Blowing Spell,https://wuxiadreams.com/novel/demon-s-diary/chapter-306,warn,chapter-0306.md
 307,307,Chapter 307: The Man in the Coffin,https://wuxiadreams.com/novel/demon-s-diary/chapter-307,warn,chapter-0307.md
-308,308,Chapter 308: The Suppressing Demon Tower,https://wuxiadreams.com/novel/demon-s-diary/chapter-308,error,chapter-0308.md
+308,308,Chapter 308: The Suppressing Demon Tower,https://wuxiadreams.com/novel/demon-s-diary/chapter-308,warn,chapter-0308.md
 309,309,Chapter 309: Entering the Tower,https://wuxiadreams.com/novel/demon-s-diary/chapter-309,ok,chapter-0309.md
 310,310,Chapter 310: Di Qiu Beast,https://wuxiadreams.com/novel/demon-s-diary/chapter-310,ok,chapter-0310.md
 311,311,Chapter 311: Big Wind Bird and Blood Tiger,https://wuxiadreams.com/novel/demon-s-diary/chapter-311,ok,chapter-0311.md
 312,312,Chapter 312: Slaughtering the Demonic Tiger,https://wuxiadreams.com/novel/demon-s-diary/chapter-312,warn,chapter-0312.md
 313,313,Chapter 313: The Seal,https://wuxiadreams.com/novel/demon-s-diary/chapter-313,ok,chapter-0313.md
-314,314,Chapter 314: Breaking the Seal and Setting the Bait,https://wuxiadreams.com/novel/demon-s-diary/chapter-314,error,chapter-0314.md
+314,314,Chapter 314: Breaking the Seal and Setting the Bait,https://wuxiadreams.com/novel/demon-s-diary/chapter-314,warn,chapter-0314.md
 315,315,Chapter 315: Black Liquid and White Flame,https://wuxiadreams.com/novel/demon-s-diary/chapter-315,warn,chapter-0315.md
 316,316,Chapter 316: Black Snake,https://wuxiadreams.com/novel/demon-s-diary/chapter-316,warn,chapter-0316.md
 317,317,Chapter 317: Sealing the Giant Foot,https://wuxiadreams.com/novel/demon-s-diary/chapter-317,warn,chapter-0317.md
 318,318,Chapter 318: The Seal and the Black Snake,https://wuxiadreams.com/novel/demon-s-diary/chapter-318,ok,chapter-0318.md
 319,319,Chapter 319: Another Drop of Heavy Water,https://wuxiadreams.com/novel/demon-s-diary/chapter-319,ok,chapter-0319.md
-320,320,Chapter 320: Out Came the Demonic Character,https://wuxiadreams.com/novel/demon-s-diary/chapter-320,error,chapter-0320.md
+320,320,Chapter 320: Out Came the Demonic Character,https://wuxiadreams.com/novel/demon-s-diary/chapter-320,warn,chapter-0320.md
 321,321,Chapter 321: The Demonic Eyes,https://wuxiadreams.com/novel/demon-s-diary/chapter-321,warn,chapter-0321.md
 322,322,Chapter 322: The Round Sky Stele,https://wuxiadreams.com/novel/demon-s-diary/chapter-322,ok,chapter-0322.md
 323,323,Chapter 323: The Comeback of the Round Sky Stele,https://wuxiadreams.com/novel/demon-s-diary/chapter-323,ok,chapter-0323.md
@@ -329,16 +329,16 @@ url_number,title_number,chapter_title,source_url,validation_status,file
 328,328,Chapter 328 The Choosing of the Six Sons,https://wuxiadreams.com/novel/demon-s-diary/chapter-328,ok,chapter-0328.md
 329,329,Chapter 329: The Morphing of the Demon,https://wuxiadreams.com/novel/demon-s-diary/chapter-329,ok,chapter-0329.md
 330,330,Chapter 330 Soul Lock,https://wuxiadreams.com/novel/demon-s-diary/chapter-330,ok,chapter-0330.md
-331,331,Chapter 331 Out on the Sea,https://wuxiadreams.com/novel/demon-s-diary/chapter-331,error,chapter-0331.md
-332,332,Chapter 332: The Black Demon Bird,https://wuxiadreams.com/novel/demon-s-diary/chapter-332,error,chapter-0332.md
-333,333,Chapter 333: The Valley South City,https://wuxiadreams.com/novel/demon-s-diary/chapter-333,error,chapter-0333.md
+331,331,Chapter 331 Out on the Sea,https://wuxiadreams.com/novel/demon-s-diary/chapter-331,warn,chapter-0331.md
+332,332,Chapter 332: The Black Demon Bird,https://wuxiadreams.com/novel/demon-s-diary/chapter-332,warn,chapter-0332.md
+333,333,Chapter 333: The Valley South City,https://wuxiadreams.com/novel/demon-s-diary/chapter-333,warn,chapter-0333.md
 334,334,Chapter 334: Black Blood,https://wuxiadreams.com/novel/demon-s-diary/chapter-334,ok,chapter-0334.md
 335,335,Chapter 335: A Windfall,https://wuxiadreams.com/novel/demon-s-diary/chapter-335,ok,chapter-0335.md
-336,336,Chapter 336: Speculation,https://wuxiadreams.com/novel/demon-s-diary/chapter-336,error,chapter-0336.md
-337,337,Chapter 337: Meng Ning,https://wuxiadreams.com/novel/demon-s-diary/chapter-337,error,chapter-0337.md
+336,336,Chapter 336: Speculation,https://wuxiadreams.com/novel/demon-s-diary/chapter-336,warn,chapter-0336.md
+337,337,Chapter 337: Meng Ning,https://wuxiadreams.com/novel/demon-s-diary/chapter-337,warn,chapter-0337.md
 338,338,Chapter 338: Yunchuan Token,https://wuxiadreams.com/novel/demon-s-diary/chapter-338,ok,chapter-0338.md
 339,339,Chapter 339: Ironfire Valley,https://wuxiadreams.com/novel/demon-s-diary/chapter-339,ok,chapter-0339.md
-340,340,Chapter 340: Five Spiritual Weapons,https://wuxiadreams.com/novel/demon-s-diary/chapter-340,error,chapter-0340.md
+340,340,Chapter 340: Five Spiritual Weapons,https://wuxiadreams.com/novel/demon-s-diary/chapter-340,warn,chapter-0340.md
 341,341,Chapter 341: Soul Lock and Tidal Shield,https://wuxiadreams.com/novel/demon-s-diary/chapter-341,ok,chapter-0341.md
 342,342,Chapter 342: Conflict,https://wuxiadreams.com/novel/demon-s-diary/chapter-342,ok,chapter-0342.md
 343,343,Chapter 343: Meeting Jia Lan again,https://wuxiadreams.com/novel/demon-s-diary/chapter-343,ok,chapter-0343.md
@@ -347,47 +347,47 @@ url_number,title_number,chapter_title,source_url,validation_status,file
 346,346,Chapter 346: Flying Sword Fusion,https://wuxiadreams.com/novel/demon-s-diary/chapter-346,ok,chapter-0346.md
 347,347,Chapter 347: Being Assaulted,https://wuxiadreams.com/novel/demon-s-diary/chapter-347,ok,chapter-0347.md
 348,348,Chapter 348: Red Glow,https://wuxiadreams.com/novel/demon-s-diary/chapter-348,ok,chapter-0348.md
-349,349,Chapter 349: Nine Skulls Shield,https://wuxiadreams.com/novel/demon-s-diary/chapter-349,error,chapter-0349.md
+349,349,Chapter 349: Nine Skulls Shield,https://wuxiadreams.com/novel/demon-s-diary/chapter-349,warn,chapter-0349.md
 350,350,Chapter 350: Mysterious Tail,https://wuxiadreams.com/novel/demon-s-diary/chapter-350,ok,chapter-0350.md
-351,351,Chapter 351: Secret Talk in the Wood,https://wuxiadreams.com/novel/demon-s-diary/chapter-351,error,chapter-0351.md
-352,352,Chapter 352: Escape Plan,https://wuxiadreams.com/novel/demon-s-diary/chapter-352,error,chapter-0352.md
+351,351,Chapter 351: Secret Talk in the Wood,https://wuxiadreams.com/novel/demon-s-diary/chapter-351,warn,chapter-0351.md
+352,352,Chapter 352: Escape Plan,https://wuxiadreams.com/novel/demon-s-diary/chapter-352,warn,chapter-0352.md
 353,353,Chapter 353: Mysterious Young Man,https://wuxiadreams.com/novel/demon-s-diary/chapter-353,ok,chapter-0353.md
 354,354,Chapter 354: Group Battle in the Ironfire Valley 1,https://wuxiadreams.com/novel/demon-s-diary/chapter-354,ok,chapter-0354.md
 355,355,Chapter 355: Group Battle in the Ironfire Valley 2,https://wuxiadreams.com/novel/demon-s-diary/chapter-355,ok,chapter-0355.md
-356,356,Chapter 356: Group Battle in the Ironfire Valley 3,https://wuxiadreams.com/novel/demon-s-diary/chapter-356,error,chapter-0356.md
+356,356,Chapter 356: Group Battle in the Ironfire Valley 3,https://wuxiadreams.com/novel/demon-s-diary/chapter-356,warn,chapter-0356.md
 357,357,Chapter 357: Group Battle in the Ironfire Valley 4,https://wuxiadreams.com/novel/demon-s-diary/chapter-357,ok,chapter-0357.md
-358,358,Chapter 358: Being Intercepted,https://wuxiadreams.com/novel/demon-s-diary/chapter-358,error,chapter-0358.md
-359,359,Chapter 359: Golden Fallen Sand,https://wuxiadreams.com/novel/demon-s-diary/chapter-359,error,chapter-0359.md
-360,360,Chapter 360: Counterattack,https://wuxiadreams.com/novel/demon-s-diary/chapter-360,error,chapter-0360.md
-361,361,Chapter 361: Blood Beast Crystal,https://wuxiadreams.com/novel/demon-s-diary/chapter-361,error,chapter-0361.md
-362,362,Chapter 362: Sudden Change,https://wuxiadreams.com/novel/demon-s-diary/chapter-362,error,chapter-0362.md
+358,358,Chapter 358: Being Intercepted,https://wuxiadreams.com/novel/demon-s-diary/chapter-358,warn,chapter-0358.md
+359,359,Chapter 359: Golden Fallen Sand,https://wuxiadreams.com/novel/demon-s-diary/chapter-359,warn,chapter-0359.md
+360,360,Chapter 360: Counterattack,https://wuxiadreams.com/novel/demon-s-diary/chapter-360,warn,chapter-0360.md
+361,361,Chapter 361: Blood Beast Crystal,https://wuxiadreams.com/novel/demon-s-diary/chapter-361,warn,chapter-0361.md
+362,362,Chapter 362: Sudden Change,https://wuxiadreams.com/novel/demon-s-diary/chapter-362,warn,chapter-0362.md
 363,363,Chapter 363: Another Sudden Change,https://wuxiadreams.com/novel/demon-s-diary/chapter-363,ok,chapter-0363.md
-364,364,Chapter 364: Essence Pearl,https://wuxiadreams.com/novel/demon-s-diary/chapter-364,error,chapter-0364.md
+364,364,Chapter 364: Essence Pearl,https://wuxiadreams.com/novel/demon-s-diary/chapter-364,warn,chapter-0364.md
 365,365,Chapter 365: An Escape,https://wuxiadreams.com/novel/demon-s-diary/chapter-365,ok,chapter-0365.md
 366,366,Chapter 366: Pursuit,https://wuxiadreams.com/novel/demon-s-diary/chapter-366,ok,chapter-0366.md
 367,367,Chapter 367: Earth Burrowing,https://wuxiadreams.com/novel/demon-s-diary/chapter-367,ok,chapter-0367.md
-368,368,Chapter 368: Fever Snake Venom,https://wuxiadreams.com/novel/demon-s-diary/chapter-368,error,chapter-0368.md
-369,369,Chapter 369: Detoxification,https://wuxiadreams.com/novel/demon-s-diary/chapter-369,error,chapter-0369.md
+368,368,Chapter 368: Fever Snake Venom,https://wuxiadreams.com/novel/demon-s-diary/chapter-368,warn,chapter-0368.md
+369,369,Chapter 369: Detoxification,https://wuxiadreams.com/novel/demon-s-diary/chapter-369,warn,chapter-0369.md
 370,370,Chapter 370: Strange Scene,https://wuxiadreams.com/novel/demon-s-diary/chapter-370,ok,chapter-0370.md
 371,371,Chapter 371: Siren King Appeared,https://wuxiadreams.com/novel/demon-s-diary/chapter-371,ok,chapter-0371.md
-372,372,Chapter 372: Call for Surrender,https://wuxiadreams.com/novel/demon-s-diary/chapter-372,error,chapter-0372.md
+372,372,Chapter 372: Call for Surrender,https://wuxiadreams.com/novel/demon-s-diary/chapter-372,warn,chapter-0372.md
 373,373,Chapter 373: The Disaster of the Crystallization Period Powerhouse,https://wuxiadreams.com/novel/demon-s-diary/chapter-373,ok,chapter-0373.md
 374,374,Chapter 374: Xuan Yin Needle,https://wuxiadreams.com/novel/demon-s-diary/chapter-374,ok,chapter-0374.md
 375,375,Chapter 375: An Ultimate Blow,https://wuxiadreams.com/novel/demon-s-diary/chapter-375,ok,chapter-0375.md
-376,376,Chapter 376: Hurting the Real Pellet State Powerhouse,https://wuxiadreams.com/novel/demon-s-diary/chapter-376,error,chapter-0376.md
+376,376,Chapter 376: Hurting the Real Pellet State Powerhouse,https://wuxiadreams.com/novel/demon-s-diary/chapter-376,warn,chapter-0376.md
 377,377,Chapter 377: Black Elixir,https://wuxiadreams.com/novel/demon-s-diary/chapter-377,ok,chapter-0377.md
-378,378,Chapter 378: Blood Spirit Silk,https://wuxiadreams.com/novel/demon-s-diary/chapter-378,error,chapter-0378.md
-379,379,Chapter 379: Underwater Palace,https://wuxiadreams.com/novel/demon-s-diary/chapter-379,error,chapter-0379.md
+378,378,Chapter 378: Blood Spirit Silk,https://wuxiadreams.com/novel/demon-s-diary/chapter-378,warn,chapter-0378.md
+379,379,Chapter 379: Underwater Palace,https://wuxiadreams.com/novel/demon-s-diary/chapter-379,warn,chapter-0379.md
 380,380,Chapter 380: Guard,https://wuxiadreams.com/novel/demon-s-diary/chapter-380,ok,chapter-0380.md
 381,381,Chapter 381: The Old Man in the Mine,https://wuxiadreams.com/novel/demon-s-diary/chapter-381,ok,chapter-0381.md
 382,382,Chapter 382: The Person in the Painting,https://wuxiadreams.com/novel/demon-s-diary/chapter-382,ok,chapter-0382.md
 383,383,Chapter 383: The Forces in the Cave,https://wuxiadreams.com/novel/demon-s-diary/chapter-383,ok,chapter-0383.md
-384,384,Chapter 384: A Young Stranger,https://wuxiadreams.com/novel/demon-s-diary/chapter-384,error,chapter-0384.md
+384,384,Chapter 384: A Young Stranger,https://wuxiadreams.com/novel/demon-s-diary/chapter-384,warn,chapter-0384.md
 385,385,Chapter 385: The City in the Mine Cave,https://wuxiadreams.com/novel/demon-s-diary/chapter-385,ok,chapter-0385.md
-386,386,Chapter 386: Bounty,https://wuxiadreams.com/novel/demon-s-diary/chapter-386,error,chapter-0386.md
+386,386,Chapter 386: Bounty,https://wuxiadreams.com/novel/demon-s-diary/chapter-386,warn,chapter-0386.md
 387,387,Chapter 387: Dispel the Toxic again,https://wuxiadreams.com/novel/demon-s-diary/chapter-387,ok,chapter-0387.md
 388,388,Chapter 388: Return to the Entrance,https://wuxiadreams.com/novel/demon-s-diary/chapter-388,ok,chapter-0388.md
-389,389,Chapter 389: Sand Armor,https://wuxiadreams.com/novel/demon-s-diary/chapter-389,error,chapter-0389.md
+389,389,Chapter 389: Sand Armor,https://wuxiadreams.com/novel/demon-s-diary/chapter-389,warn,chapter-0389.md
 390,390,Chapter 390: Two Forces,https://wuxiadreams.com/novel/demon-s-diary/chapter-390,ok,chapter-0390.md
 391,391,Chapter 391: Antidote,https://wuxiadreams.com/novel/demon-s-diary/chapter-391,ok,chapter-0391.md
 392,392,Chapter 392: Evil Beast,https://wuxiadreams.com/novel/demon-s-diary/chapter-392,ok,chapter-0392.md
@@ -395,23 +395,23 @@ url_number,title_number,chapter_title,source_url,validation_status,file
 394,394,Chapter 394: Evil Beast,https://wuxiadreams.com/novel/demon-s-diary/chapter-394,ok,chapter-0394.md
 395,395,Chapter 395: Being Surrounded,https://wuxiadreams.com/novel/demon-s-diary/chapter-395,ok,chapter-0395.md
 396,396,Chapter 396: Evil Beast Horde,https://wuxiadreams.com/novel/demon-s-diary/chapter-396,ok,chapter-0396.md
-397,397,Chapter 397: Xin Yuan,https://wuxiadreams.com/novel/demon-s-diary/chapter-397,error,chapter-0397.md
+397,397,Chapter 397: Xin Yuan,https://wuxiadreams.com/novel/demon-s-diary/chapter-397,warn,chapter-0397.md
 398,398,Chapter 398: Chaos Essence Refine Iron Rod,https://wuxiadreams.com/novel/demon-s-diary/chapter-398,ok,chapter-0398.md
-399,399,Chapter 399: Yan Luo,https://wuxiadreams.com/novel/demon-s-diary/chapter-399,error,chapter-0399.md
+399,399,Chapter 399: Yan Luo,https://wuxiadreams.com/novel/demon-s-diary/chapter-399,warn,chapter-0399.md
 400,400,Chapter 400: Battle Practice,https://wuxiadreams.com/novel/demon-s-diary/chapter-400,ok,chapter-0400.md
 401,401,Chapter 401: Recruit,https://wuxiadreams.com/novel/demon-s-diary/chapter-401,ok,chapter-0401.md
-402,402,Chapter 402: Nine Moons Mother Son Sword Array,https://wuxiadreams.com/novel/demon-s-diary/chapter-402,error,chapter-0402.md
+402,402,Chapter 402: Nine Moons Mother Son Sword Array,https://wuxiadreams.com/novel/demon-s-diary/chapter-402,warn,chapter-0402.md
 403,403,Chapter 403: Lan Xi,https://wuxiadreams.com/novel/demon-s-diary/chapter-403,ok,chapter-0403.md
 404,404,Chapter 404: Escape Route,https://wuxiadreams.com/novel/demon-s-diary/chapter-404,ok,chapter-0404.md
-405,405,Chapter 405: Crystal Mirror,https://wuxiadreams.com/novel/demon-s-diary/chapter-405,error,chapter-0405.md
+405,405,Chapter 405: Crystal Mirror,https://wuxiadreams.com/novel/demon-s-diary/chapter-405,warn,chapter-0405.md
 406,406,Chapter 406 : Gather and Unexpected Change,https://wuxiadreams.com/novel/demon-s-diary/chapter-406,ok,chapter-0406.md
-407,407,Chapter 407: Yan Luo's Death,https://wuxiadreams.com/novel/demon-s-diary/chapter-407,error,chapter-0407.md
+407,407,Chapter 407: Yan Luo's Death,https://wuxiadreams.com/novel/demon-s-diary/chapter-407,warn,chapter-0407.md
 408,408,Chapter 408: A War Occurred Again,https://wuxiadreams.com/novel/demon-s-diary/chapter-408,ok,chapter-0408.md
 409,409,Chapter 409: Feather,https://wuxiadreams.com/novel/demon-s-diary/chapter-409,ok,chapter-0409.md
 410,410,Chapter 410: The Battle of the Sea Creature Clan 1,https://wuxiadreams.com/novel/demon-s-diary/chapter-410,ok,chapter-0410.md
-411,411,Chapter 411: The Battle of the Sea Creature Clan 2,https://wuxiadreams.com/novel/demon-s-diary/chapter-411,error,chapter-0411.md
-412,412,Chapter 412: The Battle of the Sea Creature Clan 3,https://wuxiadreams.com/novel/demon-s-diary/chapter-412,error,chapter-0412.md
-413,413,Chapter 413: The Battle of the Sea Creature Clan (4),https://wuxiadreams.com/novel/demon-s-diary/chapter-413,error,chapter-0413.md
+411,411,Chapter 411: The Battle of the Sea Creature Clan 2,https://wuxiadreams.com/novel/demon-s-diary/chapter-411,warn,chapter-0411.md
+412,412,Chapter 412: The Battle of the Sea Creature Clan 3,https://wuxiadreams.com/novel/demon-s-diary/chapter-412,warn,chapter-0412.md
+413,413,Chapter 413: The Battle of the Sea Creature Clan (4),https://wuxiadreams.com/novel/demon-s-diary/chapter-413,warn,chapter-0413.md
 414,414,Chapter 414: The Battle of the Sea Creature Clan (5),https://wuxiadreams.com/novel/demon-s-diary/chapter-414,ok,chapter-0414.md
 415,415,Chapter 415: The Battle of the Sea Creature Clan 6,https://wuxiadreams.com/novel/demon-s-diary/chapter-415,ok,chapter-0415.md
 416,416,Chapter 416: The Battle of the Sea Creature Clan 7,https://wuxiadreams.com/novel/demon-s-diary/chapter-416,ok,chapter-0416.md
@@ -421,16 +421,16 @@ url_number,title_number,chapter_title,source_url,validation_status,file
 420,420,Chapter 420: The Battle of the Sea Creature Clan 11,https://wuxiadreams.com/novel/demon-s-diary/chapter-420,ok,chapter-0420.md
 421,421,Chapter 421: Joined Forces Temporarily,https://wuxiadreams.com/novel/demon-s-diary/chapter-421,ok,chapter-0421.md
 422,422,Chapter 422: Crystallization Period Evil Beast,https://wuxiadreams.com/novel/demon-s-diary/chapter-422,ok,chapter-0422.md
-423,423,Chapter 423: Stone Forest Altar,https://wuxiadreams.com/novel/demon-s-diary/chapter-423,error,chapter-0423.md
+423,423,Chapter 423: Stone Forest Altar,https://wuxiadreams.com/novel/demon-s-diary/chapter-423,warn,chapter-0423.md
 424,424,Chapter 424: Guili,https://wuxiadreams.com/novel/demon-s-diary/chapter-424,ok,chapter-0424.md
 425,425,Chapter 425: Joint Attack,https://wuxiadreams.com/novel/demon-s-diary/chapter-425,ok,chapter-0425.md
-426,426,Chapter 426: Putuo Flame,https://wuxiadreams.com/novel/demon-s-diary/chapter-426,error,chapter-0426.md
-427,427,Chapter 427: Troll Head,https://wuxiadreams.com/novel/demon-s-diary/chapter-427,error,chapter-0427.md
-428,428,Chapter 428: The Demonized Lan Xi,https://wuxiadreams.com/novel/demon-s-diary/chapter-428,error,chapter-0428.md
-429,429,Chapter 429: Being Controlled by Demonic Thoughts,https://wuxiadreams.com/novel/demon-s-diary/chapter-429,error,chapter-0429.md
-430,430,Chapter 430: Defeating Siren King,https://wuxiadreams.com/novel/demon-s-diary/chapter-430,error,chapter-0430.md
+426,426,Chapter 426: Putuo Flame,https://wuxiadreams.com/novel/demon-s-diary/chapter-426,warn,chapter-0426.md
+427,427,Chapter 427: Troll Head,https://wuxiadreams.com/novel/demon-s-diary/chapter-427,warn,chapter-0427.md
+428,428,Chapter 428: The Demonized Lan Xi,https://wuxiadreams.com/novel/demon-s-diary/chapter-428,warn,chapter-0428.md
+429,429,Chapter 429: Being Controlled by Demonic Thoughts,https://wuxiadreams.com/novel/demon-s-diary/chapter-429,warn,chapter-0429.md
+430,430,Chapter 430: Defeating Siren King,https://wuxiadreams.com/novel/demon-s-diary/chapter-430,warn,chapter-0430.md
 431,431,Chapter 431: Luo Hu,https://wuxiadreams.com/novel/demon-s-diary/chapter-431,ok,chapter-0431.md
-432,432,Chapter 432: Prison,https://wuxiadreams.com/novel/demon-s-diary/chapter-432,error,chapter-0432.md
+432,432,Chapter 432: Prison,https://wuxiadreams.com/novel/demon-s-diary/chapter-432,warn,chapter-0432.md
 433,433,Chapter 433: Illusive Demonic Pupil,https://wuxiadreams.com/novel/demon-s-diary/chapter-433,ok,chapter-0433.md
 434,434,Chapter 434: South Sea Region,https://wuxiadreams.com/novel/demon-s-diary/chapter-434,ok,chapter-0434.md
 435,435,Chapter 435: Qingyu Island,https://wuxiadreams.com/novel/demon-s-diary/chapter-435,ok,chapter-0435.md
@@ -443,74 +443,74 @@ url_number,title_number,chapter_title,source_url,validation_status,file
 442,442,Chapter 442: Detoxification and the Letter of Challenge,https://wuxiadreams.com/novel/demon-s-diary/chapter-442,ok,chapter-0442.md
 443,443,Chapter 443: Huang Zhen And Spiritual Materials,https://wuxiadreams.com/novel/demon-s-diary/chapter-443,ok,chapter-0443.md
 444,444,Chapter 444: Fighting Beast Group,https://wuxiadreams.com/novel/demon-s-diary/chapter-444,ok,chapter-0444.md
-445,445,Chapter 445: Battling the King Beast,https://wuxiadreams.com/novel/demon-s-diary/chapter-445,error,chapter-0445.md
-446,446,Chapter 446: Slayed the King Beast,https://wuxiadreams.com/novel/demon-s-diary/chapter-446,error,chapter-0446.md
+445,445,Chapter 445: Battling the King Beast,https://wuxiadreams.com/novel/demon-s-diary/chapter-445,warn,chapter-0445.md
+446,446,Chapter 446: Slayed the King Beast,https://wuxiadreams.com/novel/demon-s-diary/chapter-446,warn,chapter-0446.md
 447,447,Chapter 447: Detoxification,https://wuxiadreams.com/novel/demon-s-diary/chapter-447,ok,chapter-0447.md
 448,448,Chapter 448: Purple Night Temple and Golden Jade Alliance,https://wuxiadreams.com/novel/demon-s-diary/chapter-448,ok,chapter-0448.md
 449,449,Chapter 449: Selective Trial,https://wuxiadreams.com/novel/demon-s-diary/chapter-449,ok,chapter-0449.md
-450,450,Chapter 450: Qualified for the Gambling Fight,https://wuxiadreams.com/novel/demon-s-diary/chapter-450,error,chapter-0450.md
-451,451,Chapter 451: Second Heavy Water Drople,https://wuxiadreams.com/novel/demon-s-diary/chapter-451,error,chapter-0451.md
+450,450,Chapter 450: Qualified for the Gambling Fight,https://wuxiadreams.com/novel/demon-s-diary/chapter-450,warn,chapter-0450.md
+451,451,Chapter 451: Second Heavy Water Drople,https://wuxiadreams.com/novel/demon-s-diary/chapter-451,warn,chapter-0451.md
 452,452,Chapter 452: Valley of Fire,https://wuxiadreams.com/novel/demon-s-diary/chapter-452,ok,chapter-0452.md
 453,453,Chapter 453: Draw Lot,https://wuxiadreams.com/novel/demon-s-diary/chapter-453,ok,chapter-0453.md
-454,454,Chapter 454: Xin Yuan’s Mighty Strength,https://wuxiadreams.com/novel/demon-s-diary/chapter-454,error,chapter-0454.md
+454,454,Chapter 454: Xin Yuan’s Mighty Strength,https://wuxiadreams.com/novel/demon-s-diary/chapter-454,warn,chapter-0454.md
 455,455,Chapter 455: Jia Lan’s Battle,https://wuxiadreams.com/novel/demon-s-diary/chapter-455,ok,chapter-0455.md
-456,456,Chapter 456: Spirit Gathering Technique,https://wuxiadreams.com/novel/demon-s-diary/chapter-456,error,chapter-0456.md
+456,456,Chapter 456: Spirit Gathering Technique,https://wuxiadreams.com/novel/demon-s-diary/chapter-456,warn,chapter-0456.md
 457,457,Chapter 457: Warming Up,https://wuxiadreams.com/novel/demon-s-diary/chapter-457,ok,chapter-0457.md
-458,458,Chapter 458: The Second Round,https://wuxiadreams.com/novel/demon-s-diary/chapter-458,error,chapter-0458.md
+458,458,Chapter 458: The Second Round,https://wuxiadreams.com/novel/demon-s-diary/chapter-458,warn,chapter-0458.md
 459,459,Chapter 459: Blue Pythons Nine Turn Technique,https://wuxiadreams.com/novel/demon-s-diary/chapter-459,ok,chapter-0459.md
 460,460,Chapter 460: Third Round,https://wuxiadreams.com/novel/demon-s-diary/chapter-460,ok,chapter-0460.md
 461,461,Chapter 461: The Final Fight Part 1,https://wuxiadreams.com/novel/demon-s-diary/chapter-461,ok,chapter-0461.md
 462,462,Chapter 462: The Final Fight Part 2,https://wuxiadreams.com/novel/demon-s-diary/chapter-462,ok,chapter-0462.md
 463,463,Chapter 463: Yu Qing,https://wuxiadreams.com/novel/demon-s-diary/chapter-463,ok,chapter-0463.md
 464,464,Chapter 464: Four Great Ancient Sects,https://wuxiadreams.com/novel/demon-s-diary/chapter-464,ok,chapter-0464.md
-465,465,Chapter 465: Temple Panruo,https://wuxiadreams.com/novel/demon-s-diary/chapter-465,error,chapter-0465.md
+465,465,Chapter 465: Temple Panruo,https://wuxiadreams.com/novel/demon-s-diary/chapter-465,warn,chapter-0465.md
 466,466,Chapter 466: Thousands Spirit Mountain,https://wuxiadreams.com/novel/demon-s-diary/chapter-466,ok,chapter-0466.md
 467,467,Chapter 467: Emerald Cloud Peak,https://wuxiadreams.com/novel/demon-s-diary/chapter-467,ok,chapter-0467.md
 468,468,Chapter 468: Outer Disciple,https://wuxiadreams.com/novel/demon-s-diary/chapter-468,ok,chapter-0468.md
 469,469,Chapter 469: Void Spirit Tower,https://wuxiadreams.com/novel/demon-s-diary/chapter-469,ok,chapter-0469.md
-470,470,Chapter 470: Three Ways,https://wuxiadreams.com/novel/demon-s-diary/chapter-470,error,chapter-0470.md
-471,471,Chapter 471: Five Elements Hall,https://wuxiadreams.com/novel/demon-s-diary/chapter-471,error,chapter-0471.md
+470,470,Chapter 470: Three Ways,https://wuxiadreams.com/novel/demon-s-diary/chapter-470,warn,chapter-0470.md
+471,471,Chapter 471: Five Elements Hall,https://wuxiadreams.com/novel/demon-s-diary/chapter-471,warn,chapter-0471.md
 472,472,Chapter 472: Xuan Notice,https://wuxiadreams.com/novel/demon-s-diary/chapter-472,ok,chapter-0472.md
-473,473,Chapter 473: Test,https://wuxiadreams.com/novel/demon-s-diary/chapter-473,error,chapter-0473.md
+473,473,Chapter 473: Test,https://wuxiadreams.com/novel/demon-s-diary/chapter-473,warn,chapter-0473.md
 474,474,Chapter 474: Black Sun Mountain Range,https://wuxiadreams.com/novel/demon-s-diary/chapter-474,ok,chapter-0474.md
-475,475,Chapter 475: Snowclaw Spider,https://wuxiadreams.com/novel/demon-s-diary/chapter-475,error,chapter-0475.md
-476,476,Chapter 476: Armor Dragon Beast,https://wuxiadreams.com/novel/demon-s-diary/chapter-476,error,chapter-0476.md
+475,475,Chapter 475: Snowclaw Spider,https://wuxiadreams.com/novel/demon-s-diary/chapter-475,warn,chapter-0475.md
+476,476,Chapter 476: Armor Dragon Beast,https://wuxiadreams.com/novel/demon-s-diary/chapter-476,warn,chapter-0476.md
 477,477,Chapter 477: Tiancan Tongzi,https://wuxiadreams.com/novel/demon-s-diary/chapter-477,ok,chapter-0477.md
-478,478,Chapter 478: Fierce Battle in the Black Sun Mountain,https://wuxiadreams.com/novel/demon-s-diary/chapter-478,error,chapter-0478.md
-479,479,Chapter 479: Life And Death List,https://wuxiadreams.com/novel/demon-s-diary/chapter-479,error,chapter-0479.md
+478,478,Chapter 478: Fierce Battle in the Black Sun Mountain,https://wuxiadreams.com/novel/demon-s-diary/chapter-478,warn,chapter-0478.md
+479,479,Chapter 479: Life And Death List,https://wuxiadreams.com/novel/demon-s-diary/chapter-479,warn,chapter-0479.md
 480,480,Chapter 480: Wood Spirit Cave,https://wuxiadreams.com/novel/demon-s-diary/chapter-480,ok,chapter-0480.md
 481,481,Chapter 481: Long Yanfei,https://wuxiadreams.com/novel/demon-s-diary/chapter-481,ok,chapter-0481.md
 482,482,Chapter 482: Silver Spring Valley,https://wuxiadreams.com/novel/demon-s-diary/chapter-482,ok,chapter-0482.md
 483,483,Chapter 483: Suspicion,https://wuxiadreams.com/novel/demon-s-diary/chapter-483,ok,chapter-0483.md
 484,484,Chapter 484: The Secret of the Alien Race,https://wuxiadreams.com/novel/demon-s-diary/chapter-484,ok,chapter-0484.md
 485,485,Chapter 485: Small Flame World,https://wuxiadreams.com/novel/demon-s-diary/chapter-485,ok,chapter-0485.md
-486,486,Chapter 486: Fire Crow,https://wuxiadreams.com/novel/demon-s-diary/chapter-486,error,chapter-0486.md
-487,487,Chapter 487: Fire Spirit,https://wuxiadreams.com/novel/demon-s-diary/chapter-487,error,chapter-0487.md
-488,488,Chapter 488: Mutated Fire Spirit,https://wuxiadreams.com/novel/demon-s-diary/chapter-488,error,chapter-0488.md
-489,489,Chapter 489: Join Forces,https://wuxiadreams.com/novel/demon-s-diary/chapter-489,error,chapter-0489.md
-490,490,Chapter 490: Died in the Battle,https://wuxiadreams.com/novel/demon-s-diary/chapter-490,error,chapter-0490.md
-491,491,Chapter 491: Planning,https://wuxiadreams.com/novel/demon-s-diary/chapter-491,error,chapter-0491.md
+486,486,Chapter 486: Fire Crow,https://wuxiadreams.com/novel/demon-s-diary/chapter-486,warn,chapter-0486.md
+487,487,Chapter 487: Fire Spirit,https://wuxiadreams.com/novel/demon-s-diary/chapter-487,warn,chapter-0487.md
+488,488,Chapter 488: Mutated Fire Spirit,https://wuxiadreams.com/novel/demon-s-diary/chapter-488,warn,chapter-0488.md
+489,489,Chapter 489: Join Forces,https://wuxiadreams.com/novel/demon-s-diary/chapter-489,warn,chapter-0489.md
+490,490,Chapter 490: Died in the Battle,https://wuxiadreams.com/novel/demon-s-diary/chapter-490,warn,chapter-0490.md
+491,491,Chapter 491: Planning,https://wuxiadreams.com/novel/demon-s-diary/chapter-491,warn,chapter-0491.md
 492,492,Chapter 492: Three Tastes True Flame Cauldron,https://wuxiadreams.com/novel/demon-s-diary/chapter-492,ok,chapter-0492.md
 493,493,Chapter 493: Escape,https://wuxiadreams.com/novel/demon-s-diary/chapter-493,ok,chapter-0493.md
-494,494,Chapter 494: Abrupt Change,https://wuxiadreams.com/novel/demon-s-diary/chapter-494,error,chapter-0494.md
-495,495,Chapter 495: Giant Fire Spirit,https://wuxiadreams.com/novel/demon-s-diary/chapter-495,error,chapter-0495.md
+494,494,Chapter 494: Abrupt Change,https://wuxiadreams.com/novel/demon-s-diary/chapter-494,warn,chapter-0494.md
+495,495,Chapter 495: Giant Fire Spirit,https://wuxiadreams.com/novel/demon-s-diary/chapter-495,warn,chapter-0495.md
 496,496,Chapter 496: Return,https://wuxiadreams.com/novel/demon-s-diary/chapter-496,ok,chapter-0496.md
-497,497,Chapter 497: Sneak Attack,https://wuxiadreams.com/novel/demon-s-diary/chapter-497,error,chapter-0497.md
-498,498,Chapter 498: Fire Spirit King,https://wuxiadreams.com/novel/demon-s-diary/chapter-498,error,chapter-0498.md
-499,499,Chapter 499: Crystallization,https://wuxiadreams.com/novel/demon-s-diary/chapter-499,error,chapter-0499.md
-500,500,Chapter 500: Underground Treasure,https://wuxiadreams.com/novel/demon-s-diary/chapter-500,error,chapter-0500.md
-501,501,Chapter 501: Bone Scorpion Woke Up,https://wuxiadreams.com/novel/demon-s-diary/chapter-501,error,chapter-0501.md
+497,497,Chapter 497: Sneak Attack,https://wuxiadreams.com/novel/demon-s-diary/chapter-497,warn,chapter-0497.md
+498,498,Chapter 498: Fire Spirit King,https://wuxiadreams.com/novel/demon-s-diary/chapter-498,warn,chapter-0498.md
+499,499,Chapter 499: Crystallization,https://wuxiadreams.com/novel/demon-s-diary/chapter-499,warn,chapter-0499.md
+500,500,Chapter 500: Underground Treasure,https://wuxiadreams.com/novel/demon-s-diary/chapter-500,warn,chapter-0500.md
+501,501,Chapter 501: Bone Scorpion Woke Up,https://wuxiadreams.com/novel/demon-s-diary/chapter-501,warn,chapter-0501.md
 502,502,Chapter 502: The End of Trial,https://wuxiadreams.com/novel/demon-s-diary/chapter-502,ok,chapter-0502.md
-503,503,Chapter 503: Gain,https://wuxiadreams.com/novel/demon-s-diary/chapter-503,error,chapter-0503.md
-504,504,Chapter 504: Three Methods,https://wuxiadreams.com/novel/demon-s-diary/chapter-504,error,chapter-0504.md
+503,503,Chapter 503: Gain,https://wuxiadreams.com/novel/demon-s-diary/chapter-503,warn,chapter-0503.md
+504,504,Chapter 504: Three Methods,https://wuxiadreams.com/novel/demon-s-diary/chapter-504,warn,chapter-0504.md
 505,505,Chapter 505: Jin Yuhuan,https://wuxiadreams.com/novel/demon-s-diary/chapter-505,ok,chapter-0505.md
 506,506,Chapter 506: Sect Contract,https://wuxiadreams.com/novel/demon-s-diary/chapter-506,ok,chapter-0506.md
 507,507,Chapter 507: Revisiting the Market,https://wuxiadreams.com/novel/demon-s-diary/chapter-507,ok,chapter-0507.md
 508,508,Chapter 508: Cold Pool,https://wuxiadreams.com/novel/demon-s-diary/chapter-508,ok,chapter-0508.md
-509,509,Chapter 509: Sword Duel,https://wuxiadreams.com/novel/demon-s-diary/chapter-509,error,chapter-0509.md
-510,510,Chapter 510: White Insect Egg,https://wuxiadreams.com/novel/demon-s-diary/chapter-510,error,chapter-0510.md
-511,511,Chapter 511: Icesilk,https://wuxiadreams.com/novel/demon-s-diary/chapter-511,error,chapter-0511.md
-512,512,Chapter 512: Deep Into the Cool Pool,https://wuxiadreams.com/novel/demon-s-diary/chapter-512,error,chapter-0512.md
+509,509,Chapter 509: Sword Duel,https://wuxiadreams.com/novel/demon-s-diary/chapter-509,warn,chapter-0509.md
+510,510,Chapter 510: White Insect Egg,https://wuxiadreams.com/novel/demon-s-diary/chapter-510,warn,chapter-0510.md
+511,511,Chapter 511: Icesilk,https://wuxiadreams.com/novel/demon-s-diary/chapter-511,warn,chapter-0511.md
+512,512,Chapter 512: Deep Into the Cool Pool,https://wuxiadreams.com/novel/demon-s-diary/chapter-512,warn,chapter-0512.md
 513,513,Chapter 513: First Time Seeing Magical Grade Weapon,https://wuxiadreams.com/novel/demon-s-diary/chapter-513,ok,chapter-0513.md
 514,514,Chapter 514: Tai Yin Cave,https://wuxiadreams.com/novel/demon-s-diary/chapter-514,ok,chapter-0514.md
 515,515,Chapter 515: Demon Flying Skull’s Evolution,https://wuxiadreams.com/novel/demon-s-diary/chapter-515,ok,chapter-0515.md
@@ -518,12 +518,12 @@ url_number,title_number,chapter_title,source_url,validation_status,file
 517,517,Chapter 517: Cold Condensing Pill and Golden Yuan Pill,https://wuxiadreams.com/novel/demon-s-diary/chapter-517,ok,chapter-0517.md
 518,518,Chapter 518: Flawless Grade Elixir,https://wuxiadreams.com/novel/demon-s-diary/chapter-518,ok,chapter-0518.md
 519,519,Chapter 519: Fighting Lan Xi Again,https://wuxiadreams.com/novel/demon-s-diary/chapter-519,ok,chapter-0519.md
-520,520,Chapter 520: Training in Illusion,https://wuxiadreams.com/novel/demon-s-diary/chapter-520,error,chapter-0520.md
-521,521,Chapter 521: Strength Increased,https://wuxiadreams.com/novel/demon-s-diary/chapter-521,error,chapter-0521.md
+520,520,Chapter 520: Training in Illusion,https://wuxiadreams.com/novel/demon-s-diary/chapter-520,warn,chapter-0520.md
+521,521,Chapter 521: Strength Increased,https://wuxiadreams.com/novel/demon-s-diary/chapter-521,warn,chapter-0521.md
 522,522,Chapter 522: Selling Elixir,https://wuxiadreams.com/novel/demon-s-diary/chapter-522,ok,chapter-0522.md
 523,523,Chapter 523: Cangman Mountain,https://wuxiadreams.com/novel/demon-s-diary/chapter-523,ok,chapter-0523.md
 524,524,Chapter 524: Xu Family Fortress,https://wuxiadreams.com/novel/demon-s-diary/chapter-524,ok,chapter-0524.md
-525,525,Chapter 525: Green Face Ghos,https://wuxiadreams.com/novel/demon-s-diary/chapter-525,error,chapter-0525.md
+525,525,Chapter 525: Green Face Ghos,https://wuxiadreams.com/novel/demon-s-diary/chapter-525,warn,chapter-0525.md
 526,526,Chapter 526: Gan Lou Pearl,https://wuxiadreams.com/novel/demon-s-diary/chapter-526,ok,chapter-0526.md
 527,527,Chapter 527: Two Sword Techniques,https://wuxiadreams.com/novel/demon-s-diary/chapter-527,ok,chapter-0527.md
 528,528,Chapter 528: Changyang Market,https://wuxiadreams.com/novel/demon-s-diary/chapter-528,ok,chapter-0528.md
@@ -536,7 +536,7 @@ url_number,title_number,chapter_title,source_url,validation_status,file
 535,535,Chapter 535: Speculator,https://wuxiadreams.com/novel/demon-s-diary/chapter-535,ok,chapter-0535.md
 536,536,Chapter 536: Old Man Gao,https://wuxiadreams.com/novel/demon-s-diary/chapter-536,ok,chapter-0536.md
 537,537,Chapter 537: Green Condensing Fruit of Thousand Years of Maturity,https://wuxiadreams.com/novel/demon-s-diary/chapter-537,ok,chapter-0537.md
-538,538,Chapter 538: Six Elixir Patterns,https://wuxiadreams.com/novel/demon-s-diary/chapter-538,error,chapter-0538.md
+538,538,Chapter 538: Six Elixir Patterns,https://wuxiadreams.com/novel/demon-s-diary/chapter-538,warn,chapter-0538.md
 539,539,Chapter 539: The Big Auction,https://wuxiadreams.com/novel/demon-s-diary/chapter-539,ok,chapter-0539.md
 540,540,Chapter 540: Spirit Essence Powder,https://wuxiadreams.com/novel/demon-s-diary/chapter-540,ok,chapter-0540.md
 541,541,Chapter 541: Demon Mystic Sect and Ouyang Family,https://wuxiadreams.com/novel/demon-s-diary/chapter-541,ok,chapter-0541.md
@@ -547,238 +547,238 @@ url_number,title_number,chapter_title,source_url,validation_status,file
 546,546,Chapter 546: Divination and Fate,https://wuxiadreams.com/novel/demon-s-diary/chapter-546,ok,chapter-0546.md
 547,547,Chapter 547: Yin Yang Strong Demon,https://wuxiadreams.com/novel/demon-s-diary/chapter-547,ok,chapter-0547.md
 548,548,Chapter 548: Rescue from a Besiege,https://wuxiadreams.com/novel/demon-s-diary/chapter-548,ok,chapter-0548.md
-549,549,Chapter 549: The Young Man in Green Robe,https://wuxiadreams.com/novel/demon-s-diary/chapter-549,error,chapter-0549.md
-550,550,Chapter 550: Four Puppet Warriors,https://wuxiadreams.com/novel/demon-s-diary/chapter-550,error,chapter-0550.md
+549,549,Chapter 549: The Young Man in Green Robe,https://wuxiadreams.com/novel/demon-s-diary/chapter-549,warn,chapter-0549.md
+550,550,Chapter 550: Four Puppet Warriors,https://wuxiadreams.com/novel/demon-s-diary/chapter-550,warn,chapter-0550.md
 551,551,Chapter 551: Soul Leading Disc,https://wuxiadreams.com/novel/demon-s-diary/chapter-551,ok,chapter-0551.md
-552,552,Chapter 552: Body and Sword Fusion,https://wuxiadreams.com/novel/demon-s-diary/chapter-552,error,chapter-0552.md
-553,553,Chapter 553: Demonic Text Ancient Book,https://wuxiadreams.com/novel/demon-s-diary/chapter-553,error,chapter-0553.md
+552,552,Chapter 552: Body and Sword Fusion,https://wuxiadreams.com/novel/demon-s-diary/chapter-552,warn,chapter-0552.md
+553,553,Chapter 553: Demonic Text Ancient Book,https://wuxiadreams.com/novel/demon-s-diary/chapter-553,warn,chapter-0553.md
 554,554,Chapter 554: Ancient Mirror Fragmen,https://wuxiadreams.com/novel/demon-s-diary/chapter-554,ok,chapter-0554.md
 555,555,Chapter 555: Green Sky Illusory Palace,https://wuxiadreams.com/novel/demon-s-diary/chapter-555,ok,chapter-0555.md
 556,556,Chapter 556: Five Colors Stairs,https://wuxiadreams.com/novel/demon-s-diary/chapter-556,ok,chapter-0556.md
-557,557,Chapter 557: Showing Different Kinds of Magical Power,https://wuxiadreams.com/novel/demon-s-diary/chapter-557,error,chapter-0557.md
-558,558,Chapter 558: Magical Beast,https://wuxiadreams.com/novel/demon-s-diary/chapter-558,error,chapter-0558.md
-559,559,Chapter 559: Encounter by Chance,https://wuxiadreams.com/novel/demon-s-diary/chapter-559,error,chapter-0559.md
+557,557,Chapter 557: Showing Different Kinds of Magical Power,https://wuxiadreams.com/novel/demon-s-diary/chapter-557,warn,chapter-0557.md
+558,558,Chapter 558: Magical Beast,https://wuxiadreams.com/novel/demon-s-diary/chapter-558,warn,chapter-0558.md
+559,559,Chapter 559: Encounter by Chance,https://wuxiadreams.com/novel/demon-s-diary/chapter-559,warn,chapter-0559.md
 560,560,Chapter 560: Human Form Magical Beast,https://wuxiadreams.com/novel/demon-s-diary/chapter-560,ok,chapter-0560.md
 561,561,Chapter 561: Fierce Battle,https://wuxiadreams.com/novel/demon-s-diary/chapter-561,ok,chapter-0561.md
 562,562,Chapter 562: Three Powerhouses of the Real Pellet State,https://wuxiadreams.com/novel/demon-s-diary/chapter-562,ok,chapter-0562.md
 563,563,Chapter 563: Strange One-Horn Horse,https://wuxiadreams.com/novel/demon-s-diary/chapter-563,ok,chapter-0563.md
-564,564,Chapter 564: Joint Forces,https://wuxiadreams.com/novel/demon-s-diary/chapter-564,error,chapter-0564.md
-565,565,Chapter 565: Continuous Fierce Battles,https://wuxiadreams.com/novel/demon-s-diary/chapter-565,error,chapter-0565.md
-566,566,Chapter 566: The Strongest Phantom,https://wuxiadreams.com/novel/demon-s-diary/chapter-566,error,chapter-0566.md
-567,567,Chapter 567: Persistent Pursuit,https://wuxiadreams.com/novel/demon-s-diary/chapter-567,error,chapter-0567.md
+564,564,Chapter 564: Joint Forces,https://wuxiadreams.com/novel/demon-s-diary/chapter-564,warn,chapter-0564.md
+565,565,Chapter 565: Continuous Fierce Battles,https://wuxiadreams.com/novel/demon-s-diary/chapter-565,warn,chapter-0565.md
+566,566,Chapter 566: The Strongest Phantom,https://wuxiadreams.com/novel/demon-s-diary/chapter-566,warn,chapter-0566.md
+567,567,Chapter 567: Persistent Pursuit,https://wuxiadreams.com/novel/demon-s-diary/chapter-567,warn,chapter-0567.md
 568,568,Chapter 568: Jin Lieyang,https://wuxiadreams.com/novel/demon-s-diary/chapter-568,ok,chapter-0568.md
 569,569,Chapter 569: Liushen Cauldron,https://wuxiadreams.com/novel/demon-s-diary/chapter-569,ok,chapter-0569.md
 570,570,Chapter 570: The Venerable Kui Mu,https://wuxiadreams.com/novel/demon-s-diary/chapter-570,ok,chapter-0570.md
-571,571,Chapter 571: Challenge,https://wuxiadreams.com/novel/demon-s-diary/chapter-571,error,chapter-0571.md
-572,572,Chapter 572: Powerful Migh,https://wuxiadreams.com/novel/demon-s-diary/chapter-572,error,chapter-0572.md
-573,573,Chapter 573: The Magic Weapon Was Finally Done,https://wuxiadreams.com/novel/demon-s-diary/chapter-573,error,chapter-0573.md
+571,571,Chapter 571: Challenge,https://wuxiadreams.com/novel/demon-s-diary/chapter-571,warn,chapter-0571.md
+572,572,Chapter 572: Powerful Migh,https://wuxiadreams.com/novel/demon-s-diary/chapter-572,warn,chapter-0572.md
+573,573,Chapter 573: The Magic Weapon Was Finally Done,https://wuxiadreams.com/novel/demon-s-diary/chapter-573,warn,chapter-0573.md
 574,574,Chapter 574: The Demonized Body,https://wuxiadreams.com/novel/demon-s-diary/chapter-574,ok,chapter-0574.md
-575,575,Chapter 575: Desperate Fights in the Illusion,https://wuxiadreams.com/novel/demon-s-diary/chapter-575,error,chapter-0575.md
-576,576,Chapter 576: Killing Siren King,https://wuxiadreams.com/novel/demon-s-diary/chapter-576,error,chapter-0576.md
+575,575,Chapter 575: Desperate Fights in the Illusion,https://wuxiadreams.com/novel/demon-s-diary/chapter-575,warn,chapter-0575.md
+576,576,Chapter 576: Killing Siren King,https://wuxiadreams.com/novel/demon-s-diary/chapter-576,warn,chapter-0576.md
 577,577,Chapter 577: Major Competition,https://wuxiadreams.com/novel/demon-s-diary/chapter-577,ok,chapter-0577.md
-578,578,Chapter 578: Major Competition of the 8 Courtyards 1,https://wuxiadreams.com/novel/demon-s-diary/chapter-578,error,chapter-0578.md
-579,579,Chapter 579: Major Competition of the 8 Courtyards 2,https://wuxiadreams.com/novel/demon-s-diary/chapter-579,error,chapter-0579.md
+578,578,Chapter 578: Major Competition of the 8 Courtyards 1,https://wuxiadreams.com/novel/demon-s-diary/chapter-578,warn,chapter-0578.md
+579,579,Chapter 579: Major Competition of the 8 Courtyards 2,https://wuxiadreams.com/novel/demon-s-diary/chapter-579,warn,chapter-0579.md
 580,580,Chapter 580: Major Competition of the 8 Courtyards 3,https://wuxiadreams.com/novel/demon-s-diary/chapter-580,ok,chapter-0580.md
 581,581,Chapter 581: Major Competition of the 8 Courtyards 4,https://wuxiadreams.com/novel/demon-s-diary/chapter-581,ok,chapter-0581.md
 582,582,Chapter 582: Major Competition of the 8 Courtyards 5,https://wuxiadreams.com/novel/demon-s-diary/chapter-582,ok,chapter-0582.md
 583,583,Chapter 583: The Major Competition of the 8 Courtyards 6,https://wuxiadreams.com/novel/demon-s-diary/chapter-583,ok,chapter-0583.md
 584,584,Chapter 584: Major Competition of the 8 Courtyards 7,https://wuxiadreams.com/novel/demon-s-diary/chapter-584,ok,chapter-0584.md
-585,585,Chapter 585: Top 10 Ranking Battle 1,https://wuxiadreams.com/novel/demon-s-diary/chapter-585,error,chapter-0585.md
-586,586,Chapter 586: Top 10 Ranking Battle 2,https://wuxiadreams.com/novel/demon-s-diary/chapter-586,error,chapter-0586.md
+585,585,Chapter 585: Top 10 Ranking Battle 1,https://wuxiadreams.com/novel/demon-s-diary/chapter-585,warn,chapter-0585.md
+586,586,Chapter 586: Top 10 Ranking Battle 2,https://wuxiadreams.com/novel/demon-s-diary/chapter-586,warn,chapter-0586.md
 587,587,Chapter 587: Top 10 Ranking Battle 3,https://wuxiadreams.com/novel/demon-s-diary/chapter-587,ok,chapter-0587.md
-588,588,Chapter 588: Top 10 Ranking Battle 4,https://wuxiadreams.com/novel/demon-s-diary/chapter-588,error,chapter-0588.md
+588,588,Chapter 588: Top 10 Ranking Battle 4,https://wuxiadreams.com/novel/demon-s-diary/chapter-588,warn,chapter-0588.md
 589,589,Chapter 589: Top 10 Ranking Battle 5,https://wuxiadreams.com/novel/demon-s-diary/chapter-589,ok,chapter-0589.md
 590,590,Chapter 590: Top 10 Ranking Battle 6,https://wuxiadreams.com/novel/demon-s-diary/chapter-590,ok,chapter-0590.md
-591,591,Chapter 591: Rank 1 of the Outer Door,https://wuxiadreams.com/novel/demon-s-diary/chapter-591,error,chapter-0591.md
+591,591,Chapter 591: Rank 1 of the Outer Door,https://wuxiadreams.com/novel/demon-s-diary/chapter-591,warn,chapter-0591.md
 592,592,Chapter 592: The 8 Tentacles Cub Was Born,https://wuxiadreams.com/novel/demon-s-diary/chapter-592,ok,chapter-0592.md
 593,593,Chapter 593: Three Shadowy Mirages Technique,https://wuxiadreams.com/novel/demon-s-diary/chapter-593,ok,chapter-0593.md
 594,594,Chapter 594: Jade Pendan,https://wuxiadreams.com/novel/demon-s-diary/chapter-594,ok,chapter-0594.md
 595,595,Chapter 595: Bloodaxe Frenzy Demon,https://wuxiadreams.com/novel/demon-s-diary/chapter-595,ok,chapter-0595.md
 596,596,Chapter 596: Withered Bone Monk,https://wuxiadreams.com/novel/demon-s-diary/chapter-596,ok,chapter-0596.md
 597,597,Chapter 597: Void Spirit Tower,https://wuxiadreams.com/novel/demon-s-diary/chapter-597,ok,chapter-0597.md
-598,598,Chapter 598: Unimpeded Momentum,https://wuxiadreams.com/novel/demon-s-diary/chapter-598,error,chapter-0598.md
-599,599,Chapter 599: Liger,https://wuxiadreams.com/novel/demon-s-diary/chapter-599,error,chapter-0599.md
-600,600,Chapter 600: The 35th Floor,https://wuxiadreams.com/novel/demon-s-diary/chapter-600,error,chapter-0600.md
-601,601,Chapter 601: Fierce Battle with Liger Part 1,https://wuxiadreams.com/novel/demon-s-diary/chapter-601,error,chapter-0601.md
-602,602,Chapter 602: Fierce Battle with Liger Part 2,https://wuxiadreams.com/novel/demon-s-diary/chapter-602,error,chapter-0602.md
-603,603,Chapter 603: Fierce Battle with Liger Part 3,https://wuxiadreams.com/novel/demon-s-diary/chapter-603,error,chapter-0603.md
+598,598,Chapter 598: Unimpeded Momentum,https://wuxiadreams.com/novel/demon-s-diary/chapter-598,warn,chapter-0598.md
+599,599,Chapter 599: Liger,https://wuxiadreams.com/novel/demon-s-diary/chapter-599,warn,chapter-0599.md
+600,600,Chapter 600: The 35th Floor,https://wuxiadreams.com/novel/demon-s-diary/chapter-600,warn,chapter-0600.md
+601,601,Chapter 601: Fierce Battle with Liger Part 1,https://wuxiadreams.com/novel/demon-s-diary/chapter-601,warn,chapter-0601.md
+602,602,Chapter 602: Fierce Battle with Liger Part 2,https://wuxiadreams.com/novel/demon-s-diary/chapter-602,warn,chapter-0602.md
+603,603,Chapter 603: Fierce Battle with Liger Part 3,https://wuxiadreams.com/novel/demon-s-diary/chapter-603,warn,chapter-0603.md
 604,604,Chapter 604: Reward,https://wuxiadreams.com/novel/demon-s-diary/chapter-604,ok,chapter-0604.md
 605,605,Chapter 605: Fallen Serene Peak,https://wuxiadreams.com/novel/demon-s-diary/chapter-605,ok,chapter-0605.md
 606,606,Chapter 606: Sky Wind Cave,https://wuxiadreams.com/novel/demon-s-diary/chapter-606,ok,chapter-0606.md
 607,607,Chapter 607: Peng Demon Double Fury,https://wuxiadreams.com/novel/demon-s-diary/chapter-607,ok,chapter-0607.md
 608,608,Chapter 608: Seeing Luo Hu Again,https://wuxiadreams.com/novel/demon-s-diary/chapter-608,ok,chapter-0608.md
 609,609,Chapter 609: Daiyue Jade Boa,https://wuxiadreams.com/novel/demon-s-diary/chapter-609,ok,chapter-0609.md
-610,610,Chapter 610: Challenge,https://wuxiadreams.com/novel/demon-s-diary/chapter-610,error,chapter-0610.md
+610,610,Chapter 610: Challenge,https://wuxiadreams.com/novel/demon-s-diary/chapter-610,warn,chapter-0610.md
 611,611,Chapter 611: Tanguang Mountain,https://wuxiadreams.com/novel/demon-s-diary/chapter-611,ok,chapter-0611.md
-612,612,Chapter 612: Nine-Color Spirit Deer,https://wuxiadreams.com/novel/demon-s-diary/chapter-612,error,chapter-0612.md
-613,613,Chapter 613: The Battle of Xiao Wu,https://wuxiadreams.com/novel/demon-s-diary/chapter-613,error,chapter-0613.md
-614,614,Chapter 614: The Eyes Of Great Void,https://wuxiadreams.com/novel/demon-s-diary/chapter-614,error,chapter-0614.md
-615,615,Chapter 615: Evil Ghost Way,https://wuxiadreams.com/novel/demon-s-diary/chapter-615,error,chapter-0615.md
+612,612,Chapter 612: Nine-Color Spirit Deer,https://wuxiadreams.com/novel/demon-s-diary/chapter-612,warn,chapter-0612.md
+613,613,Chapter 613: The Battle of Xiao Wu,https://wuxiadreams.com/novel/demon-s-diary/chapter-613,warn,chapter-0613.md
+614,614,Chapter 614: The Eyes Of Great Void,https://wuxiadreams.com/novel/demon-s-diary/chapter-614,warn,chapter-0614.md
+615,615,Chapter 615: Evil Ghost Way,https://wuxiadreams.com/novel/demon-s-diary/chapter-615,warn,chapter-0615.md
 616,616,Chapter 616: Being Ambushed,https://wuxiadreams.com/novel/demon-s-diary/chapter-616,ok,chapter-0616.md
 617,617,Chapter 617: The Assault of an Evil Cultivator,https://wuxiadreams.com/novel/demon-s-diary/chapter-617,ok,chapter-0617.md
-618,618,Chapter 618: Black Phoenix Fairy,https://wuxiadreams.com/novel/demon-s-diary/chapter-618,error,chapter-0618.md
+618,618,Chapter 618: Black Phoenix Fairy,https://wuxiadreams.com/novel/demon-s-diary/chapter-618,warn,chapter-0618.md
 619,619,Chapter 619: Pegasus Grassland,https://wuxiadreams.com/novel/demon-s-diary/chapter-619,ok,chapter-0619.md
 620,620,Chapter 620: Spiritual Horse,https://wuxiadreams.com/novel/demon-s-diary/chapter-620,ok,chapter-0620.md
 621,621,Chapter 621: Amano Ancient City,https://wuxiadreams.com/novel/demon-s-diary/chapter-621,ok,chapter-0621.md
 622,622,Chapter 622: The Emergence of the Ancient Ruins,https://wuxiadreams.com/novel/demon-s-diary/chapter-622,ok,chapter-0622.md
-623,623,Chapter 623: Entering The Ruins,https://wuxiadreams.com/novel/demon-s-diary/chapter-623,error,chapter-0623.md
-624,624,Chapter 624: Altar and Seal,https://wuxiadreams.com/novel/demon-s-diary/chapter-624,error,chapter-0624.md
-625,625,Chapter 625: Fierce Battle,https://wuxiadreams.com/novel/demon-s-diary/chapter-625,error,chapter-0625.md
-626,626,Chapter 626: Fierce Battle with Black Phoenix Fairy,https://wuxiadreams.com/novel/demon-s-diary/chapter-626,error,chapter-0626.md
-627,627,Chapter 627: Fighting with Blood Emperor Again,https://wuxiadreams.com/novel/demon-s-diary/chapter-627,error,chapter-0627.md
-628,628,Chapter 628: Invisible Strike,https://wuxiadreams.com/novel/demon-s-diary/chapter-628,error,chapter-0628.md
-629,629,Chapter 629: Demonized Again,https://wuxiadreams.com/novel/demon-s-diary/chapter-629,error,chapter-0629.md
-630,630,Chapter 630: Kill,https://wuxiadreams.com/novel/demon-s-diary/chapter-630,error,chapter-0630.md
-631,631,Chapter 631: Dry Corpse,https://wuxiadreams.com/novel/demon-s-diary/chapter-631,error,chapter-0631.md
+623,623,Chapter 623: Entering The Ruins,https://wuxiadreams.com/novel/demon-s-diary/chapter-623,warn,chapter-0623.md
+624,624,Chapter 624: Altar and Seal,https://wuxiadreams.com/novel/demon-s-diary/chapter-624,warn,chapter-0624.md
+625,625,Chapter 625: Fierce Battle,https://wuxiadreams.com/novel/demon-s-diary/chapter-625,warn,chapter-0625.md
+626,626,Chapter 626: Fierce Battle with Black Phoenix Fairy,https://wuxiadreams.com/novel/demon-s-diary/chapter-626,warn,chapter-0626.md
+627,627,Chapter 627: Fighting with Blood Emperor Again,https://wuxiadreams.com/novel/demon-s-diary/chapter-627,warn,chapter-0627.md
+628,628,Chapter 628: Invisible Strike,https://wuxiadreams.com/novel/demon-s-diary/chapter-628,warn,chapter-0628.md
+629,629,Chapter 629: Demonized Again,https://wuxiadreams.com/novel/demon-s-diary/chapter-629,warn,chapter-0629.md
+630,630,Chapter 630: Kill,https://wuxiadreams.com/novel/demon-s-diary/chapter-630,warn,chapter-0630.md
+631,631,Chapter 631: Dry Corpse,https://wuxiadreams.com/novel/demon-s-diary/chapter-631,warn,chapter-0631.md
 632,632,Chapter 632: Zhen Yuan City,https://wuxiadreams.com/novel/demon-s-diary/chapter-632,ok,chapter-0632.md
 633,633,Chapter 633: Clear Water Pavilion,https://wuxiadreams.com/novel/demon-s-diary/chapter-633,ok,chapter-0633.md
 634,634,Chapter 634: Exchange Meeting,https://wuxiadreams.com/novel/demon-s-diary/chapter-634,ok,chapter-0634.md
 635,635,Chapter 635: Separation and Reunion Hall,https://wuxiadreams.com/novel/demon-s-diary/chapter-635,ok,chapter-0635.md
-636,636,Chapter 636: Ying Yang Separation and Reunion Mirror,https://wuxiadreams.com/novel/demon-s-diary/chapter-636,error,chapter-0636.md
-637,637,Chapter 637: Advanced to the Crystallization Period,https://wuxiadreams.com/novel/demon-s-diary/chapter-637,error,chapter-0637.md
+636,636,Chapter 636: Ying Yang Separation and Reunion Mirror,https://wuxiadreams.com/novel/demon-s-diary/chapter-636,warn,chapter-0636.md
+637,637,Chapter 637: Advanced to the Crystallization Period,https://wuxiadreams.com/novel/demon-s-diary/chapter-637,warn,chapter-0637.md
 638,638,Chapter 638: Direct Disciple,https://wuxiadreams.com/novel/demon-s-diary/chapter-638,ok,chapter-0638.md
 639,639,Chapter 639: Alchemist Qualification,https://wuxiadreams.com/novel/demon-s-diary/chapter-639,ok,chapter-0639.md
 640,640,Chapter 640: Refined Earth Grade Elixir Again,https://wuxiadreams.com/novel/demon-s-diary/chapter-640,ok,chapter-0640.md
 641,641,Chapter 641: Beast Armor Tactic,https://wuxiadreams.com/novel/demon-s-diary/chapter-641,ok,chapter-0641.md
-642,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-642,pending,
-643,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-643,pending,
-644,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-644,pending,
-645,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-645,pending,
-646,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-646,pending,
-647,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-647,pending,
-648,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-648,pending,
-649,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-649,pending,
-650,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-650,pending,
-651,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-651,pending,
-652,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-652,pending,
-653,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-653,pending,
-654,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-654,pending,
-655,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-655,pending,
-656,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-656,pending,
-657,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-657,pending,
-658,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-658,pending,
-659,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-659,pending,
-660,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-660,pending,
-661,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-661,pending,
-662,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-662,pending,
-663,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-663,pending,
-664,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-664,pending,
-665,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-665,pending,
-666,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-666,pending,
-667,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-667,pending,
-668,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-668,pending,
-669,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-669,pending,
-670,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-670,pending,
-671,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-671,pending,
-672,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-672,pending,
-673,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-673,pending,
-674,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-674,pending,
-675,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-675,pending,
-676,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-676,pending,
-677,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-677,pending,
-678,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-678,pending,
-679,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-679,pending,
-680,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-680,pending,
-681,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-681,pending,
-682,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-682,pending,
-683,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-683,pending,
-684,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-684,pending,
-685,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-685,pending,
-686,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-686,pending,
-687,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-687,pending,
-688,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-688,pending,
-689,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-689,pending,
-690,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-690,pending,
-691,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-691,pending,
-692,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-692,pending,
-693,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-693,pending,
-694,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-694,pending,
-695,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-695,pending,
-696,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-696,pending,
-697,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-697,pending,
-698,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-698,pending,
-699,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-699,pending,
-700,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-700,pending,
-701,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-701,pending,
-702,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-702,pending,
-703,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-703,pending,
-704,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-704,pending,
-705,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-705,pending,
-706,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-706,pending,
-707,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-707,pending,
-708,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-708,pending,
-709,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-709,pending,
-710,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-710,pending,
-711,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-711,pending,
-712,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-712,pending,
-713,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-713,pending,
-714,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-714,pending,
-715,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-715,pending,
-716,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-716,pending,
-717,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-717,pending,
-718,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-718,pending,
-719,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-719,pending,
-720,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-720,pending,
-721,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-721,pending,
-722,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-722,pending,
-723,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-723,pending,
-724,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-724,pending,
-725,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-725,pending,
-726,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-726,pending,
-727,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-727,pending,
-728,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-728,pending,
-729,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-729,pending,
-730,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-730,pending,
-731,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-731,pending,
-732,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-732,pending,
-733,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-733,pending,
-734,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-734,pending,
-735,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-735,pending,
-736,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-736,pending,
-737,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-737,pending,
-738,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-738,pending,
-739,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-739,pending,
-740,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-740,pending,
-741,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-741,pending,
-742,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-742,pending,
-743,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-743,pending,
-744,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-744,pending,
-745,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-745,pending,
-746,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-746,pending,
-747,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-747,pending,
-748,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-748,pending,
-749,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-749,pending,
-750,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-750,pending,
-751,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-751,pending,
-752,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-752,pending,
-753,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-753,pending,
-754,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-754,pending,
-755,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-755,pending,
-756,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-756,pending,
-757,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-757,pending,
-758,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-758,pending,
-759,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-759,pending,
-760,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-760,pending,
-761,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-761,pending,
-762,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-762,pending,
-763,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-763,pending,
-764,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-764,pending,
-765,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-765,pending,
-766,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-766,pending,
-767,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-767,pending,
-768,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-768,pending,
-769,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-769,pending,
-770,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-770,pending,
-771,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-771,pending,
-772,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-772,pending,
-773,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-773,pending,
-774,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-774,pending,
-775,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-775,pending,
-776,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-776,pending,
-777,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-777,pending,
-778,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-778,pending,
-779,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-779,pending,
-780,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-780,pending,
+642,642,Chapter 642: Sacrificial Refine,https://wuxiadreams.com/novel/demon-s-diary/chapter-642,warn,chapter-0642.md
+643,643,Chapter 643: Heavenly Thunder Spell,https://wuxiadreams.com/novel/demon-s-diary/chapter-643,ok,chapter-0643.md
+644,644,Chapter 644: River Moon City,https://wuxiadreams.com/novel/demon-s-diary/chapter-644,ok,chapter-0644.md
+645,645,Chapter 645: Five Light Liquid,https://wuxiadreams.com/novel/demon-s-diary/chapter-645,warn,chapter-0645.md
+646,646,Chapter 646: Yun Spirit Pill,https://wuxiadreams.com/novel/demon-s-diary/chapter-646,warn,chapter-0646.md
+647,647,Chapter 647: Training in the Illusion,https://wuxiadreams.com/novel/demon-s-diary/chapter-647,warn,chapter-0647.md
+648,648,Chapter 648: Demon Corpse,https://wuxiadreams.com/novel/demon-s-diary/chapter-648,warn,chapter-0648.md
+649,649,Chapter 649: Tianjian Peak,https://wuxiadreams.com/novel/demon-s-diary/chapter-649,ok,chapter-0649.md
+650,650,Chapter 650: Liang Gong,https://wuxiadreams.com/novel/demon-s-diary/chapter-650,warn,chapter-0650.md
+651,651,Chapter 651: Starlight Magnetic Refine Method,https://wuxiadreams.com/novel/demon-s-diary/chapter-651,warn,chapter-0651.md
+652,652,Chapter 652: Sect Mission,https://wuxiadreams.com/novel/demon-s-diary/chapter-652,ok,chapter-0652.md
+653,653,Chapter 653: Sword Fighting Pill,https://wuxiadreams.com/novel/demon-s-diary/chapter-653,ok,chapter-0653.md
+654,654,Chapter 654: Sword Maru,https://wuxiadreams.com/novel/demon-s-diary/chapter-654,ok,chapter-0654.md
+655,655,Chapter 655: Sword Soul Hall,https://wuxiadreams.com/novel/demon-s-diary/chapter-655,warn,chapter-0655.md
+656,656,Chapter 656: Hong Longzi,https://wuxiadreams.com/novel/demon-s-diary/chapter-656,warn,chapter-0656.md
+657,657,Chapter 657: Sword Intent Fragment,https://wuxiadreams.com/novel/demon-s-diary/chapter-657,warn,chapter-0657.md
+658,658,Chapter 658: Meteorite Gold Essence,https://wuxiadreams.com/novel/demon-s-diary/chapter-658,ok,chapter-0658.md
+659,659,Chapter 659: Starlight Array,https://wuxiadreams.com/novel/demon-s-diary/chapter-659,ok,chapter-0659.md
+660,660,Chapter 660: Forging,https://wuxiadreams.com/novel/demon-s-diary/chapter-660,warn,chapter-0660.md
+661,661,Chapter 661: Sword Embryo Body,https://wuxiadreams.com/novel/demon-s-diary/chapter-661,warn,chapter-0661.md
+662,662,Chapter 662: Void Flying Sword,https://wuxiadreams.com/novel/demon-s-diary/chapter-662,ok,chapter-0662.md
+663,663,Chapter 663: Miaozhong Market,https://wuxiadreams.com/novel/demon-s-diary/chapter-663,warn,chapter-0663.md
+664,664,Chapter 664: Shopping,https://wuxiadreams.com/novel/demon-s-diary/chapter-664,ok,chapter-0664.md
+665,665,Chapter 665: Selling Elixir,https://wuxiadreams.com/novel/demon-s-diary/chapter-665,ok,chapter-0665.md
+666,666,Chapter 666: Savage Tribe Robber,https://wuxiadreams.com/novel/demon-s-diary/chapter-666,ok,chapter-0666.md
+667,667,Chapter 667: Miaozhong Auction,https://wuxiadreams.com/novel/demon-s-diary/chapter-667,warn,chapter-0667.md
+668,668,Chapter 668: Superb Five Light Liquid,https://wuxiadreams.com/novel/demon-s-diary/chapter-668,ok,chapter-0668.md
+669,669,Chapter 669: Undercurrents,https://wuxiadreams.com/novel/demon-s-diary/chapter-669,ok,chapter-0669.md
+670,670,Chapter 670: Earth Grade Yun Spirit Pill,https://wuxiadreams.com/novel/demon-s-diary/chapter-670,ok,chapter-0670.md
+671,671,Chapter 671: Identity Exposed,https://wuxiadreams.com/novel/demon-s-diary/chapter-671,ok,chapter-0671.md
+672,672,Chapter 672: Fighting the Real Pellet State Cultivator,https://wuxiadreams.com/novel/demon-s-diary/chapter-672,warn,chapter-0672.md
+673,673,Chapter 673: Crushed the Real Pellet State,https://wuxiadreams.com/novel/demon-s-diary/chapter-673,warn,chapter-0673.md
+674,674,Chapter 674: Behead the Real Pellet State Cultivator,https://wuxiadreams.com/novel/demon-s-diary/chapter-674,ok,chapter-0674.md
+675,675,Chapter 675: Wolf League and Totem,https://wuxiadreams.com/novel/demon-s-diary/chapter-675,ok,chapter-0675.md
+676,676,Chapter 676: Wu Kui,https://wuxiadreams.com/novel/demon-s-diary/chapter-676,warn,chapter-0676.md
+677,677,Chapter 677: Five Light Queen Bee,https://wuxiadreams.com/novel/demon-s-diary/chapter-677,ok,chapter-0677.md
+678,678,Chapter 678: Totem Pillar,https://wuxiadreams.com/novel/demon-s-diary/chapter-678,ok,chapter-0678.md
+679,679,Chapter 679: Lure Out the Queen Bee and Kill i,https://wuxiadreams.com/novel/demon-s-diary/chapter-679,ok,chapter-0679.md
+680,680,Chapter 680: Besiege the Queen Bee,https://wuxiadreams.com/novel/demon-s-diary/chapter-680,warn,chapter-0680.md
+681,681,Chapter 681: Kill the Queen Bee Part 1,https://wuxiadreams.com/novel/demon-s-diary/chapter-681,warn,chapter-0681.md
+682,682,Chapter 682: Kill the Queen Bee Part 2,https://wuxiadreams.com/novel/demon-s-diary/chapter-682,warn,chapter-0682.md
+683,683,Chapter 683: Thunder Demon,https://wuxiadreams.com/novel/demon-s-diary/chapter-683,ok,chapter-0683.md
+684,684,Chapter 684: Sky Beastkin’s Inheritance,https://wuxiadreams.com/novel/demon-s-diary/chapter-684,ok,chapter-0684.md
+685,685,Chapter 685: First Visit to the Secret Realm,https://wuxiadreams.com/novel/demon-s-diary/chapter-685,ok,chapter-0685.md
+686,686,Chapter 686: Suspicion,https://wuxiadreams.com/novel/demon-s-diary/chapter-686,warn,chapter-0686.md
+687,687,Chapter 687: Long-Faced Beastkin Cultivator,https://wuxiadreams.com/novel/demon-s-diary/chapter-687,warn,chapter-0687.md
+688,688,Chapter 688: Gray Token,https://wuxiadreams.com/novel/demon-s-diary/chapter-688,warn,chapter-0688.md
+689,689,Chapter 689: Huang Ying and the Giant Wolf,https://wuxiadreams.com/novel/demon-s-diary/chapter-689,warn,chapter-0689.md
+690,690,Chapter 690: Slaying Rhino Beastkin,https://wuxiadreams.com/novel/demon-s-diary/chapter-690,warn,chapter-0690.md
+691,691,Chapter 691: Sky Beastkin’s Blood Essence,https://wuxiadreams.com/novel/demon-s-diary/chapter-691,ok,chapter-0691.md
+692,692,Chapter 692: Joined Forces,https://wuxiadreams.com/novel/demon-s-diary/chapter-692,warn,chapter-0692.md
+693,693,Chapter 693: Withered Tree Revive,https://wuxiadreams.com/novel/demon-s-diary/chapter-693,warn,chapter-0693.md
+694,694,Chapter 694: Wait for the Beastkin to Fall for the Traps,https://wuxiadreams.com/novel/demon-s-diary/chapter-694,ok,chapter-0694.md
+695,695,Chapter 695: Tough Battle,https://wuxiadreams.com/novel/demon-s-diary/chapter-695,warn,chapter-0695.md
+696,696,Chapter 696: Green Bull Beastkin,https://wuxiadreams.com/novel/demon-s-diary/chapter-696,warn,chapter-0696.md
+697,697,Chapter 697: Purple-robed Beastkin Cultivator,https://wuxiadreams.com/novel/demon-s-diary/chapter-697,ok,chapter-0697.md
+698,698,Chapter 698: Twin Head Python Part 1,https://wuxiadreams.com/novel/demon-s-diary/chapter-698,warn,chapter-0698.md
+699,699,Chapter 699: Twin Head Python Part 2,https://wuxiadreams.com/novel/demon-s-diary/chapter-699,warn,chapter-0699.md
+700,700,Chapter 700: The Center of the Secret Realm,https://wuxiadreams.com/novel/demon-s-diary/chapter-700,warn,chapter-0700.md
+701,701,Chapter 701: A Sudden Change in the Secret Realm,https://wuxiadreams.com/novel/demon-s-diary/chapter-701,warn,chapter-0701.md
+702,702,Chapter 702: The Great Elder of the Golden Savage Tribe,https://wuxiadreams.com/novel/demon-s-diary/chapter-702,warn,chapter-0702.md
+703,703,Chapter 703: Fierce Battle with the Celestial State Powerhouse (part 1),https://wuxiadreams.com/novel/demon-s-diary/chapter-703,warn,chapter-0703.md
+704,704,Chapter 704: Fierce Battle with the Celestial State Powerhouse (part 2),https://wuxiadreams.com/novel/demon-s-diary/chapter-704,warn,chapter-0704.md
+705,705,Chapter 705: Escape,https://wuxiadreams.com/novel/demon-s-diary/chapter-705,warn,chapter-0705.md
+706,706,Chapter 706: Pursuit,https://wuxiadreams.com/novel/demon-s-diary/chapter-706,warn,chapter-0706.md
+707,707,Chapter 707: Gale Eagle,https://wuxiadreams.com/novel/demon-s-diary/chapter-707,warn,chapter-0707.md
+708,708,Chapter 708: Tai Yin Thunder Talisman,https://wuxiadreams.com/novel/demon-s-diary/chapter-708,warn,chapter-0708.md
+709,709,Chapter 709: Wind Beastkin,https://wuxiadreams.com/novel/demon-s-diary/chapter-709,ok,chapter-0709.md
+710,710,Chapter 710: Sand Clan,https://wuxiadreams.com/novel/demon-s-diary/chapter-710,ok,chapter-0710.md
+711,711,Chapter 711: Sand Clan Grand Elder,https://wuxiadreams.com/novel/demon-s-diary/chapter-711,warn,chapter-0711.md
+712,712,Chapter 712: The Sorrowful Deser,https://wuxiadreams.com/novel/demon-s-diary/chapter-712,ok,chapter-0712.md
+713,713,Chapter 713: Sha Chuer,https://wuxiadreams.com/novel/demon-s-diary/chapter-713,warn,chapter-0713.md
+714,714,Chapter 714: Sand Jackal Siege,https://wuxiadreams.com/novel/demon-s-diary/chapter-714,warn,chapter-0714.md
+715,715,Chapter 715: Fierce Battle on the City Wall,https://wuxiadreams.com/novel/demon-s-diary/chapter-715,warn,chapter-0715.md
+716,716,Chapter 716: Giant Sand Beas,https://wuxiadreams.com/novel/demon-s-diary/chapter-716,warn,chapter-0716.md
+717,717,Chapter 717: Sand Bear,https://wuxiadreams.com/novel/demon-s-diary/chapter-717,warn,chapter-0717.md
+718,718,Chapter 718: Night Talk,https://wuxiadreams.com/novel/demon-s-diary/chapter-718,warn,chapter-0718.md
+719,719,Chapter 719: Southern Puppet Emperor,https://wuxiadreams.com/novel/demon-s-diary/chapter-719,ok,chapter-0719.md
+720,720,Chapter 720: Sand Clan Ruins,https://wuxiadreams.com/novel/demon-s-diary/chapter-720,warn,chapter-0720.md
+721,721,Chapter 721: The Palace,https://wuxiadreams.com/novel/demon-s-diary/chapter-721,warn,chapter-0721.md
+722,722,Chapter 722: Puppet Girl,https://wuxiadreams.com/novel/demon-s-diary/chapter-722,warn,chapter-0722.md
+723,723,Chapter 723: Spirit Breaking Dagger,https://wuxiadreams.com/novel/demon-s-diary/chapter-723,warn,chapter-0723.md
+724,724,Chapter 724: Illusion Part 1,https://wuxiadreams.com/novel/demon-s-diary/chapter-724,warn,chapter-0724.md
+725,725,Chapter 725: Illusion Part 2,https://wuxiadreams.com/novel/demon-s-diary/chapter-725,ok,chapter-0725.md
+726,726,Chapter 726: Black Puppets,https://wuxiadreams.com/novel/demon-s-diary/chapter-726,warn,chapter-0726.md
+727,727,Chapter 727: Fighting with 2 Puppets,https://wuxiadreams.com/novel/demon-s-diary/chapter-727,warn,chapter-0727.md
+728,728,Chapter 728: The Emergence of Demon Corpse,https://wuxiadreams.com/novel/demon-s-diary/chapter-728,warn,chapter-0728.md
+729,729,Chapter 729: Qing Ling,https://wuxiadreams.com/novel/demon-s-diary/chapter-729,ok,chapter-0729.md
+730,730,Chapter 730: Subduing 2 Beastkins,https://wuxiadreams.com/novel/demon-s-diary/chapter-730,ok,chapter-0730.md
+731,731,Chapter 731: Staying in Retrea,https://wuxiadreams.com/novel/demon-s-diary/chapter-731,ok,chapter-0731.md
+732,732,Chapter 732: Chaos in the Southern Wilderness,https://wuxiadreams.com/novel/demon-s-diary/chapter-732,warn,chapter-0732.md
+733,733,Chapter 733: Chaos in the Southern Wilderness Part 2,https://wuxiadreams.com/novel/demon-s-diary/chapter-733,ok,chapter-0733.md
+734,734,Chapter 734: Heavenly Thunder Imprin,https://wuxiadreams.com/novel/demon-s-diary/chapter-734,ok,chapter-0734.md
+735,735,Chapter 735: Returning to the Miaozhong Marke,https://wuxiadreams.com/novel/demon-s-diary/chapter-735,ok,chapter-0735.md
+736,736,Chapter 736: Underground Secret Shop,https://wuxiadreams.com/novel/demon-s-diary/chapter-736,warn,chapter-0736.md
+737,737,Chapter 737: Awakening,https://wuxiadreams.com/novel/demon-s-diary/chapter-737,warn,chapter-0737.md
+738,738,Chapter 738: Breakthrough,https://wuxiadreams.com/novel/demon-s-diary/chapter-738,warn,chapter-0738.md
+739,739,Chapter 739: Crushing the Crystallization Period Cultivators,https://wuxiadreams.com/novel/demon-s-diary/chapter-739,warn,chapter-0739.md
+740,740,Chapter 740: Another Powerful Enemy,https://wuxiadreams.com/novel/demon-s-diary/chapter-740,ok,chapter-0740.md
+741,741,Chapter 741: Spiritual Pets Crystallized,https://wuxiadreams.com/novel/demon-s-diary/chapter-741,warn,chapter-0741.md
+742,742,Chapter 742: Advanced to the Later Stage,https://wuxiadreams.com/novel/demon-s-diary/chapter-742,warn,chapter-0742.md
+743,743,Chapter 743: Xie’er and Fei’er,https://wuxiadreams.com/novel/demon-s-diary/chapter-743,warn,chapter-0743.md
+744,744,Chapter 744: Ninth Heaven Divine Thunder,https://wuxiadreams.com/novel/demon-s-diary/chapter-744,ok,chapter-0744.md
+745,745,Chapter 745: Five-color Thunder Seal,https://wuxiadreams.com/novel/demon-s-diary/chapter-745,warn,chapter-0745.md
+746,746,Chapter 746: Rumors and Return,https://wuxiadreams.com/novel/demon-s-diary/chapter-746,warn,chapter-0746.md
+747,747,Chapter 747: The Power of One Sword Strike,https://wuxiadreams.com/novel/demon-s-diary/chapter-747,warn,chapter-0747.md
+748,748,Chapter 748: The Might of the Celestial State,https://wuxiadreams.com/novel/demon-s-diary/chapter-748,warn,chapter-0748.md
+749,749,Chapter 749: Golden Gate and Hell Water,https://wuxiadreams.com/novel/demon-s-diary/chapter-749,ok,chapter-0749.md
+750,750,Chapter 750: Star Magnetic Force,https://wuxiadreams.com/novel/demon-s-diary/chapter-750,warn,chapter-0750.md
+751,751,Chapter 751: Immortal Tian Ge,https://wuxiadreams.com/novel/demon-s-diary/chapter-751,ok,chapter-0751.md
+752,752,Chapter 752: Sky Palace And Tianmen Convention,https://wuxiadreams.com/novel/demon-s-diary/chapter-752,ok,chapter-0752.md
+753,753,Chapter 753: Disturbance,https://wuxiadreams.com/novel/demon-s-diary/chapter-753,ok,chapter-0753.md
+754,754,Chapter 754: Challenge,https://wuxiadreams.com/novel/demon-s-diary/chapter-754,warn,chapter-0754.md
+755,755,Chapter 755: Extreme Yin and Yang Physique,https://wuxiadreams.com/novel/demon-s-diary/chapter-755,warn,chapter-0755.md
+756,756,Chapter 756: Luo Tiancheng and Dragon Tiger Hell Prison,https://wuxiadreams.com/novel/demon-s-diary/chapter-756,warn,chapter-0756.md
+757,757,Chapter 757: Evenly Matched,https://wuxiadreams.com/novel/demon-s-diary/chapter-757,warn,chapter-0757.md
+758,758,Chapter 758: 3 Months Challenge,https://wuxiadreams.com/novel/demon-s-diary/chapter-758,ok,chapter-0758.md
+759,759,Chapter 759: Marriage Proposal,https://wuxiadreams.com/novel/demon-s-diary/chapter-759,ok,chapter-0759.md
+760,760,Chapter 760: The Stick and the Carrot,https://wuxiadreams.com/novel/demon-s-diary/chapter-760,ok,chapter-0760.md
+761,761,Chapter 761: The Plague Curse Peak and Wen Zeng,https://wuxiadreams.com/novel/demon-s-diary/chapter-761,ok,chapter-0761.md
+762,762,Chapter 762: Agreed to Fight,https://wuxiadreams.com/novel/demon-s-diary/chapter-762,ok,chapter-0762.md
+763,763,Chapter 763: Battle on the Piaomiao Peak (part 1),https://wuxiadreams.com/novel/demon-s-diary/chapter-763,ok,chapter-0763.md
+764,764,Chapter 764: Battle on the Piaomiao Peak (part 2),https://wuxiadreams.com/novel/demon-s-diary/chapter-764,warn,chapter-0764.md
+765,765,Chapter 765: Battle on the Piaomiao Peak (part 3),https://wuxiadreams.com/novel/demon-s-diary/chapter-765,warn,chapter-0765.md
+766,766,Chapter 766: Shocking Results,https://wuxiadreams.com/novel/demon-s-diary/chapter-766,ok,chapter-0766.md
+767,767,Chapter 767: Engagement,https://wuxiadreams.com/novel/demon-s-diary/chapter-767,ok,chapter-0767.md
+768,768,Chapter 768: Seeing Off,https://wuxiadreams.com/novel/demon-s-diary/chapter-768,ok,chapter-0768.md
+769,769,Chapter 769: Attending an Exchange Meeting Together,https://wuxiadreams.com/novel/demon-s-diary/chapter-769,warn,chapter-0769.md
+770,770,Chapter 770: Seeing Black Phoenix Again,https://wuxiadreams.com/novel/demon-s-diary/chapter-770,ok,chapter-0770.md
+771,771,Chapter 771: Recognized the Wrong Person,https://wuxiadreams.com/novel/demon-s-diary/chapter-771,warn,chapter-0771.md
+772,772,Chapter 772: Sacrificial Refine,https://wuxiadreams.com/novel/demon-s-diary/chapter-772,warn,chapter-0772.md
+773,773,Chapter 773: The Sky Palace’s Gate Appeared,https://wuxiadreams.com/novel/demon-s-diary/chapter-773,ok,chapter-0773.md
+774,774,Chapter 774: Big Dipper Pavilion Master and Old Man Tian He,https://wuxiadreams.com/novel/demon-s-diary/chapter-774,ok,chapter-0774.md
+775,775,Chapter 775: Luck Lock,https://wuxiadreams.com/novel/demon-s-diary/chapter-775,warn,chapter-0775.md
+776,776,Chapter 776: All Showing Their Might,https://wuxiadreams.com/novel/demon-s-diary/chapter-776,warn,chapter-0776.md
+777,777,Chapter 777: Battles in the Secret Realm,https://wuxiadreams.com/novel/demon-s-diary/chapter-777,warn,chapter-0777.md
+778,778,Chapter 778: Yellow Turban Avatar,https://wuxiadreams.com/novel/demon-s-diary/chapter-778,warn,chapter-0778.md
+779,779,Chapter 779: Gufeng Bird,https://wuxiadreams.com/novel/demon-s-diary/chapter-779,warn,chapter-0779.md
+780,780,Chapter 780: Yellow Fluorite Mine,https://wuxiadreams.com/novel/demon-s-diary/chapter-780,ok,chapter-0780.md
 781,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-781,pending,
 782,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-782,pending,
 783,,,https://wuxiadreams.com/novel/demon-s-diary/chapter-783,pending,

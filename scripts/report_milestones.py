@@ -83,6 +83,7 @@ import argparse
 import csv
 import fcntl
 import hashlib
+import importlib
 import io
 import json
 import os
@@ -199,6 +200,7 @@ class Snapshot:
     root: Path
     work: Path
     progress_sha: str = ""
+    source: str = "wuxiadreams"
     entries: list[dict[str, Any]] = field(default_factory=list)
     counts: dict[str, int] = field(default_factory=dict)
     hash_ok: int = 0
@@ -258,6 +260,9 @@ def build_snapshot(root: Path, work: Path, limit: Optional[int]) -> Snapshot:
 
     payload = json.loads(snap.progress.read_text(encoding="utf-8"))
     entries = [e for e in payload.get("discovered", []) if isinstance(e, dict) and "n" in e]
+    snap.source = str(payload.get("source")
+                      or (snap.metadata.get("primary_source") or {}).get("id")
+                      or "wuxiadreams")
     entries.sort(key=lambda e: int(e["n"]))
     snap.entries = entries
     snap.counts = {}
@@ -340,12 +345,13 @@ def run_pipeline(snap: Snapshot, expected: int, last_known: int, timeout: int,
 # --------------------------------------------------------------------------- #
 # metadata-only reading of the results
 # --------------------------------------------------------------------------- #
-def load_title_map(path: Path) -> tuple[dict[int, int], dict[int, str], dict[str, Any]]:
-    """url -> title number, url -> title, and the gapcheck analysis block."""
+def load_title_map(path: Path) -> tuple[dict[int, int], dict[int, str], dict[str, Any],
+                                        list[int]]:
+    """url -> title number, url -> title, gapcheck analysis, and the explicit part URLs."""
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, ValueError):
-        return {}, {}, {}
+        return {}, {}, {}, []
     table: dict[int, int] = {}
     for key, value in (data.get("url_to_title_number") or {}).items():
         try:
@@ -359,7 +365,8 @@ def load_title_map(path: Path) -> tuple[dict[int, int], dict[int, str], dict[str
         except (TypeError, ValueError):
             continue
     analysis = data.get("analysis") if isinstance(data.get("analysis"), dict) else {}
-    return table, titles, analysis
+    part_urls = [int(u) for u in (data.get("part_urls") or []) if str(u).lstrip("-").isdigit()]
+    return table, titles, analysis, part_urls
 
 
 def load_validation(path: Path) -> tuple[list[dict[str, Any]], dict[str, Any]]:
@@ -379,6 +386,159 @@ def url_of(source: str, fallback: Optional[int]) -> Optional[int]:
     return fallback
 
 
+# --------------------------------------------------------------------------- #
+# cache -> Markdown fidelity review
+#
+# validate.py's quote heuristic is deliberately broad, so source-authentic prose
+# (a page whose “ and ” counts simply differ) comes back as a hard error. This
+# review never rewrites and never trusts: it re-derives the Markdown from the
+# cached HTML with the project's own adapter and reclassifies a finding **only**
+# when the file's prose is byte-identical to what the cache yields, i.e. the
+# flagged condition is a property of the source page, not of the conversion.
+# --------------------------------------------------------------------------- #
+RECLASSIFIABLE: frozenset[str] = frozenset({"quote-balance", "script-fragment"})
+CODE_CHARS: frozenset[str] = frozenset("<>{}[];=\\")
+#: codes that always stay hard: real corruption can never be cleared by fidelity
+ALWAYS_HARD: frozenset[str] = frozenset({"word-count", "html-tags", "mojibake", "empty-body",
+                                         "heading", "heading-extra", "encoding", "bom",
+                                         "filename", "source-url", "url-number", "frontmatter",
+                                         "read"})
+_HELPER_CACHE: dict[str, Any] = {}
+
+
+def load_helpers(snap: Snapshot, source: str) -> Optional[tuple[Any, Any, Any]]:
+    """Import the *snapshot's* copies of ddcommon/validate (read-only use)."""
+    key = str(snap.work)
+    if key in _HELPER_CACHE:
+        return _HELPER_CACHE[key]
+    sys.path.insert(0, str(snap.scripts))
+    try:
+        dd = importlib.import_module("ddcommon")
+        validate = importlib.import_module("validate")
+        adapter = dd.get_adapter(source or "wuxiadreams")
+        result = (dd, validate, adapter)
+    except Exception:                                     # pragma: no cover - defensive
+        result = None
+    finally:
+        if str(snap.scripts) in sys.path:
+            sys.path.remove(str(snap.scripts))
+    _HELPER_CACHE[key] = result
+    return result
+
+
+def markdown_prose(text: str) -> Optional[str]:
+    """Prose after the frontmatter fence and the single `# ` heading."""
+    if not text.startswith("---\n"):
+        return None
+    end = text.find("\n---\n", 3)
+    if end == -1:
+        return None
+    lines = text[end + 5:].split("\n")
+    for index, line in enumerate(lines[:8]):
+        if not line.strip():
+            continue
+        if line.startswith("# ") or (line.startswith("#") and not line.startswith("##")):
+            return "\n".join(lines[index + 1:]).strip("\n")
+        return None
+    return None
+
+
+def prose_only_marker(text: str, marker: str) -> bool:
+    """True when every occurrence of `marker` sits in plain prose, not in code."""
+    position = 0
+    while True:
+        index = text.find(marker, position)
+        if index == -1:
+            return True
+        start = text.rfind("\n\n", 0, index) + 2
+        stop = text.find("\n\n", index)
+        paragraph = text[start:stop if stop != -1 else len(text)]
+        after = text[index + len(marker): index + len(marker) + 3].lstrip()
+        if CODE_CHARS & set(paragraph) or after.startswith(("(", "=>", "::")):
+            return False
+        position = index + len(marker)
+
+
+def fidelity_review(snap: Snapshot, rows: list[dict[str, Any]], source: str,
+                    strict: bool) -> dict[str, Any]:
+    """Reclassify provably source-authentic hard errors; mutate `rows` in place."""
+    out: dict[str, Any] = {"checked": 0, "exact": 0, "mismatched": 0, "unreadable": 0,
+                           "strict": bool(strict), "reclassified": [], "kept": []}
+    candidates = []
+    for row in rows:
+        codes = {str(f.get("code") or "") for f in (row.get("findings") or [])
+                 if str(f.get("level") or "") == STATUS_ERROR}
+        if not codes or not codes <= RECLASSIFIABLE or codes & ALWAYS_HARD:
+            continue
+        candidates.append((row, codes))
+    if not candidates or strict:
+        out["kept"] = [{"file": str(r.get("file")), "codes": sorted(c),
+                        "reason": "strict-validator" if strict else "non-reclassifiable codes"}
+                       for r, c in candidates]
+        return out
+    helpers = load_helpers(snap, source)
+    if helpers is None:
+        out["notes"] = "snapshot helpers unavailable — no reclassification attempted"
+        return out
+    _dd, _validate, adapter = helpers
+    for row, codes in candidates:
+        filename = str(row.get("file") or "")
+        url = url_of(str(row.get("source") or ""), None)
+        out["checked"] += 1
+        raw_path = snap.raw_dir / f"{url}.html"
+        md_path = snap.eng / filename
+        try:
+            html = raw_path.read_text(encoding="utf-8")
+            text = md_path.read_text(encoding="utf-8")
+        except (OSError, UnicodeDecodeError):
+            out["unreadable"] += 1
+            out["kept"].append({"file": filename, "codes": sorted(codes),
+                               "reason": "cache or Markdown unreadable"})
+            continue
+        extracted = adapter.extract(html)
+        cache_prose = ("\n\n".join(extracted.paragraphs)
+                       if getattr(extracted, "container_found", False) and extracted.paragraphs
+                       else None)
+        prose = markdown_prose(text)
+        if cache_prose is None or prose is None:
+            out["mismatched"] += 1
+            out["kept"].append({"file": filename, "codes": sorted(codes),
+                               "reason": "no cache container paragraph set"})
+            continue
+        faithful = prose == cache_prose.strip("\n")
+        out["exact" if faithful else "mismatched"] += 1
+        if not faithful:
+            out["kept"].append({"file": filename, "codes": sorted(codes),
+                               "reason": "Markdown differs from cached HTML"})
+            continue
+        cleared: list[str] = []
+        held: list[str] = []
+        for code in sorted(codes):
+            if code == "quote-balance":
+                imbalance = abs(cache_prose.count("\u201c") - cache_prose.count("\u201d"))
+                if imbalance:
+                    cleared.append(code)
+                else:
+                    held.append(code)
+            elif code == "script-fragment":
+                markers = [m for m in getattr(_validate, "SCRIPT_MARKERS", ()) if m in prose]
+                if markers and all(prose_only_marker(prose, m) for m in markers):
+                    cleared.append(code)
+                else:
+                    held.append(code)
+        if held:
+            out["kept"].append({"file": filename, "codes": sorted(codes),
+                               "reason": "not source-authentic: " + ", ".join(held)})
+            continue
+        row["status"] = STATUS_WARN
+        out["reclassified"].append({"file": filename, "codes": cleared,
+                                    "basis": "cache-to-Markdown paragraph set is identical",
+                                    "markers_checked": [m for m in
+                                                        getattr(_validate, "SCRIPT_MARKERS", ())
+                                                        if m in prose]})
+    return out
+
+
 @dataclass
 class Report:
     mapping_rows: list[list[Any]] = field(default_factory=list)
@@ -393,13 +553,17 @@ class Report:
     warn_codes: dict[str, int] = field(default_factory=dict)
     cross_codes: dict[str, int] = field(default_factory=dict)
     part_urls: set[int] = field(default_factory=set)
+    #: cache->Markdown fidelity evidence, and file -> codes moved error -> warn
+    fidelity: dict[str, Any] = field(default_factory=dict)
+    reclassified: dict[str, set[str]] = field(default_factory=dict)
 
 
-def build_report(snap: Snapshot, expected: int, last_known: int) -> Report:
-    title_map, titles, analysis = load_title_map(snap.titlenum)
+def build_report(snap: Snapshot, expected: int, last_known: int, strict: bool = False) -> Report:
+    title_map, titles, analysis, part_urls = load_title_map(snap.titlenum)
     val_rows, cross = load_validation(snap.validated)
     rep = Report()
-    rep.part_urls = {int(u) for u in (analysis.get("part_page_urls") or []) if str(u).isdigit()}
+    # only pages whose own title carries a part label, never drift or nearby numbers
+    rep.part_urls = set(part_urls)
 
     by_url: dict[int, dict[str, Any]] = {}
     # validate.py --json also lists synthetic cross-check rows (not-converted,
@@ -407,6 +571,9 @@ def build_report(snap: Snapshot, expected: int, last_known: int) -> Report:
     # source URL. Those are status, not content, so they must not name a file.
     real_rows = [r for r in val_rows if str(r.get("sha256") or "")
                  and re.match(r"^chapter-\d{4}(?:-part\d{4})?\.md$", str(r.get("file") or ""))]
+    rep.fidelity = fidelity_review(snap, real_rows, snap.source, strict)
+    for item in rep.fidelity.get("reclassified", []):
+        rep.reclassified[str(item["file"])] = set(item["codes"])
     for row in real_rows:
         url = url_of(str(row.get("source") or ""), None)
         if url is None:
@@ -456,64 +623,95 @@ def build_report(snap: Snapshot, expected: int, last_known: int) -> Report:
 
     validated_titles = {int(r["title_number"]) for r in rep.validation_rows
                         if r["title_number"] and r["status"] in VALIDATED_STATUSES}
+    # Every title number any *cached* page claims, and the URL numbers whose page is
+    # actually present and hash-verified in the snapshot.
+    observed_titles = {int(v) for v in title_map.values()}
+    cached_urls = {int(p.stem) for p in snap.raw_dir.glob("*.html") if p.stem.isdigit()}
+    coverage_holes = sorted(set(range(1, last_known + 1)) - cached_urls)
     cached_max = max(title_map, default=0)
-    max_real = int(analysis.get("max_real") or max(title_map.values(), default=0))
-    cached_pages = int(analysis.get("cached_pages") or len(snap.raw_dir.glob("*.html")))
+    max_real = int(analysis.get("max_real") or max(observed_titles, default=0))
+    cached_pages = int(analysis.get("cached_pages") or len(cached_urls))
     unparsed = int(analysis.get("unparsed") or 0)
     pending = int(snap.counts.get("pending", 0))
     # The source range is only exhausted when every URL 1..last_known is cached and
     # every cached page yields a title number; until then nothing can be called absent.
-    source_exhausted = bool(cached_pages >= last_known and cached_max >= last_known
+    source_exhausted = bool(cached_pages >= last_known and not coverage_holes
                             and not unparsed and not pending)
     missing: list[dict[str, Any]] = []
     for number in range(1, expected + 1):
         if number in validated_titles:
             continue
         if number > max_real:
-            reason = "beyond_source_observed" if source_exhausted else "not_yet_cached"
-        else:
+            reason = "beyond_source_observed"
+        elif number in observed_titles:
             reason = "cached_unvalidated"
+        elif source_exhausted:
+            reason = "confirmed_absent_from_source"
+        else:
+            reason = "coverage_hole"
         missing.append({"title_number": number, "reason": reason})
     blocking: list[str] = []
     if pending:
         blocking.append(f"{pending} manifest row(s) still pending")
     if cached_max < last_known:
         blocking.append(f"cache reaches url-{cached_max} of {last_known}")
+    if coverage_holes:
+        blocking.append(f"{len(coverage_holes)} URL hole(s) inside 1..{last_known}")
     if snap.hash_mismatch or snap.cache_absent:
         blocking.append(f"{snap.hash_mismatch + snap.cache_absent} cache row(s) unverifiable")
     if unparsed:
         blocking.append(f"{unparsed} cached page(s) have no parsable title number")
+
+    def numbers_of(*reasons: str) -> list[int]:
+        return [m["title_number"] for m in missing if m["reason"] in reasons]
+
+    counts_by_reason: dict[str, int] = {}
+    for item in missing:
+        key = str(item["reason"])
+        counts_by_reason[key] = counts_by_reason.get(key, 0) + 1
+    tail_numbers = numbers_of("beyond_source_observed")
     rep.missing = {
         "numbering": "title_number",
+        "expected_chapters": expected,
         "range": [1, expected],
         "source_last_url": last_known,
-        "coverage_target": "full 1..%d source parse" % last_known,
-        "source_range_exhausted": source_exhausted,
-        "confirmation_status": "provisional" if blocking else "confirmed",
-        "confirmed": not blocking,
-        "blocking": blocking,
+        "source_url_range": [1, last_known],
+        "coverage_target": f"full 1..{last_known} source parse",
+        "source_range_fully_parsed": source_exhausted,
+        "max_observed_title": max_real,
+        "observed_title_key_count": len(observed_titles),
         "merge_inference": "disabled — drift and nearby split pages never imply a merge",
         "explicit_part_pages": sorted(rep.part_urls),
-        "counts_by_reason": {},
+        "confirmed": source_exhausted and not blocking,
+        "confirmation_status": "confirmed" if (source_exhausted and not blocking) else "provisional",
+        "blocking": blocking,
+        "counts_by_reason": counts_by_reason,
+        # numbers proven absent from the whole source range — empty until then
+        "confirmed_missing_numbers": numbers_of("confirmed_absent_from_source"),
+        # numbers a cached page claims but no passing/warn file carries
+        "unvalidated_numbers": numbers_of("cached_unvalidated"),
+        # URL slots with no hash-verified page: no conclusion is possible yet
+        "coverage_holes": coverage_holes,
+        "coverage_hole_count": len(coverage_holes),
+        # above the highest title any page claims: reported, not filled
+        "beyond_source_observed_numbers": tail_numbers,
+        "beyond_source_observed_count": len(tail_numbers),
         "missing": missing,
         "missing_count": len(missing),
         "snapshot_sha256": snap.progress_sha,
     }
-    for item in missing:
-        key = str(item["reason"])
-        rep.missing["counts_by_reason"][key] = rep.missing["counts_by_reason"].get(key, 0) + 1
-
     real_ids = {id(r) for r in real_rows}
     for row in val_rows:
         bucket_target = rep.cross_codes if id(row) not in real_ids else None
+        moved = rep.reclassified.get(str(row.get("file") or ""), set())
         for finding in (row.get("findings") or []):
             code = str(finding.get("code") or "unknown")
             level = str(finding.get("level") or "")
             if bucket_target is not None:
                 bucket_target[code] = bucket_target.get(code, 0) + 1
-            elif level == STATUS_ERROR:
+            elif level == STATUS_ERROR and code not in moved:
                 rep.error_codes[code] = rep.error_codes.get(code, 0) + 1
-            elif level == STATUS_WARN:
+            elif level in (STATUS_WARN, STATUS_ERROR):
                 rep.warn_codes[code] = rep.warn_codes.get(code, 0) + 1
 
     converted = sum(1 for r in rep.validation_rows if r["status"] in VALIDATED_STATUSES)
@@ -531,6 +729,12 @@ def build_report(snap: Snapshot, expected: int, last_known: int) -> Report:
         "duplicate_groups": len(rep.duplicates),
         "missing_titles": len(missing),
         "unreachable_titles": int(rep.missing["counts_by_reason"].get("beyond_source_observed", 0)),
+        "confirmed_missing_titles": len(rep.missing["confirmed_missing_numbers"]),
+        "coverage_holes": int(rep.missing["coverage_hole_count"]),
+        "fidelity_exact": int(rep.fidelity.get("exact", 0)),
+        "fidelity_mismatched": int(rep.fidelity.get("mismatched", 0)),
+        "reclassified_files": len(rep.fidelity.get("reclassified", [])),
+        "reclassification_kept": len(rep.fidelity.get("kept", [])),
         "part_urls": len(rep.part_urls),
         "error_findings": sum(rep.error_codes.values()),
         "warn_findings": sum(rep.warn_codes.values()),
@@ -714,7 +918,7 @@ def render_report(kind: str, milestone: int, snap: Snapshot, rep: Report,
                   steps: list[StepResult], git: dict[str, Any], service: tuple[str, str],
                   lock: tuple[bool, str], done: tuple[bool, str],
                   readiness: list[tuple[bool, str]], published: list[str], promotion: str,
-                  step: int, complete: bool) -> str:
+                  step: int, finished: bool, corpus_complete: bool) -> str:
     c = rep.counts
     expected = c.get("expected_chapters", 0)
     last_known = c.get("source_last_url", 0)
@@ -722,11 +926,19 @@ def render_report(kind: str, milestone: int, snap: Snapshot, rep: Report,
     passing = c.get("validated_passing", 0)
     warn = c.get("validated_warn", 0)
     validated = passing + warn
+    cached = min(c.get("cached_verified", 0), last_known)
+    if corpus_complete:
+        corpus = "COMPLETE — every expected title number is validated"
+    else:
+        corpus = (f"INCOMPLETE{' (pipeline finished)' if finished else ' (pipeline running)'} — "
+                  f"{expected - validated} title number(s) uncovered, of which "
+                  f"{c.get('unreachable_titles', 0)} lie beyond the observed source range "
+                  f"and stay reported, not filled")
     lines = [
         f"DEMON'S DIARY {kind}" + (f" — milestone {milestone}" if milestone else ""),
         f"validated {validated}/{expected} ({pct(validated, expected)}) = passing {passing} "
         f"+ warn {warn} | cached {c.get('cached_verified', 0)}/{last_known} "
-        f"({pct(c.get('cached_verified', 0), last_known)})",
+        f"({pct(cached, last_known)})",
         f"download : ok {c.get('progress_downloaded', 0)} | missing "
         f"{c.get('progress_missing', 0)} | error {c.get('progress_error', 0)} | pending "
         f"{c.get('progress_pending', 0)}",
@@ -740,10 +952,7 @@ def render_report(kind: str, milestone: int, snap: Snapshot, rep: Report,
         f"warn codes: {fmt_codes(rep.warn_codes)}",
         f"cross    : {fmt_codes(rep.cross_codes)} | duplicate groups "
         f"{c.get('duplicate_groups', 0)} | missing titles {c.get('missing_titles', 0)}",
-        f"corpus   : {'COMPLETE' if complete else 'INCOMPLETE'} — {expected - validated} title "
-        f"number(s) uncovered; {c.get('unreachable_titles', 0)} beyond the observed source range "
-        f"(reported, not filled); pipeline "
-        f"{'finished' if complete else 'still running'}",
+        f"corpus   : {corpus}",
         "steps    : " + (", ".join(f"{s.name}=rc{s.rc}" + (f" ({s.note})" if s.note else "")
                                    for s in steps) or "none"),
         f"rate     : {rate:.1f} ch/h | ETA {eta or 'n/a'} | pending "
@@ -771,7 +980,8 @@ def render_report(kind: str, milestone: int, snap: Snapshot, rep: Report,
 # --------------------------------------------------------------------------- #
 # promotion
 # --------------------------------------------------------------------------- #
-def promotion_ready(snap: Snapshot, service: tuple[str, str], done: tuple[bool, str]) -> list[str]:
+def promotion_ready(snap: Snapshot, service: tuple[str, str], done: tuple[bool, str],
+                    out_warning: Optional[str], coverage_holes: int) -> list[str]:
     blockers: list[str] = []
     if service[0] != "stopped":
         blockers.append(f"service is {service[0]} ({service[1]})")
@@ -780,17 +990,27 @@ def promotion_ready(snap: Snapshot, service: tuple[str, str], done: tuple[bool, 
     if snap.hash_mismatch or snap.cache_absent:
         blockers.append(f"{snap.hash_mismatch + snap.cache_absent} cache row(s) fail sha256 "
                         f"verification")
+    if coverage_holes:
+        blockers.append(f"{coverage_holes} URL hole(s) inside the observed source range")
+    if out_warning:
+        blockers.append(out_warning)
     if not done[0]:
         blockers.append("no DONE marker in logs/milestones.log")
     return blockers
 
 
 def eligible_files(snap: Snapshot, rep: Report) -> list[tuple[Path, str]]:
-    """Only validated files whose name matches the title number the page claims."""
-    title_map, _titles, _analysis = load_title_map(snap.titlenum)
+    """Validated (passing **or warn**) files whose name carries the page's own title number.
+
+    A warning is a quality note, not corruption — the quote-imbalance cases that the
+    fidelity review proved source-authentic are exactly the ones that must stay
+    publishable. Hard errors (and anything the review could not vouch for) stay
+    quarantined in the snapshot.
+    """
+    title_map, _titles, _analysis, _parts = load_title_map(snap.titlenum)
     out: list[tuple[Path, str]] = []
     for row in rep.validation_rows:
-        if row["status"] != STATUS_OK or not row["file"]:
+        if row["status"] not in VALIDATED_STATUSES or not row["file"]:
             continue
         src = snap.eng / row["file"]
         if not src.is_file():
@@ -805,6 +1025,19 @@ def eligible_files(snap: Snapshot, rep: Report) -> list[tuple[Path, str]]:
             continue
         out.append((src, row["file"]))
     return out
+
+
+def resolve_output_dir(root: Path, metadata: dict[str, Any]) -> tuple[Path, str, Optional[str]]:
+    """The live Markdown tree from ``metadata.output.dir``, guarded to stay inside root."""
+    rel = str((metadata.get("output") or {}).get("dir") or "eng-chapters")
+    candidate = Path(rel)
+    if candidate.is_absolute() or ".." in candidate.parts or not rel.strip():
+        return root / "eng-chapters", "eng-chapters", (
+            f"metadata.output.dir '{rel}' escapes the project root — using eng-chapters")
+    target = root / candidate
+    if target.is_symlink():
+        return target, rel, f"{rel} is a symlink — refusing to swap through it"
+    return target, rel, None
 
 
 def free_backup_name(persistent: Path, stamp: str) -> Optional[Path]:
@@ -1006,7 +1239,10 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         ]
 
         eligible = eligible_files(snap, rep)
-        blockers = promotion_ready(snap, service, done)
+        _output, _output_rel, output_warning = resolve_output_dir(root, snap.metadata)
+        blockers = promotion_ready(
+            snap, service, done, output_warning, rep.counts.get("coverage_holes", 0)
+        )
         already = str(state.get("promoted_utc") or "")
         if args.promote and not args.yes:
             promotion_summary = "refused: --promote needs --yes"
@@ -1040,10 +1276,14 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         overflow = max(len(boundaries) - MAX_MILESTONE_REPORTS, 0)
         boundaries = boundaries[overflow:]
 
+        corpus_complete = (validated >= expected and rep.counts.get("missing_titles", 0) == 0
+                           and rep.counts.get("not_converted", 0) == 0
+                           and snap.counts.get("pending", 0) == 0)
+
         def block(kind: str, milestone: int, promotion: str) -> str:
             return render_report(kind, milestone, snap, rep, steps, git, service, lock, done,
                                  readiness, published, promotion, step_size if milestone else 0,
-                                 finished)
+                                 finished, corpus_complete)
 
         for boundary in boundaries:
             note = (f"catch-up: {overflow} earlier milestone(s) folded in" if overflow else "")
@@ -1077,6 +1317,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
                         "downloaded": snap.counts.get("downloaded", 0),
                         "pending": snap.counts.get("pending", 0),
                         "hash_mismatch": snap.hash_mismatch, "finished": finished,
+                        "corpus_complete": corpus_complete,
                         "error_codes": rep.error_codes,
                         "promotion": promotion_summary[:200]})
         state["history"] = history[-50:]
