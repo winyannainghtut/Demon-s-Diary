@@ -1,0 +1,91 @@
+# Book 3 — Sea Races War (ပင်လယ်မျိုးနွယ်စစ်ပွဲ) — Ch. 241–433
+
+> **Ch. 241–433 ကို ဘာသာပြန်သည့်အခါ `ref.md` နှင့်အတူ ဤဖိုင်ကို ဖတ်ပါ။** ဤစာအုပ်တွင် ပထမဆုံး ပေါ်လာသော (သို့) အဓိကကျသော အမည်များ ဖြစ်သည်။ ပထမကော်လံ = eng စာလုံးပေါင်း (`/` = အမည်ကွဲ၊ *wiki:* = wiki တွင်သာ)၊ Burmese = ပုံသေ — အမည်ကွဲ မည်သို့ပင် ဖြစ်စေ မပြောင်းရ။ ဤနေရာနှင့် `ref.md` တွင် မတွေ့သော အမည်ကို `grep -i "<name>" ref/glossary.tsv` ဖြင့် ရှာပါ။
+
+**Setting (နောက်ခံ):** ပင်လယ်မျိုးနွယ်၏ ယွင်ချွမ်းကျူးကျော်စစ်၊ လူရိုင်းကျွန်း။
+
+**Source notes:** **ဘာသာပြန်သူ ပြောင်းခြင်း (Ch. ~290–375)** — Savage Ghost Sect (330+)၊ Sea Creature Clan (340+)၊ Beastkin (340+)၊ Master’s Junior (338+)၊ Senior Fellow Apprentice (339+)၊ Crystallization Period (338+)၊ Condensation Period (340+)၊ Real Pellet (340+)၊ Sumeru Snail (340+)၊ Demon Flying Skull (359+)၊ Hell Prison / Divine Thought (360+)၊ Deadly Island / Tai Gang Sword Tactics / Grandmaster Liuyin (375+)၊ spiritual power (290+)။ **မြန်မာ မပြောင်းရ** — gloss သာ eng အတိုင်း။ Ch. 282 နှင့် 287–301 = ခေါင်းစဉ်မဲ့ (`# အခန်း ၂၈၇ (Chapter 287)`)။ Ch. 302–327 = `Translator:` / `Editor:` credit lines — English အတိုင်း ထားပါ။
+
+## Liu Ming's Realm in this Book (လျိုမင်း၏ အဆင့်)
+| Ch. | Realm reached | Note |
+|:---|:---|:---|
+| 245 | **ဝိညာဉ်ဆရာ** | "Advancing to Spirit Master" — Seventh Blue Pure Aura။ |
+
+## Characters (ဇာတ်ကောင်များ)
+| English (eng) | Burmese (Fixed) | Ch. | Note |
+|:---|:---|:---|:---|
+| **Yuan Mo** | **ယွမ်မော်** | 277 | ယွမ်မော်ဂိုဏ်း တည်ထောင်သူ / ခေါင်းဆောင်။ |
+| **Demon Emperor** | **မာရ်ဧကရာဇ်** | 278 | Ch. 278 "Sea Demon Emperor" (ပင်လယ်မိစ္ဆာဧကရာဇ်) နှင့် Ch. 1312+ မာရ်သောင်းချီ၏ "Demon Emperor" (မာရ်ဧကရာဇ်) ကို context ဖြင့် ခွဲပါ။ |
+| **Sea Demon Emperor** | **ပင်လယ်မိစ္ဆာဧကရာဇ်** | 278 | Ch. 278–287 (early translator)။ |
+| **Han Li** | **ဟန်လီ** | 304 | ယွမ်မော်ဂိုဏ်းမှ — *A Record of a Mortal's Journey* ၏ Han Li မဟုတ်။ |
+| **Siren King** | **ပင်လယ်မိစ္ဆာဘုရင်** | 337 | ပင်လယ်မျိုးနွယ်၏ ဘုရင်။ |
+| **Lan Xi** | **လန်ရှီ** | 390 | မဟာမိတ်အဖွဲ့ခေါင်းဆောင်။ |
+| **Yan Luo** | **ယန်လော့** | 390 |  |
+| **Xiao Wu** | **ရှောင်ဝူ** | 395 | Liu Ming ၏ မိတ်ဆွေ (wiki)။ |
+| **Xin Yuan** | **ရှင်ယွမ်** | 397 | သံတုတ်ကြီးသုံးသော ပိန်ပိန်ပါးပါး လူငယ်။ |
+
+## Sects, Clans & Organisations (ဂိုဏ်း၊ မျိုးနွယ်နှင့် အဖွဲ့အစည်းများ)
+| English (eng) | Burmese (Fixed) | Ch. | Note |
+|:---|:---|:---|:---|
+| **Yuan Mo Sect** / Yuanmo Sect / Yuan Demon Sect | **ယွမ်မော်ဂိုဏ်း** | 278 | Yuan Mo၊ Han Li တို့၏ ဂိုဏ်း။ |
+| **Sea Emperor Palace** | **ပင်လယ်ဧကရာဇ်နန်းတော်** | 408 |  |
+
+## Places & Worlds (နေရာနှင့် လောကများ)
+| English (eng) | Burmese (Fixed) | Ch. | Note |
+|:---|:---|:---|:---|
+| **Ten Thousand Bones** / *wiki:* Ten Thousand Bones Cave | **အရိုးသောင်းချီဂူ** | 241 | Seventh Blue Pure Aura ပါသော Aura Pit တည်ရှိရာ (Ch. 241)။ |
+| **endless desert** | **အဆုံးမဲ့ကန္တာရ** | 313 | Lan Xi ဦးဆောင်၍ ဖြတ်ကျော်သော ကန္တာရ (Ch. 423)။ |
+| **Bieyuan Island** | **ပျဲ့ယွမ်ကျွန်း** | 330 |  |
+
+## Techniques & Methods (ကျင့်စဉ်နှင့် မန္တန်များ)
+| English (eng) | Burmese (Fixed) | Ch. | Note |
+|:---|:---|:---|:---|
+| **Dark Prison** | **အမှောင်ထောင်** | 250 | နဂါးကျား ငရဲထောင်ကျင့်စဉ် အဆင့် ၃ ၏ အရည်အချင်း — ရန်သူကို မာယာထဲ ကျစေသည်။ |
+| **Dream Winding Gu** | **အိပ်မက်ရစ် ဂူးမှော်** | 291 | (Gu = အဆိပ်ပိုးမှော် — "ဂူး" ဟု အသံထွက်) |
+| **Illusive Demonic Pupil** | **မာယာမာရ် မျက်ဆန်** | 433 | ကောင်းကင်ကျောက်ပြား (Celestial Tablet) ပေါ်ရှိ ဒေါင်လိုက် မျက်လုံးနက်နှင့် ချိတ်ဆက်ထားသည်။ |
+
+## Treasures, Items & Pills (ရတနာ၊ ပစ္စည်းနှင့် ဆေးလုံးများ)
+| English (eng) | Burmese (Fixed) | Ch. | Note |
+|:---|:---|:---|:---|
+| **Round Sky Stele** / Celestial Tablet | **ကောင်းကင်ကျောက်ပြား** | 322 | ကျောက်ပြားတစ်ခုတည်း — Round Sky Stele (322–324) / Celestial Tablet (427+)။ |
+| **Soul Lock** | **ဝိညာဉ်သော့** | 330 |  |
+| **Nine Skulls Shield** | **ဦးခေါင်းခွံကိုးလုံး ဒိုင်း** | 349 |  |
+| **Golden Fallen Sand** | **ရွှေကျသဲ** | 359 |  |
+| **Bone Wind Awl** | **အရိုးလေ စူး** | 393 |  |
+
+## Terms & Events (ဝေါဟာရနှင့် ဖြစ်ရပ်များ)
+| English (eng) | Burmese (Fixed) | Ch. | Note |
+|:---|:---|:---|:---|
+| **Seventh Blue Pure Aura** | **ခုနစ်ဆင့်ပြာ သန့်စင်အော်ရာ** | 241 | အရိုးသောင်းချီဂူ၏ အော်ရာတွင်းမှ — Liu Ming ဝိညာဉ်ဆရာ ဖြစ်ရန်။ |
+| **Yin Qi** | **ယင်ငွေ့** | 241 |  |
+
+## Returning Names from Earlier Books (ယခင်စာအုပ်များမှ ပြန်ပေါ်သော အမည်များ)
+> ဤစာအုပ်၏ အခန်း ၃ ခန်းနှင့်အထက်တွင် ပေါ်သော အမည်များ — အသေးစိတ်ကို မူလ book ဖိုင်/glossary တွင် ကြည့်ပါ။
+
+| English (eng) | Burmese (Fixed) | First Ch. | Ch. in this book |
+|:---|:---|:---|:---|
+| Zhang Xiuniang | **ကျန်းရှိုနျန်** | 199 | 28 |
+| Cyan Moon Sword | **စိမ်းပြာလ ဓား** | 105 | 24 |
+| Golden Moon Sword | **ရွှေလ ဓား** | 285 |  |
+| Martial Ancestor Yan | **ယန် ဆရာဘိုးတော်** | 106 | 20 |
+| Martial Uncle Yan | **ယန် ဦးရီးတော်** | 106 |  |
+| Gao Chong | **ကောင်ချုံ** | 10 | 15 |
+| Gui Ru Quan / Gui Ruquan | **ကွေ့ရူချွမ်** | 31 | 11 |
+| Leng Yue | **လန်ယွဲ့** | 38 | 11 |
+| Yang Qian | **ယန်ချန်** | 85 | 10 |
+| First Yuan Heavy Water | **မူလယွမ် ရေလေး** | 208 | 8 |
+| Heavy Water Droplet / Heavy Water Bead | **ရေလေးစက်** | 443 |  |
+| Xuanjing | **ရွှမ်ကျင်း** | 158 | 8 |
+| Nine Infant Mountain / Nine Infants Mountain | **ကလေးကိုးဦးတောင်** | 25 | 7 |
+| Pure Aura Qi / Pure Aura / Earthly Aura Qi | **သန့်စင်အော်ရာငွေ့** | 152 | 7 |
+| Firestorm Way / Wind-Fire Sect | **မီးမုန်တိုင်းလမ်းဂိုဏ်း** | 7 | 6 |
+| Lin Caiyu / Lin Caiyun | **လင်ချိုင်ယွီ** | 20 | 6 |
+| Dragon Scale Armor | **နဂါးအကြေးခွံ ချပ်ဝတ်** | 155 | 5 |
+| Hall of Blood | **သွေးခန်းမဂိုဏ်း** | 7 | 5 |
+| Zhu Chi | **ကျူးချီ** | 21 | 5 |
+| Baleful Yin Faction / Yin Sha Faction | **ယင်ဆိုး ဂိုဏ်းခွဲ** | 34 | 4 |
+| Martial Aunt Zhong | **ကျုံး ဒေါ်လေး** | 44 | 4 |
+| Spirit Master Zhong | **ကျုံး ဝိညာဉ်ဆရာ** | 44 |  |
+| Scarlet Dragon / Scarlet Serpent Dragon | **နဂါးနီ** | 53 | 4 |
+| Aura Pit | **အော်ရာတွင်း** | 153 | 3 |
+| Chu Qi | **ချူချီ** | 20 | 3 |

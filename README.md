@@ -1,43 +1,84 @@
-# Demon's Diary — English Markdown Collection
+# Demon's Diary Burmese Translation Repo (魔天记 / Mo Tian Ji)
 
-Project to build a complete, organized English translation of **Demon's Diary**
-(魔天记 / Mo Tian Ji) by **Wang Yu (忘语)** as per-chapter Markdown files for
-future AI processing. Original: ~1,552 chapters, completed.
+ဒီ repo သည် စာရေးဆရာ **Wang Yu (忘语)** ရေးသားခဲ့သော ရှန်းရှ (仙侠) ကျင့်ကြံခြင်းဝတ္ထုကြီး **Demon's Diary (魔天记 / Mo Tian Ji)** ကို **English → Burmese** ဘာသာပြန်ဆိုရန်အတွက် တည်ဆောက်ထားသော project repository ဖြစ်ပါသည်။
 
-> Coordination: OpenClaw (workflow owner) · Implementation: Qwen Code via acpx ·
-> Status: pilot (first 3 chapters) — see progress.json.
+---
 
-## Layout
+## Novel Overview (ဝတ္တုအကျဉ်းချုပ်)
 
-- `eng-chapters/` — one Markdown file per chapter, `chapter-0001.md` … (UTF-8, frontmatter)
-- `scripts/` — `discover.py` (chapter manifest), `download.py` (rate-limited fetch + resume), `convert.py` (deterministic HTML→MD), `validate.py` (QA + checksums)
-- `logs/` — `download.log`, `errors.log`, `validation.log`, `manifest.json`, raw HTML cache in `logs/raw/`
-- `metadata.json` — novel metadata, source definitions, retrieval policy
-- `sources.md` — verified source survey (with live HTTP evidence)
-- `source-evaluation.md` — scoring matrix and source selection rationale
-- `progress.json` — chapter status manifest (pending/downloaded/missing/error + sha256), resume-safe
+**Demon's Diary (魔天记 — မော်ထျန်ကျီ / မာရ်ကောင်းကင်မှတ်တမ်း)** သည် *A Record of a Mortal's Journey to Immortality* ကို ရေးသားခဲ့သော နာမည်ကျော် စာရေးဆရာ **Wang Yu (忘语 — ဝမ်ယွီ)** ၏ တရုတ် Xianxia (ကျင့်ကြံခြင်း) ဝတ္ထုကြီး ဖြစ်ပါသည်။ စာအုပ် ၇ အုပ်၊ အခန်း ၁,၅၅၂ ခန်းဖြင့် ဇာတ်သိမ်းပြီး ဖြစ်ပြီး ဤ repo တွင် အင်္ဂလိပ်ဘာသာပြန် အပြည့်အစုံကို အခြေခံ၍ မြန်မာဘာသာသို့ တစ်ခန်းချင်း ပြန်ဆိုနေခြင်း ဖြစ်ပါသည်။
 
-## Usage
+### ဇာတ်လမ်းအကျဉ်း:
+ဇာတ်လမ်းသည် လူဆိုးကြီးများကို ပို့ထားသော အကျဉ်းကျွန်း **လူရိုင်းကျွန်း** ပေါ်တွင် ငယ်စဉ်ကတည်းက ကြီးပြင်းခဲ့ရသော **လျိုမင်း (柳鸣)** ကို ဗဟိုပြုထားသည်။ ကျွန်း နစ်မြုပ်ပြီး ကျန်ရစ်သူများကို ကျားနက်အစောင့်တပ်က လိုက်ဖမ်းနေစဉ် လျိုမင်း ထွက်ပြေးလာရာ ပိုင်မျိုးနွယ်၏ အစေခံများနှင့် ဆုံသည်။ ထိုအစေခံများ စောင့်ရှောက်ရမည့် သခင်လေး **ပိုင်ချုံထျန်** မှာ သေဆုံးသွားပြီ ဖြစ်ပြီး လျိုမင်းနှင့် ရုပ်ချင်း ဆင်တူနေသည်။ ထို့ကြောင့် လျိုမင်းသည် ပိုင်ချုံထျန်အဖြစ် ဟန်ဆောင်ကာ **လူရိုင်းတစ္ဆေဂိုဏ်း** သို့ ဝင်ရောက်ခဲ့သည်။ ဝိညာဉ်သွေးကြော ၃ ခုသာ ရှိသော အညံ့ဆုံး အရည်အချင်း ဖြစ်သော်လည်း ဝိညာဉ်ပင်လယ်ထဲ ရောက်ရှိလာသော **လျှို့ဝှက်ပူဖောင်း** နှင့် "မစ်ရှင်ရူး" ဟု အခေါ်ခံရလောက်အောင် မနားမနေ ကြိုးစားမှုတို့ဖြင့် တစ်ဆင့်ပြီးတစ်ဆင့် တက်လှမ်းလာခဲ့သည်။
 
-```bash
-python3 scripts/discover.py --dry-run          # plan, no network
-python3 scripts/discover.py ...                # build full chapter manifest
-python3 scripts/download.py --limit 50         # polite fetch (≥2.5s/chapter)
-python3 scripts/convert.py                     # raw HTML -> Markdown
-python3 scripts/validate.py                    # QA, manifest, checksums
+ယွင်ချွမ်းတိုက်၏ ရွှမ်ကျင်းမြို့တော်နှင့် ပင်လယ်မျိုးနွယ်တို့၏ ကျူးကျော်စစ်မှ စတင်ကာ လျိုမင်းသည် တောင်ပင်လယ်ဒေသကို ဖြတ်၍ အလယ်ကောင်းကင်တိုက်ရှိ ရှေးဟောင်းဂိုဏ်းကြီး **ထိုက်ချင်းဂိုဏ်း** ၏ ကျဆင်းငြိမ်သက်တောင်ထွတ်သို့ ရောက်ရှိသည်။ ထို့နောက် မြေအောက်လောက၊ လူရိုင်းနယ်မြေတိုက်နှင့် **မာရ်သောင်းချီတိုက်** အထိ ကျယ်ပြန့်သော လောကကြီးထဲ စွန့်စားရသည်။ ထိုခရီးတွင် လျှို့ဝှက်ပူဖောင်း၏ ယခင်သခင် **မော်ထျန်** ၏ အမှန်တရား ပေါ်လာသည်။ လျိုမင်းသည် ချင်မျိုးနွယ်၏ မျိုးနွယ်သခင် ဖြစ်လာပြီး မာရ်ချောက်နက်နှင့် ရှေးဟောင်းမာရ်လောက၏ လျှို့ဝှက်ချက်များကို ဖော်ထုတ်သည်။ နောက်ဆုံးတွင် သံသရာလောကမှတစ်ဆင့် **ကောင်းကင်ဂူ** ကို ပိုင်ဆိုင်ကာ **ထာဝရအသက်အဆင့်** သို့ ရောက်ရှိခဲ့သည်။ ဖြောင့်မတ်ဟု ဆိုသော ထိုက်ချင်းဂိုဏ်းကပင် "ထာဝရအခမ်းအနား" တွင် ကျာလန်နှင့် ယဲ့ထျန်မေကို ဓားစာခံပြုကာ သူ့ကို ကြံစည်ခဲ့သော်လည်း လျိုမင်းက ထိုအစီအရင်ကို ချိုးဖျက်ခဲ့သည်။
+
+ဇာတ်သိမ်းတွင် လျိုမင်းသည် ဇနီးနှစ်ဦးဖြစ်သော **ကျာလန်** နှင့် **ယဲ့ထျန်မေ** တို့နှင့်အတူ တိတ်ဆိတ်သော နေရာတစ်ခုတွင် နေထိုင်ကာ တက်လှမ်းရန် ပြင်ဆင်နေသည်။ ကလေးများ မွေးဖွားလာချိန်တွင် ကလေး၏ ငိုသံမှလွဲ၍ လောကရှိ အသံအားလုံး ပျောက်ကွယ်သွားပြီး ထိုငိုသံကြောင့် ဉာဏ်အလင်း ပွင့်သွားသည်။ ထို့နောက် အာကာသဝဲဂယက်ထဲ ဝင်ရောက် တက်လှမ်းသွားပြီး ကလေးနှစ်ဦး၏ လည်ပင်းတွင် အဖြူတစ်ကုံး၊ အနက်တစ်ကုံး လည်ဆွဲ ချန်ထားခဲ့သည်။
+
+ဤဝတ္ထုသည် "စွမ်းအား လုံလောက်သရွေ့ မိမိလုပ်ချင်သည်ကို လွတ်လပ်စွာ လုပ်နိုင်သည်" (Ch. 6) နှင့် "ပုန်းကွယ်နိုင်လေ ကောင်းလေ" (Ch. 10) ဟူသော လူရိုင်းကျွန်း၏ ရှင်သန်ရေး သင်ခန်းစာမှ စတင်သည်။ ပါရမီထက် ကြိုးစားမှု၊ အဖြူအမည်း မကွဲသော ကိုယ်ကျင့်တရား၊ ကျေးဇူးဆပ်ခြင်းနှင့် ရန်ချေခြင်းတို့ကို ဖြတ်သန်းကာ နောက်ဆုံးတွင် ထာဝရကို ကျော်လွန်ရန် သော့ချက်မှာ တိုက်ပွဲ သို့မဟုတ် ရတနာ မဟုတ်ဘဲ သာမန်ဘဝ၏ ငိုသံတစ်ခုသာ ဖြစ်ကြောင်း ပြသထားသော ဒဿနိကဝတ္ထုကြီး ဖြစ်ပါသည်။
+
+> ⚠️ အထက်ပါ အကျဉ်းချုပ်တွင် ဇာတ်သိမ်းအထိ spoiler ပါဝင်ပါသည်။
+
+---
+
+## Repository Structure (ဖိုင်တွဲစနစ်)
+
+```text
+d:\Demon-s-Diary\
+├── .github/workflows/      # GitHub Actions CI/CD (GitHub Pages auto-deploy)
+├── reader/                 # Static web reader (PWA, offline cache, mobile-friendly)
+├── eng/                    # English source chapters (0001-0100/0001.md – 1501-1600/1552.md)
+├── burmese/                # Burmese translated chapters (same layout as eng/)
+├── ref.md                  # Core translation reference (read for every chapter)
+├── ref/                    # Per-book references (book-1.md … book-7.md) + glossary.tsv
+├── SKILL.md                # AI Agent translation skill & system instructions
+├── track.md                # Translation progress tracker (Single Source of Truth)
+├── README.md               # Repository overview and documentation
+└── .gitignore              # Git ignore rules
 ```
 
-All scripts support `--dry-run`. Downloads resume from `progress.json` and
-atomic-write every artifact. No chapter text is sent to any LLM during
-retrieval/conversion; processing is deterministic.
+- **`reader/`**: Markdown အခန်းများကို browser တွင် အလွယ်တကူ ဖတ်ရှုနိုင်သော Web Reader (PWA / Offline cache အထောက်အပံ့ပါဝင်သည်)။
+- **`.github/workflows/deploy-pages.yml`**: `main` သို့ push ပြုလုပ်လိုက်တိုင်း GitHub Pages သို့ Reader website ကို အလိုအလျောက် build လုပ်ပြီး deploy ပေးမည့် GitHub Actions Pipeline။
+- **`eng/`**: အင်္ဂလိပ် အခန်းများ (စုစုပေါင်း ၁,၅၅၂ ခန်း)။ အခန်း ၁၀၀ စီကို folder တစ်ခုစီ (`0001-0100/`, `0101-0200/`, … `1501-1600/`) ခွဲထားပြီး ဖိုင်အမည်များမှာ 4-digit zero-padded အခန်းနံပါတ် (`0001.md` = Chapter 1 … `1552.md` = Chapter 1552) ဖြစ်သည်။ ဖိုင်တိုင်း၏ ထိပ်တွင် မူရင်း source URL ပါဝင်သော YAML frontmatter ရှိသည် (Reader က ၎င်းကို မပြပါ)။
+- **`burmese/`**: မြန်မာဘာသာပြန် အခန်းများ။ English ဖိုင်များနှင့် folder နှင့် ဖိုင်အမည် တစ်ထပ်တည်း တူညီစွာ (`burmese/0001-0100/0001.md` စသဖြင့်) သိမ်းဆည်းမည်။
+- **`ref.md`**: အခန်းတိုင်းတွင် ဖတ်ရမည့် **Core** အကိုးအကား — စာအုပ်နှင့် အခန်းအပိုင်းအခြား ဇယား၊ ကျင့်စဉ်အဆင့်လှေကား၊ ခေါ်ဝေါ်သုံးနှုန်းပုံ၊ ပစ္စည်းအဆင့်၊ ဝတ္ထုတစ်လျှောက်လုံး ပါသော အဓိကအမည်များနှင့် pinyin → မြန်မာ အသံထွက်ဇယား။
+- **`ref/book-1.md` … `ref/book-7.md`**: စာအုပ်တစ်အုပ်ချင်းစီ၏ ဇာတ်ကောင်၊ ဂိုဏ်း၊ နေရာ၊ ကျင့်စဉ်နှင့် ရတနာ ဝေါဟာရဇယားများ။ ဘာသာပြန်နေသော အခန်း၏ စာအုပ်ဖိုင် တစ်ခုတည်းကိုသာ ဖတ်ရမည် (token ချွေတာရန်)။
+- **`ref/glossary.tsv`**: ဝတ္ထုတစ်ခုလုံး၏ အမည်အားလုံး (English → မြန်မာ) တစ်ကြောင်းတစ်ခု။ `grep -i` ဖြင့် ရှာရန်ဖြစ်ပြီး အမည်အသစ်တွေ့လျှင် ဤဖိုင်နှင့် သက်ဆိုင်ရာ book ဖိုင်တွင် ထပ်ဖြည့်ရမည်။
+- Reference ဖိုင်များကို [Demon's Diary fandom wiki](https://demons-diary-wang-yu.fandom.com/wiki/Demon%27s_Diary_(Wang_Yu)_Wiki) မှ အချက်အလက်များအား `eng/` စာသားနှင့် တိုက်စစ်ပြီး စုစည်းထားသည် (eng စာလုံးပေါင်းကို ဦးစားပေးပြီး wiki အမည်ကို alias အဖြစ် မှတ်ထားသည်)။
+- **`SKILL.md`**: ဘာသာပြန် AI Agent လိုက်နာရမည့် ဘာသာစကားလေသံ၊ စည်းမျဉ်းများ၊ ဇာတ်ကောင်အလိုက် စကားပြောဟန်များနှင့် အသုံးအနှုန်းဇယားများ။
+- **`track.md`**: ဘာသာပြန်ပြီးစီးမှု အခြေအနေ (Progress tracker)။
 
-## Legal & access notes
+---
 
-- The English translation hosted on the chosen source is an **unofficial fan
-  translation**; the official license belongs to Gravity Tales/WebNovel. This
-  collection is for personal research use — do not redistribute.
-- WuxiaDreams robots.txt sets `Content-Signal: ai-train=no, use=reference`.
-  The reference-scale pilot (3 chapters) is complete; **bulk retrieval requires
-  an explicit owner decision** acknowledging that signal.
-- Sources protected by paywalls or bot challenges (WebNovel, NovelUpdates,
-  WTR-LAB) were evaluated but excluded — never bypassed.
+## Translation Guidelines (ဘာသာပြန် လမ်းညွှန်ချက် အကျဉ်း)
+
+ဘာသာပြန်ဆိုရာတွင် အောက်ပါ guide နှစ်ခုကို မဖြစ်မနေ လိုက်နာရမည်-
+1. [`SKILL.md`](SKILL.md)
+2. [`ref.md`](ref.md) + သက်ဆိုင်ရာ `ref/book-N.md` + လိုအပ်လျှင် `ref/glossary.tsv`
+
+### အဓိက စည်းမျဉ်းများ:
+1. **ဝေါဟာရ တသမတ်တည်းဖြစ်ရမည် (Strict Glossary):** English ဘာသာပြန်သူ အများအပြားကြောင့် အမည်တစ်ခုကို စာလုံးပေါင်း နှစ်မျိုးသုံးမျိုး ရေးထားတတ်သည် (ဥပမာ *Barbarian Ghost Sect* / *Savage Ghost Sect*)။ မြန်မာတွင် တစ်ခုတည်းသော အမည်ကိုသာ reference ဖိုင်များအတိုင်း သုံးရမည်။
+2. **အခန်းတစ်ခန်းလုံး ပြန်ဆိုရမည်:** အကျဉ်းချုပ်ခြင်း၊ ချန်လှပ်ခြင်း၊ ဖြတ်တောက်ခြင်း မပြုရ။
+3. **ဖိုင်ပုံစံ:** English ဖိုင်၏ frontmatter ကို မပြောင်းဘဲ ထိပ်ဆုံးတွင် ထားရမည်။ ခေါင်းစဉ်ပုံစံ — `# အခန်း ၁ - [Burmese Title] (Chapter 1 - [English Title])` (Chinese ခေါင်းစဉ် မထည့်ရ — အတည်ပြုထားသည့် Chinese ခေါင်းစဉ် မရှိပါ)။
+4. **Progress:** Batch တစ်ခုပြီးတိုင်း `track.md` ကို update လုပ်ရမည်။
+
+---
+
+## English Source (မူရင်း English စာသား)
+
+- **Provenance:** chapters 1–1284 — wuxiadreams.com; 930/931/946/1079/1139 နှင့် 1285–1552 — freewebnovel.net; 1185–1188 — wuxiaworld.site။ Host သုံးခုလုံးတွင် ဘာသာပြန်တစ်ခုတည်း ဖြစ်ပြီး chapter 1 ကို host များကြား စကားလုံးတိုင်း တူညီကြောင်း စစ်ဆေးပြီးမှ ပေါင်းထားသည်။ ဖိုင်တစ်ခုစီ၏ frontmatter တွင် `chapter:`, `url_number:`, `source:` ပါဝင်သည်။
+- **1323 / 1324:** မူရင်းတရုတ်တွင် `第1324章` မရှိပါ (Qidian က အခန်းနှစ်ခန်းကို `1323` ဟု နံပါတ်တပ်ထားသည်)။ English edition တွင် *Light Door* တစ်ခန်းသာ ပါသဖြင့် နံပါတ်ဆက်တိုက်ဖြစ်စေရန် ၎င်းကို scene break နေရာတွင် ဖိုင်နှစ်ခုခွဲထားသည် — `1323.md` = *Light Door*, `1324.md` = *Light Door (Part 2)*။ စာသား ထပ်ဖြည့်ခြင်း၊ ဖယ်ခြင်း မရှိပါ။
+- **Collection status:** English ၁,၅၅၂ ဖိုင် ပြည့်စုံပြီး ဖြစ်သည်။ Download/validation pipeline (scripts, logs, reports) ကို ဤ repo မှ ဖယ်ရှားလိုက်ပြီ ဖြစ်ပြီး လိုအပ်ပါက git history (commit `e81148b`) တွင် ပြန်ရှာနိုင်သည်။
+- **License:** English ဘာသာပြန်၏ တရားဝင်လိုင်စင်မှာ Gravity Tales / WebNovel ပိုင်ဖြစ်သည်။ ဤ collection ကို ကိုယ်ပိုင် သုတေသနနှင့် ဘာသာပြန်ရန်အတွက်သာ အသုံးပြုသည်။
+
+---
+
+## Web Reader
+
+Local တွင် ဖွင့်ရန် (repo root မှ):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\reader\run_reader.ps1
+```
+
+ထို့နောက် `http://localhost:8000/reader/` ကို ဖွင့်ပါ။ `eng/` သို့မဟုတ် `burmese/` တွင် အခန်းအသစ် ထည့်ပြီးတိုင်း `python reader/generate_manifest.py` ဖြင့် `reader/manifest.json` ကို ပြန်ထုတ်ပါ (GitHub Pages deploy တွင် အလိုအလျောက် ထုတ်ပေးသည်)။

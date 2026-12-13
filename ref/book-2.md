@@ -1,0 +1,79 @@
+# Book 2 — Thundering Xuanjin (ရွှမ်ကျင်းကို လှုပ်ခါစေခြင်း) — Ch. 151–240
+
+> **Ch. 151–240 ကို ဘာသာပြန်သည့်အခါ `ref.md` နှင့်အတူ ဤဖိုင်ကို ဖတ်ပါ။** ဤစာအုပ်တွင် ပထမဆုံး ပေါ်လာသော (သို့) အဓိကကျသော အမည်များ ဖြစ်သည်။ ပထမကော်လံ = eng စာလုံးပေါင်း (`/` = အမည်ကွဲ၊ *wiki:* = wiki တွင်သာ)၊ Burmese = ပုံသေ — အမည်ကွဲ မည်သို့ပင် ဖြစ်စေ မပြောင်းရ။ ဤနေရာနှင့် `ref.md` တွင် မတွေ့သော အမည်ကို `grep -i "<name>" ref/glossary.tsv` ဖြင့် ရှာပါ။
+
+**Setting (နောက်ခံ):** ရွှမ်ကျင်းမြို့တော် (မဟာရွှမ်နိုင်ငံ)။
+
+**Source notes:** Ch. 153 ခေါင်းစဉ် `# Book 2- Chapter 153: Pure Aura Qi` — `Book 2-` ကို ဖြုတ်ပါ (SKILL.md §2)။ Great Symbol Sword Technique / Sword Spirit Embryo / Dragon Tiger Hell Method စတင်ပေါ် (Ch. 162)။
+
+## Characters (ဇာတ်ကောင်များ)
+| English (eng) | Burmese (Fixed) | Ch. | Note |
+|:---|:---|:---|:---|
+| **Bai Xinliu** | **ပိုင်ရှင်လျို** | 165 | ပိုင်မျိုးနွယ်။ |
+| **Qian Ming** | **ချန်မင်း** | 169 | Liu Ming ၏ အသွင်ပြောင်းအမည် (Ch. 169–193)။ |
+| **Third Marquis** | **တတိယ မာကွစ်** | 173 | ရွှမ်ကျင်း (Ch. 173–234)။ |
+| **Qiu Longzi** | **ချိုလုံကျစ်** | 187 | ရွှမ်ကျင်း (Book 2)။ |
+| **Hu Chunniang** | **ဟူချွန်နျန်** | 196 | Ye Tianmei ၏ တပည့် (wiki)။ |
+| **Zhang Xiuniang** | **ကျန်းရှိုနျန်** | 199 | ကောင်းကင်လဂိုဏ်း။ |
+
+## Sects, Clans & Organisations (ဂိုဏ်း၊ မျိုးနွယ်နှင့် အဖွဲ့အစည်းများ)
+| English (eng) | Burmese (Fixed) | Ch. | Note |
+|:---|:---|:---|:---|
+| **Hundred Spirit House** | **ဝိညာဉ်ရာချီအိမ်တော်** | 171 | Book 2 (ရွှမ်ကျင်း)။ |
+| **Black Spirit Group** | **ဝိညာဉ်နက်အဖွဲ့** | 175 | Book 2 (ရွှမ်ကျင်း)။ |
+| **Gold Spirit Guest** | **ရွှေဝိညာဉ်ဧည့်သည်** | 184 | Book 2။ |
+
+## Places & Worlds (နေရာနှင့် လောကများ)
+| English (eng) | Burmese (Fixed) | Ch. | Note |
+|:---|:---|:---|:---|
+| **Walls of Shadows** | **အရိပ်တံတိုင်း** | 153 |  |
+| **Xuanjing** / *wiki:* Xuanjin | **ရွှမ်ကျင်း** | 158 | Book 2 ၏ အဓိကနေရာ — Liu Ming သည် ဂိုဏ်း၏ ကြီးကြပ်သူ (supervisor) အဖြစ် (wiki)။ |
+
+## Techniques & Methods (ကျင့်စဉ်နှင့် မန္တန်များ)
+| English (eng) | Burmese (Fixed) | Ch. | Note |
+|:---|:---|:---|:---|
+| **Demonic Heart Method** | **မာရ်နှလုံးကျင့်စဉ်** | 151 |  |
+| **Interchangeable Bone Technique** | **အရိုးလဲလှယ်ကျင့်စဉ်** | 163 |  |
+| **Thirteen Puppet Tricks** | **ရုပ်သေး ၁၃ လှည့်ကွက်** | 202 |  |
+
+## Treasures, Items & Pills (ရတနာ၊ ပစ္စည်းနှင့် ဆေးလုံးများ)
+| English (eng) | Burmese (Fixed) | Ch. | Note |
+|:---|:---|:---|:---|
+| **Dragon Scale Armor** | **နဂါးအကြေးခွံ ချပ်ဝတ်** | 155 |  |
+| **First Yuan Heavy Water** | **မူလယွမ် ရေလေး** | 208 | အလွန်လေးလံသော ရေမှော်ပစ္စည်း။ |
+| **Heavy Water Droplet** / Heavy Water Bead | **ရေလေးစက်** | 443 |  |
+| **Water Flag** | **ရေအလံ** | 222 |  |
+
+## Terms & Events (ဝေါဟာရနှင့် ဖြစ်ရပ်များ)
+| English (eng) | Burmese (Fixed) | Ch. | Note |
+|:---|:---|:---|:---|
+| **Pure Aura Qi** / Pure Aura / Earthly Aura Qi | **သန့်စင်အော်ရာငွေ့** | 152 | ဝိညာဉ်ဆရာအဆင့် တက်ရန် လိုအပ်သော အထူးစွမ်းအင်။ |
+| **Aura Pit** | **အော်ရာတွင်း** | 153 | Pure Aura Qi ထွက်ရာ နေရာ။ |
+
+## Returning Names from Earlier Books (ယခင်စာအုပ်များမှ ပြန်ပေါ်သော အမည်များ)
+> ဤစာအုပ်၏ အခန်း ၃ ခန်းနှင့်အထက်တွင် ပေါ်သော အမည်များ — အသေးစိတ်ကို မူလ book ဖိုင်/glossary တွင် ကြည့်ပါ။
+
+| English (eng) | Burmese (Fixed) | First Ch. | Ch. in this book |
+|:---|:---|:---|:---|
+| Cyan Moon Sword | **စိမ်းပြာလ ဓား** | 105 | 12 |
+| Golden Moon Sword | **ရွှေလ ဓား** | 285 |  |
+| Gao Chong | **ကောင်ချုံ** | 10 | 10 |
+| Lin Caiyu / Lin Caiyun | **လင်ချိုင်ယွီ** | 20 | 10 |
+| Martial Aunt Zhong | **ကျုံး ဒေါ်လေး** | 44 | 9 |
+| Spirit Master Zhong | **ကျုံး ဝိညာဉ်ဆရာ** | 44 |  |
+| Spirit Master Lei | **လေ့ ဝိညာဉ်ဆရာ** | 15 | 9 |
+| Martial Uncle Lei | **လေ့ ဦးရီးတော်** | 92 |  |
+| Du Hai | **တုဟိုင်** | 34 | 7 |
+| Mu Clan | **မူမျိုးနွယ်** | 8 | 7 |
+| Nine Infant Mountain / Nine Infants Mountain | **ကလေးကိုးဦးတောင်** | 25 | 7 |
+| Gui Ru Quan / Gui Ruquan | **ကွေ့ရူချွမ်** | 31 | 6 |
+| Martial Ancestor Yan | **ယန် ဆရာဘိုးတော်** | 106 | 6 |
+| Martial Uncle Yan | **ယန် ဦးရီးတော်** | 106 |  |
+| Jade Shadow Needle | **ကျောက်စိမ်းအရိပ် အပ်** | 87 | 5 |
+| Mu Ming Zhu / Mu Mingzhu | **မူမင်းကျူး** | 8 | 5 |
+| Scarlet Dragon / Scarlet Serpent Dragon | **နဂါးနီ** | 53 | 5 |
+| Zhu Chi | **ကျူးချီ** | 21 | 4 |
+| Bai Yaner / Bai Yan Er / Bai Yan’er | **ပိုင်ယန်အာ** | 9 | 3 |
+| Black Tiger Guard | **ကျားနက်အစောင့်တပ်** | 1 | 3 |
+| Life and Death Trial | **အသေအရှင် စမ်းသပ်ပွဲ** | 19 | 3 |
+| Yang Qian | **ယန်ချန်** | 85 | 3 |
