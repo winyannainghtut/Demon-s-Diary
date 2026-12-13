@@ -48,8 +48,12 @@ RAW_DIR: Path = LOGS_DIR / "raw"
 ENG_DIR: Path = BASE_DIR / "eng-chapters"
 PROGRESS_PATH: Path = BASE_DIR / "progress.json"
 METADATA_PATH: Path = BASE_DIR / "metadata.json"
-DOWNLOAD_LOG_PATH: Path = LOGS_DIR / "download.log"
-ERRORS_LOG_PATH: Path = LOGS_DIR / "errors.log"
+#: Append-only diagnostics. ``DEMONS_DIARY_DIAG_LOG_DIR`` redirects them so an
+#: offline orchestration pass (milestone_sync) can run the other scripts without
+#: appending a single line into the live service's ``logs/download.log``.
+DIAG_LOG_DIR: Path = Path(os.environ.get("DEMONS_DIARY_DIAG_LOG_DIR") or LOGS_DIR)
+DOWNLOAD_LOG_PATH: Path = DIAG_LOG_DIR / "download.log"
+ERRORS_LOG_PATH: Path = DIAG_LOG_DIR / "errors.log"
 VALIDATION_LOG_PATH: Path = LOGS_DIR / "validation.log"
 MANIFEST_PATH: Path = LOGS_DIR / "manifest.json"
 
@@ -65,6 +69,7 @@ __all__ = [
     "ENG_DIR",
     "PROGRESS_PATH",
     "METADATA_PATH",
+    "DIAG_LOG_DIR",
     "DOWNLOAD_LOG_PATH",
     "ERRORS_LOG_PATH",
     "VALIDATION_LOG_PATH",

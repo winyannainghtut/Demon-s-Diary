@@ -1,13 +1,13 @@
 {
   "blocking": [
-    "1013 manifest row(s) still pending",
-    "cache reaches url-539 of 1276"
+    "911 manifest row(s) still pending",
+    "cache reaches url-641 of 1276"
   ],
   "confirmation_status": "provisional",
   "confirmed": false,
   "counts_by_reason": {
-    "cached_unvalidated": 91,
-    "not_yet_cached": 1013
+    "cached_unvalidated": 136,
+    "not_yet_cached": 911
   },
   "coverage_target": "full 1..1276 source parse",
   "explicit_part_pages": [],
@@ -378,412 +378,184 @@
       "title_number": 538
     },
     {
-      "reason": "not_yet_cached",
-      "title_number": 540
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 541
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 542
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 543
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 544
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 545
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 546
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 547
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 548
-    },
-    {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 549
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 550
     },
     {
-      "reason": "not_yet_cached",
-      "title_number": 551
-    },
-    {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 552
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 553
     },
     {
-      "reason": "not_yet_cached",
-      "title_number": 554
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 555
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 556
-    },
-    {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 557
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 558
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 559
     },
     {
-      "reason": "not_yet_cached",
-      "title_number": 560
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 561
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 562
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 563
-    },
-    {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 564
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 565
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 566
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 567
     },
     {
-      "reason": "not_yet_cached",
-      "title_number": 568
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 569
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 570
-    },
-    {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 571
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 572
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 573
     },
     {
-      "reason": "not_yet_cached",
-      "title_number": 574
-    },
-    {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 575
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 576
     },
     {
-      "reason": "not_yet_cached",
-      "title_number": 577
-    },
-    {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 578
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 579
     },
     {
-      "reason": "not_yet_cached",
-      "title_number": 580
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 581
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 582
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 583
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 584
-    },
-    {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 585
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 586
     },
     {
-      "reason": "not_yet_cached",
-      "title_number": 587
-    },
-    {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 588
     },
     {
-      "reason": "not_yet_cached",
-      "title_number": 589
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 590
-    },
-    {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 591
     },
     {
-      "reason": "not_yet_cached",
-      "title_number": 592
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 593
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 594
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 595
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 596
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 597
-    },
-    {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 598
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 599
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 600
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 601
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 602
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 603
     },
     {
-      "reason": "not_yet_cached",
-      "title_number": 604
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 605
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 606
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 607
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 608
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 609
-    },
-    {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 610
     },
     {
-      "reason": "not_yet_cached",
-      "title_number": 611
-    },
-    {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 612
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 613
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 614
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 615
     },
     {
-      "reason": "not_yet_cached",
-      "title_number": 616
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 617
-    },
-    {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 618
     },
     {
-      "reason": "not_yet_cached",
-      "title_number": 619
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 620
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 621
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 622
-    },
-    {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 623
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 624
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 625
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 626
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 627
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 628
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 629
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 630
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 631
     },
     {
-      "reason": "not_yet_cached",
-      "title_number": 632
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 633
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 634
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 635
-    },
-    {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 636
     },
     {
-      "reason": "not_yet_cached",
+      "reason": "cached_unvalidated",
       "title_number": 637
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 638
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 639
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 640
-    },
-    {
-      "reason": "not_yet_cached",
-      "title_number": 641
     },
     {
       "reason": "not_yet_cached",
@@ -4430,13 +4202,13 @@
       "title_number": 1552
     }
   ],
-  "missing_count": 1104,
+  "missing_count": 1047,
   "numbering": "title_number",
   "range": [
     1,
     1552
   ],
-  "snapshot_sha256": "63fc04f272e2960f1781a6c8f6e6b7ddffdee2944558435706215f8e1ddfafac",
+  "snapshot_sha256": "b6f2b79851dce6227268f7d181754f15e9b04487f9aa727079f894bf51bd5ae2",
   "source_last_url": 1276,
   "source_range_exhausted": false
 }
