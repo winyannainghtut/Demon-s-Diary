@@ -1,16 +1,16 @@
 {
   "counts": {
-    "downloaded": 1142,
-    "pending": 410
+    "downloaded": 1205,
+    "pending": 347
   },
   "expected_chapters": 1552,
   "rows": 1552,
-  "snapshot_sha256": "4d4400fde622db91983b34214c4a2280b7d7ccdea454df2f69304c96649d004e",
+  "snapshot_sha256": "d5e0631f5811b2120f0cb52e437ae1233a626bd580c4a2243f60c62b0eca073b",
   "source": "wuxiadreams",
   "unverified_cache": 0,
-  "validated": 1141,
+  "validated": 1204,
   "validated_error": 1,
-  "validated_passing": 732,
-  "validated_warn": 409,
-  "verified_cache": 1142
+  "validated_passing": 782,
+  "validated_warn": 422,
+  "verified_cache": 1205
 }

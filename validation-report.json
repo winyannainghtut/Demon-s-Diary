@@ -7993,49 +7993,490 @@
       "status": "ok",
       "title_number": 1146,
       "url_number": 1142
+    },
+    {
+      "file": "chapter-1147.md",
+      "sha": "1667fdfd853fef02867e5a22c7cc4ade2c898b021b67e53fa7a48c2b91420ea3",
+      "status": "ok",
+      "title_number": 1147,
+      "url_number": 1143
+    },
+    {
+      "file": "chapter-1148.md",
+      "sha": "80ce18dad4f93fb73841f45e86ce1fcf9eef85c45b36a976aaa9eed0aad88e5c",
+      "status": "ok",
+      "title_number": 1148,
+      "url_number": 1144
+    },
+    {
+      "file": "chapter-1149.md",
+      "sha": "5ffebd611cd00afafa4f8045bc56919fa5d2bad15af82863a6dd006532fe36bc",
+      "status": "ok",
+      "title_number": 1149,
+      "url_number": 1145
+    },
+    {
+      "file": "chapter-1150.md",
+      "sha": "194fbd04c7e4a1c1e02c286a5e33f357d47a038f9a087d10ac1c7cf72c98d62c",
+      "status": "ok",
+      "title_number": 1150,
+      "url_number": 1146
+    },
+    {
+      "file": "chapter-1151.md",
+      "sha": "1064ffee2fbec89ed3745ffb865e72f701be135bdec542d78886bc667e659a76",
+      "status": "ok",
+      "title_number": 1151,
+      "url_number": 1147
+    },
+    {
+      "file": "chapter-1152.md",
+      "sha": "dbfba8b442eb508737aa8e1e348473baa0dae9cf42a36f7b1cf22f47f7dc7028",
+      "status": "ok",
+      "title_number": 1152,
+      "url_number": 1148
+    },
+    {
+      "file": "chapter-1153.md",
+      "sha": "279fe06f60b6dd02f505c0bb2a456cd416746888debf8da19d312bc7949bb6cf",
+      "status": "ok",
+      "title_number": 1153,
+      "url_number": 1149
+    },
+    {
+      "file": "chapter-1154.md",
+      "sha": "62e8d20cdcc7ef88693d845a8275edd3c7076b83d10a24597452094ccf6625f4",
+      "status": "warn",
+      "title_number": 1154,
+      "url_number": 1150
+    },
+    {
+      "file": "chapter-1155.md",
+      "sha": "40024c8c9d1e6e7ef1748a2746e6e8f56f4436d41663d5dc380a0328ead39dcd",
+      "status": "ok",
+      "title_number": 1155,
+      "url_number": 1151
+    },
+    {
+      "file": "chapter-1156.md",
+      "sha": "2023f6da62e7338363b61073ece1689018dc0db4fccdd75940ad22554a36de8b",
+      "status": "warn",
+      "title_number": 1156,
+      "url_number": 1152
+    },
+    {
+      "file": "chapter-1157.md",
+      "sha": "a1ec437b7c6cf17994e816d20b3fabae6bcaed3964889efe03713a99ea4d99c4",
+      "status": "ok",
+      "title_number": 1157,
+      "url_number": 1153
+    },
+    {
+      "file": "chapter-1158.md",
+      "sha": "f79754e29bfbf56eac2a3d0565c703542d795d7fc93c3f9cd2b755cbc5f78e9b",
+      "status": "ok",
+      "title_number": 1158,
+      "url_number": 1154
+    },
+    {
+      "file": "chapter-1159.md",
+      "sha": "9cd5d22f01fb3889726054ddebfb966cc49215f23fe817841ea85b274b7093a0",
+      "status": "ok",
+      "title_number": 1159,
+      "url_number": 1155
+    },
+    {
+      "file": "chapter-1160.md",
+      "sha": "01fd65d479ab6552913940bef8b38be027c4ac09dc467f0efe0cedc8075218ec",
+      "status": "ok",
+      "title_number": 1160,
+      "url_number": 1156
+    },
+    {
+      "file": "chapter-1161.md",
+      "sha": "5a565f6f79058d7d5fedf641bc502aac6c782c304803bd07383181c2529add85",
+      "status": "warn",
+      "title_number": 1161,
+      "url_number": 1157
+    },
+    {
+      "file": "chapter-1162.md",
+      "sha": "278e06d4f2ffb430995b8ff5a5f2f168be8ebf3a9135b82d9cd24b42c0e13b9e",
+      "status": "ok",
+      "title_number": 1162,
+      "url_number": 1158
+    },
+    {
+      "file": "chapter-1163.md",
+      "sha": "de2ccf943e14f2cc4cea066da404a0ddfe5f60aa0ad76afd41f282693f02cb6f",
+      "status": "warn",
+      "title_number": 1163,
+      "url_number": 1159
+    },
+    {
+      "file": "chapter-1164.md",
+      "sha": "05c307a53ec3b50dc0ec89ef37dddd844547c26f7ae0d019abc0448fc7737c0d",
+      "status": "ok",
+      "title_number": 1164,
+      "url_number": 1160
+    },
+    {
+      "file": "chapter-1165.md",
+      "sha": "337e399a3171330a50f92a7c954babdad5d6e290bd8ca9f09d685a19d8bbfb9b",
+      "status": "ok",
+      "title_number": 1165,
+      "url_number": 1161
+    },
+    {
+      "file": "chapter-1166.md",
+      "sha": "36733ab0a6899aced5f51f1927f01b1cacba76b2e308c459b4e0b4bba7969eca",
+      "status": "ok",
+      "title_number": 1166,
+      "url_number": 1162
+    },
+    {
+      "file": "chapter-1167.md",
+      "sha": "badecc4a8cbbd5f94380b75cda2eb4c56af24dbf4ee3e3967460705cc20aefde",
+      "status": "ok",
+      "title_number": 1167,
+      "url_number": 1163
+    },
+    {
+      "file": "chapter-1168.md",
+      "sha": "2906b2c0a5c0b5efa510a33866e8e4e3862f64563751a330a50ecc800b326a80",
+      "status": "ok",
+      "title_number": 1168,
+      "url_number": 1164
+    },
+    {
+      "file": "chapter-1169.md",
+      "sha": "a94e7e76a0bbf0a7616b62557d137ba0edcfeb7121b0678a58a79e927cdc4b93",
+      "status": "ok",
+      "title_number": 1169,
+      "url_number": 1165
+    },
+    {
+      "file": "chapter-1170.md",
+      "sha": "def15919ba0a6b4a68a599d2fd04fb549b2f0bff06e68aa95b03c7603ac527b9",
+      "status": "ok",
+      "title_number": 1170,
+      "url_number": 1166
+    },
+    {
+      "file": "chapter-1171.md",
+      "sha": "fc394623567030b0951aac7ac38bce56cc8392ee31ed108d7a4ac5042ad61f3b",
+      "status": "warn",
+      "title_number": 1171,
+      "url_number": 1167
+    },
+    {
+      "file": "chapter-1172.md",
+      "sha": "e22ad9a9c2609ded51d41c61d54b9d9f4f132ab88092652b38dc4a2601c75b9b",
+      "status": "warn",
+      "title_number": 1172,
+      "url_number": 1168
+    },
+    {
+      "file": "chapter-1173.md",
+      "sha": "28aa12b65c58ce3032d257212fffc90ebee2a1bab4577d3bf3427a79d3951c9d",
+      "status": "ok",
+      "title_number": 1173,
+      "url_number": 1169
+    },
+    {
+      "file": "chapter-1174.md",
+      "sha": "ef0390a67b32ce15cc73070c0c3756a0eafa536d83b41093c0b12180d1f33880",
+      "status": "warn",
+      "title_number": 1174,
+      "url_number": 1170
+    },
+    {
+      "file": "chapter-1175.md",
+      "sha": "d1707ff84c9462cdea2545473db734ed06717b99dec3d7b6d487990e7641ec2a",
+      "status": "ok",
+      "title_number": 1175,
+      "url_number": 1171
+    },
+    {
+      "file": "chapter-1176.md",
+      "sha": "78ecdf3a8992a96925e212186c1c4f36f0c0b3c2ea678697176ddab9f5955338",
+      "status": "warn",
+      "title_number": 1176,
+      "url_number": 1172
+    },
+    {
+      "file": "chapter-1177.md",
+      "sha": "375280bb08ccdf70e6c4615c4de7db5bda64ff443349fad96467d4dbddaf1622",
+      "status": "warn",
+      "title_number": 1177,
+      "url_number": 1174
+    },
+    {
+      "file": "chapter-1178.md",
+      "sha": "df6d4b6d90a3160b73442a700f57199f71cdf18587bf396b7078729f1385d3ba",
+      "status": "ok",
+      "title_number": 1178,
+      "url_number": 1175
+    },
+    {
+      "file": "chapter-1179.md",
+      "sha": "2f8345ebbf24a03e4c610de6139e15994f89fb038ce3d89b0fd6228f2597e09f",
+      "status": "ok",
+      "title_number": 1179,
+      "url_number": 1176
+    },
+    {
+      "file": "chapter-1180.md",
+      "sha": "ab988b9cbefa1b0e26f5568f6ed9435989e447a44378840dcda8eb8ce69323d7",
+      "status": "ok",
+      "title_number": 1180,
+      "url_number": 1177
+    },
+    {
+      "file": "chapter-1181.md",
+      "sha": "146c391a2df1efd255d67809f02993627a353943d604bf863124bee4b54e2468",
+      "status": "ok",
+      "title_number": 1181,
+      "url_number": 1178
+    },
+    {
+      "file": "chapter-1182.md",
+      "sha": "1d5c3ea625d4db136c8a0b545ed4fce798663f084366bd21476b7e379c645ad6",
+      "status": "warn",
+      "title_number": 1182,
+      "url_number": 1179
+    },
+    {
+      "file": "chapter-1183.md",
+      "sha": "f7b52485ce8c7bad7aacd13400707eab0b8be148a63f22a29ec482da74a3537a",
+      "status": "ok",
+      "title_number": 1183,
+      "url_number": 1180
+    },
+    {
+      "file": "chapter-1184.md",
+      "sha": "0f7bdaf900b158f0d79146928b2d9f4cb54b3493d93d848da0ecc7bb5df56883",
+      "status": "ok",
+      "title_number": 1184,
+      "url_number": 1173
+    },
+    {
+      "file": "chapter-1189.md",
+      "sha": "7aef895223d87a946763f9fd2f8b17bad9c93fc45015a5c2de389e965a033b96",
+      "status": "ok",
+      "title_number": 1189,
+      "url_number": 1181
+    },
+    {
+      "file": "chapter-1190.md",
+      "sha": "df33a0278af56148742c337c5c518ec0b93b440e7a295e7376651c110ccd3ff2",
+      "status": "warn",
+      "title_number": 1190,
+      "url_number": 1182
+    },
+    {
+      "file": "chapter-1191.md",
+      "sha": "fb97a4352385047812996020f6ddd79cddca1572ee2fc15172b40d2a1f4696d5",
+      "status": "ok",
+      "title_number": 1191,
+      "url_number": 1183
+    },
+    {
+      "file": "chapter-1192.md",
+      "sha": "c44cac886fc7020c8d72b9a09b5fc484c1367e6be7392ec3dc59a8de9cd50a17",
+      "status": "ok",
+      "title_number": 1192,
+      "url_number": 1184
+    },
+    {
+      "file": "chapter-1193.md",
+      "sha": "204e1c773dbe92bdabe186a44c12250bad14850140e093751a3b67b03c627ad9",
+      "status": "warn",
+      "title_number": 1193,
+      "url_number": 1185
+    },
+    {
+      "file": "chapter-1194.md",
+      "sha": "7d41c2eb6f9e44e51435fb978afcefcc06f6e6f12e5ab098a6a57e841c038010",
+      "status": "ok",
+      "title_number": 1194,
+      "url_number": 1186
+    },
+    {
+      "file": "chapter-1195.md",
+      "sha": "00a63bd1066dc51d8e2746e046f9485957a018466e067f72d73b64b037c55951",
+      "status": "ok",
+      "title_number": 1195,
+      "url_number": 1187
+    },
+    {
+      "file": "chapter-1196.md",
+      "sha": "f227e13a87ae7cf738d7aa6a32457f3033a9e3d32e5582bb046eb92530667675",
+      "status": "ok",
+      "title_number": 1196,
+      "url_number": 1188
+    },
+    {
+      "file": "chapter-1197.md",
+      "sha": "38b46aa6b1fa0e4af4494676e07cd31e812a1da6ad9a27633edc8b3269d9582a",
+      "status": "ok",
+      "title_number": 1197,
+      "url_number": 1189
+    },
+    {
+      "file": "chapter-1198.md",
+      "sha": "e946d9c65a20804ba292ea394b27b4bb98eecdeaa89bb55f17dbea208cbf03dd",
+      "status": "ok",
+      "title_number": 1198,
+      "url_number": 1190
+    },
+    {
+      "file": "chapter-1199.md",
+      "sha": "01e3cfe42009539fba200ff6d08803c9419c1624056d8d47327d45254349d24b",
+      "status": "ok",
+      "title_number": 1199,
+      "url_number": 1191
+    },
+    {
+      "file": "chapter-1200.md",
+      "sha": "d6fc778b6cd7207eea1e674c749f178838243fe6103415a64acc4a9c8f0bbd44",
+      "status": "ok",
+      "title_number": 1200,
+      "url_number": 1192
+    },
+    {
+      "file": "chapter-1201.md",
+      "sha": "65426b2df3ca3a0d468085ee079185c02a9fb26180a171c1993e4bf4863c3e16",
+      "status": "ok",
+      "title_number": 1201,
+      "url_number": 1193
+    },
+    {
+      "file": "chapter-1202.md",
+      "sha": "7c2df8732660155541fde85fc8b43b6fdda51ff64c71f3470ec62fa5ff694bbe",
+      "status": "ok",
+      "title_number": 1202,
+      "url_number": 1194
+    },
+    {
+      "file": "chapter-1203.md",
+      "sha": "ec13f07f6cf20aa1c9614af746c5ed2bb55d40a48b4e8bc2e86ed954293d1704",
+      "status": "ok",
+      "title_number": 1203,
+      "url_number": 1195
+    },
+    {
+      "file": "chapter-1204.md",
+      "sha": "c59ecb1892d11208519b1fcc73d6c25d4533a9ac24ea9ce7ae6955fa65e56007",
+      "status": "ok",
+      "title_number": 1204,
+      "url_number": 1196
+    },
+    {
+      "file": "chapter-1205.md",
+      "sha": "320868b9cc064f51e4f5db55d511a922ebd968eed4ca5ed099557b4448293f2c",
+      "status": "ok",
+      "title_number": 1205,
+      "url_number": 1197
+    },
+    {
+      "file": "chapter-1206.md",
+      "sha": "ced46a126707d81541bca58df78f575667eedab3cde0938f20e129e6c00b9159",
+      "status": "ok",
+      "title_number": 1206,
+      "url_number": 1198
+    },
+    {
+      "file": "chapter-1207.md",
+      "sha": "82447d60204c98bdbc7c0e846968e5ce560159783a8c03b13aaf165fdc25e97c",
+      "status": "ok",
+      "title_number": 1207,
+      "url_number": 1199
+    },
+    {
+      "file": "chapter-1208.md",
+      "sha": "f1e9ad9319998275d40c5dad1a94c2e57637036b1372c8c419aa1416fee5877a",
+      "status": "ok",
+      "title_number": 1208,
+      "url_number": 1200
+    },
+    {
+      "file": "chapter-1209.md",
+      "sha": "7b04d4bac143ca79a75f5e4c3c9c8f6fb835b5103f548a8f5b214c0538a499f4",
+      "status": "ok",
+      "title_number": 1209,
+      "url_number": 1201
+    },
+    {
+      "file": "chapter-1210.md",
+      "sha": "8ccd4e6a25db6f449016ae22fc23b427396a33b591666ead0598a5fe3cf09863",
+      "status": "ok",
+      "title_number": 1210,
+      "url_number": 1202
+    },
+    {
+      "file": "chapter-1211.md",
+      "sha": "213b5d9b1f7563c92f882413804dfe3e4d4f7a1292c3457817932d5c6b0233fc",
+      "status": "ok",
+      "title_number": 1211,
+      "url_number": 1203
+    },
+    {
+      "file": "chapter-1212.md",
+      "sha": "9aa835eddb14e56c76fb048277cfd340ffa90daa1cbf69266e3ef76b5cf934be",
+      "status": "warn",
+      "title_number": 1212,
+      "url_number": 1204
+    },
+    {
+      "file": "chapter-1213.md",
+      "sha": "9bed16fcb1f7aa8f0c452a082a9fa35f40a3e4cd443e110051bab0208390ef1f",
+      "status": "ok",
+      "title_number": 1213,
+      "url_number": 1205
     }
   ],
   "counts": {
     "cached_absent": 0,
     "cached_hash_mismatch": 0,
-    "cached_verified": 1142,
+    "cached_verified": 1205,
     "confirmed_missing_titles": 0,
-    "converted": 1141,
-    "coverage_holes": 134,
+    "converted": 1204,
+    "coverage_holes": 71,
     "duplicate_groups": 0,
     "error_findings": 1,
     "expected_chapters": 1552,
-    "fidelity_exact": 372,
+    "fidelity_exact": 385,
     "fidelity_mismatched": 0,
-    "missing_titles": 411,
+    "missing_titles": 348,
     "not_converted": 0,
-    "part_urls": 53,
-    "progress_downloaded": 1142,
-    "progress_pending": 410,
+    "part_urls": 56,
+    "progress_downloaded": 1205,
+    "progress_pending": 347,
     "reclassification_kept": 0,
-    "reclassified_files": 372,
+    "reclassified_files": 385,
     "source_last_url": 1276,
-    "unreachable_titles": 406,
+    "unreachable_titles": 339,
     "validated_error": 1,
-    "validated_passing": 732,
-    "validated_warn": 409,
-    "warn_findings": 417
+    "validated_passing": 782,
+    "validated_warn": 422,
+    "warn_findings": 430
   },
   "cross_check_codes": {},
   "error_codes": {
     "word-count": 1
   },
-  "snapshot_sha256": "4d4400fde622db91983b34214c4a2280b7d7ccdea454df2f69304c96649d004e",
+  "snapshot_sha256": "d5e0631f5811b2120f0cb52e437ae1233a626bd580c4a2243f60c62b0eca073b",
   "status_tally": {
     "error": 1,
     "missing": 276,
-    "ok": 732,
-    "pending": 134,
-    "warn": 409
+    "ok": 782,
+    "pending": 71,
+    "warn": 422
   },
   "warn_codes": {
-    "quote-balance": 352,
-    "script-fragment": 24,
+    "quote-balance": 364,
+    "script-fragment": 25,
     "straight-quotes": 41
   }
 }
