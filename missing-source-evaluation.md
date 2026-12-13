@@ -480,3 +480,30 @@ the corpus becomes a three-translation chimera.**
 - Project: `sources.md`, `source-evaluation.md`, `README.md`, `progress.json`
 
 *No chapter text was retrieved, quoted, or cached in preparing this document.*
+
+### 3.v The "1324" question — resolved at the source of truth (2026-12-13)
+
+Qidian's own chapter catalogue for 魔天记 (book 3022294) lists, in order:
+
+```
+1321 黄雀在后
+1322 绑架公主
+1323 黑木血心     <- first chapter numbered 1323
+1323 光门         <- second chapter numbered 1323
+1325 进入魔渊
+```
+
+**There is no 第1324章 in the original work.** The author (or the platform) published two
+consecutive chapters under the number 1323, then continued at 1325. Independent mirrors reproduce
+the same double-1323: the Indonesian edition lists `1323: Light Door` and `1323: Blood Heart Wood`;
+wuxiaworld.site's `/chapter-1324` serves the *Light Door* body; 23qb and aixdzs both show two 1323
+entries.
+
+Consequence for this corpus: the English edition (**1,551** chapters on every host — wuxiaworld.site
+reports exactly 1,551, matching our file count) kept **光门 / Light Door** and did **not** carry the
+first 1323, *Black Wood Blood Heart* (黑木血心). So "the missing 1324" is really **one missing
+chapter of story text under a duplicated number**, and no English rendering of it was found on any
+reachable host (searches for "Blood Heart Wood" / "Black Wood Blood Heart" return nothing).
+
+**Status:** gap documented, not filled. Closing it requires a fresh Chinese→English translation of
+that one chapter, which is out of scope for a retrieval-only project.

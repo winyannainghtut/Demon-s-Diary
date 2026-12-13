@@ -30,9 +30,14 @@ recovered.
 
 Known gaps:
 
-- **1324** — not a distinct chapter in any available English source. The `chapter-1324` page on
-  wuxiaworld.site renders 1323 "Light Door" verbatim, and other mirrors skip the number entirely.
-  Treated as a numbering artifact.
+- **1324** — **does not exist in the original work.** Qidian's own catalogue (qidian.com book
+  3022294) numbers two consecutive chapters `1323` — `1323 黑木血心` (*Black Wood Blood Heart*)
+  then `1323 光门` (*Light Door*) — and then jumps straight to `1325 进入魔渊`. There is no
+  `第1324章`. The duplicate is the author's numbering, not a translation loss.
+  Every English mirror carries **1,551** chapters, which matches this collection: they kept
+  `Light Door` and did not carry the first `1323` (*Black Wood Blood Heart*). That chapter is the
+  one piece of story text with no English rendering found anywhere; recovering it would need a
+  fresh Chinese→English translation, which this project deliberately does not do.
 - **1135** — this is a source URL number, not a title number; the chapter it used to hold
   ("Chapter 1139: Imminent War") is present as `1101-1200/chapter-1139.md`.
 
