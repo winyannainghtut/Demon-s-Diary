@@ -66,6 +66,7 @@
 | **Gu Jue** | **ကူကျွဲ့** |  | 99 |  |
 | **Martial Ancestor Yan** | **ယန် ဆရာဘိုးတော်** |  | 106 |  |
 | **Martial Uncle Yan** | **ယန် ဦးရီးတော်** |  | 106 |  |
+| **Tie Yun** | **ထျဲ့ယွင်** |  | 8 | မူမျိုးနွယ်၏ အဖွဲ့ဝင်။ |
 
 ## Sects, Clans & Organisations (ဂိုဏ်း၊ မျိုးနွယ်နှင့် အဖွဲ့အစည်းများ)
 | English (eng) | Burmese (Fixed) | Ch. | Note |
@@ -102,6 +103,7 @@
 | **Ghost Hell Region** | **တစ္ဆေငရဲဒေသ** | 54 |  |
 | **Ji Yue Country** | **ကျီယွဲ့နိုင်ငံ** | 111 |  |
 | **Feng Yun State** | **ဖုန်းယွင်ပြည်နယ်** | 3 | ချူပြည်နယ်နှင့် နယ်နိမိတ်ချင်း ထိစပ်နေသော ပြည်နယ်။ |
+| **Yu Mu City** | **ယွီမူမြို့** | 8 | ပိုင်မျိုးနွယ်၏ မြို့။ |
 
 ## Races, Beings & Creatures (မျိုးနွယ်၊ သတ္တဝါနှင့် သားရဲများ)
 | English (eng) | Burmese (Fixed) | Ch. | Note |
@@ -125,6 +127,7 @@
 | **Elemental Wall** | **ဒြပ်စင်တံတိုင်းမန္တန်** | 3 |  |
 | **Lighten** | **ပေါ့ပါးမန္တန်** | 3 |  |
 | **Element Shield** | **ဒြပ်စင်ဒိုင်းမန္တန်** | 7 |  |
+| **Yuan Fortress** / Yuan Block | **ယွမ်ခံတပ်မန္တန်** | 8 |  |
 
 ## Treasures, Items & Pills (ရတနာ၊ ပစ္စည်းနှင့် ဆေးလုံးများ)
 | English (eng) | Burmese (Fixed) | Ch. | Note |
