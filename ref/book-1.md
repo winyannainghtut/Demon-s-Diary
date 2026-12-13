@@ -23,6 +23,7 @@
 | English (eng) | Burmese (Fixed) | Chinese | Ch. | Note |
 |:---|:---|:---|:---|:---|
 | **Gu Lao San** | **ကူလောင်ဆန်** |  | 3 | Guan Lao Da ၏ အဖော်။ |
+| **Lady Yan** | **ယန် သခင်မလေး** |  | 3 | ပိုင်မျိုးနွယ်ဝင် — ကောင်းကင်လဂိုဏ်း၏ ဝိညာဉ်သာဝက။ |
 | **Steel-head** | **သံမဏိဦးခေါင်း** |  | 2 | လူရိုင်းကျွန်းမှ ထွက်ပြေးသူ။ |
 | **Guan Lao Da** | **ကွမ်းလောင်တာ** |  | 3 | ပိုင်မျိုးနွယ်၏ ကျင့်ကြံသူ — သခင်လေး သေဆုံး၍ စိုးရိမ်နေသူနှစ်ဦးထဲမှ တစ်ဦး (wiki)။ |
 | **Yang Yuan** | **ယန်ယွမ်** |  | 5 | Liu Ming ၏ အမည်အတု (Ch. 5)။ |
@@ -83,6 +84,7 @@
 | **Blood Control Faction** / Blood Morph Faction | **သွေးထိန်း ဂိုဏ်းခွဲ** | 78 |  |
 | **Mysterious Glyphs Faction** / *wiki:* Mysterious Glyph | **လျှို့ဝှက်အင်းသင်္ကေတ ဂိုဏ်းခွဲ** | 94 | (eng တွင် ၄ ကြိမ်သာ) |
 | **Fusion Sect** | **ပေါင်းစည်းဂိုဏ်း** | 111 |  |
+| **Sky Moon Sect** | **ကောင်းကင်လဂိုဏ်း** | 3 |  |
 
 ## Places & Worlds (နေရာနှင့် လောကများ)
 | English (eng) | Burmese (Fixed) | Ch. | Note |
@@ -99,6 +101,7 @@
 | **Suppressing Dragon Island** | **နဂါးနှိမ်ကျွန်း** | 47 | Book 1 ၏ secret realm — wiki: spirit peach များ စားသုံး၍ ပြီးပြည့်စုံ ဝိညာဉ်သာဝက ဖြစ် (Ch. 141)။ |
 | **Ghost Hell Region** | **တစ္ဆေငရဲဒေသ** | 54 |  |
 | **Ji Yue Country** | **ကျီယွဲ့နိုင်ငံ** | 111 |  |
+| **Feng Yun State** | **ဖုန်းယွင်ပြည်နယ်** | 3 | ချူပြည်နယ်နှင့် နယ်နိမိတ်ချင်း ထိစပ်နေသော ပြည်နယ်။ |
 
 ## Races, Beings & Creatures (မျိုးနွယ်၊ သတ္တဝါနှင့် သားရဲများ)
 | English (eng) | Burmese (Fixed) | Ch. | Note |
@@ -119,6 +122,8 @@
 | **Water Arrow Technique** | **ရေမြားမန္တန်** | 41 |  |
 | **Spider Web Technique** | **ပင့်ကူအိမ်မန္တန်** | 51 |  |
 | **Silt Technique** | **နုန်းရွှံ့မန္တန်** | 69 |  |
+| **Elemental Wall** | **ဒြပ်စင်တံတိုင်းမန္တန်** | 3 |  |
+| **Lighten** | **ပေါ့ပါးမန္တန်** | 3 |  |
 
 ## Treasures, Items & Pills (ရတနာ၊ ပစ္စည်းနှင့် ဆေးလုံးများ)
 | English (eng) | Burmese (Fixed) | Ch. | Note |
