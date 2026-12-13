@@ -1,0 +1,54 @@
+{
+  "title": "Demon's Diary",
+  "title_zh": "魔天记",
+  "alternative_titles": ["Mo Tian Ji", "Demon's Ascension"],
+  "author": "Wang Yu (忘语)",
+  "language": "en",
+  "original_language": "zh",
+  "status": "completed",
+  "original_publisher": "Qidian",
+  "english_licensor": "Gravity Tales / WebNovel (GGP translation, incomplete free tier)",
+  "expected_original_chapters": 1552,
+  "primary_source": {
+    "id": "wuxiadreams",
+    "site": "https://wuxiadreams.com",
+    "series_url": "https://wuxiadreams.com/novel/demon-s-diary",
+    "chapter_url_pattern": "https://wuxiadreams.com/novel/demon-s-diary/chapter-{n}",
+    "observed_chapters": 1276,
+    "verified_on": "2026-12-13",
+    "robots": "Allow: / for generic agents; Content-Signal: search=yes, ai-train=no, use=reference; named AI bots disallowed",
+    "notes": "Unofficial fan translation. Static SSR HTML; body in article.chapter-content-container; prev/next JSON in #chapter-navigation-data."
+  },
+  "fallback_sources": [
+    {
+      "id": "lnmtl",
+      "site": "https://lnmtl.com",
+      "series_url": "https://lnmtl.com/novel/demon-s-diary",
+      "chapter_url_pattern": "https://lnmtl.com/chapter/demon-s-diary-book-1-chapter-{n}",
+      "observed_chapters": 100,
+      "quality": "machine translation",
+      "robots": "User-agent: * Disallow: (fully allowed)",
+      "notes": "Volume 1 only; body in .chapter-body with <sentence class=translated>/<w data-title> markup."
+    }
+  ],
+  "output": {
+    "format": "markdown",
+    "dir": "eng-chapters",
+    "file_pattern": "chapter-{n:04d}.md",
+    "encoding": "utf-8",
+    "frontmatter_keys": ["novel", "author", "chapter", "language", "source"]
+  },
+  "retrieval_policy": {
+    "min_request_interval_seconds": 2.5,
+    "jitter_seconds": 1.0,
+    "max_retries": 5,
+    "backoff_base_seconds": 2,
+    "backoff_cap_seconds": 60,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36",
+    "respect_robots": true,
+    "no_paywall_bypass": true,
+    "no_challenge_bypass": true
+  },
+  "created_utc": "2026-12-13T11:02:00Z",
+  "license_note": "Archival/research copy of a fan translation; official work is licensed to Gravity Tales. Not for redistribution."
+}
