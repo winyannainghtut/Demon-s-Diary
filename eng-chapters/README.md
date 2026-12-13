@@ -41,6 +41,11 @@ Known gaps:
 - **1135** — this is a source URL number, not a title number; the chapter it used to hold
   ("Chapter 1139: Imminent War") is present as `1101-1200/chapter-1139.md`.
 
+**Status (owner decision, 2026-12-13):** this collection is **complete as published**. 1,551
+chapters is the full extent of the English edition on every host; the untranslated first `1323`
+(*Black Wood Blood Heart*) is recorded here for transparency but is **not** being added. No further
+retrieval or translation work is pending.
+
 Provenance: chapters 1–1284 from wuxiadreams.com, 930/931/946/1079/1139 and 1285–1552 from
 freewebnovel.net, 1185–1188 from wuxiaworld.site. All three carry the same Gravity Tales
 translation; chapter 1 was verified word-for-word identical across hosts before mixing.
