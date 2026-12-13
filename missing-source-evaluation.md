@@ -45,6 +45,32 @@ and reported, not silently filled**.
   workaround from here.
 - **Verdict:** **excluded** — blocked at the edge; coverage unknown.
 
+### 3.y `freewebnovel.net` — WORKS, same translation line, 1,552 chapters
+
+- **[observed] 2026-12-13:** `robots.txt` → 200, `User-agent: *` / `Allow: /`, only `/admin/` and
+  `/ajax-` disallowed; **no Content-Signal and no ai-train restriction**. Chapter pages → **200**
+  with full bodies; e.g. ch. 1552 = 89 paragraphs / 2,118 words, ch. 1300 = 67 / 2,097.
+- **[observed] translation identity:** ch. 1 text is **word-for-word identical** to the
+  WuxiaDreams copy we already hold (same Gravity Tales lineage), so mixing sources does not change
+  voice or terminology.
+- **[observed] coverage:** chapter list parsed across 39 index pages → **1,527 numbered chapter
+  URLs**; 25 numbers absent (`160, 282, 287–302, 359, 1176, 1185–1188, 1324`).
+- **[computed] against our gaps:** covers **272 of our 277 missing titles** — all of 1285–1552
+  except `1324`, plus `930, 931, 946, 1079, 1139`.
+- **Residual gap after this source:** `1185, 1186, 1187, 1188, 1324` (5 titles).
+- **Caveat:** some chapters open with a translator/Patreon note line that must be stripped; page
+  chrome (`Restore scroll position`, theme script) must be excluded by the parser.
+- **Verdict:** **best available fill source** — crawlable, no login, no paywall, same translation.
+
+### 3.z Other candidates probed the same day (all blocked)
+
+| Host | Result |
+|---|---|
+| `novelnice.com` | robots `search=yes,ai-train=no,use=reference`; chapter 1553 → **403 Cloudflare** |
+| `novelkeep.com` | robots `Disallow:` (open) but chapter 1552 → **403 Cloudflare** |
+| `freewebnovel.com`, `novelfull.net`, `novgo.net` (chapter) | **403 Cloudflare** / Content-Signal `ai-train=no` on novgo |
+| `readnovel.eu`, `wuxia.click` | fetchable (robots allows `/chapter/`), same translation, but only **to title 1478** (URL 1334) — a partial fallback |
+
 ---
 
 ## 2. First-hand HTTP evidence log
