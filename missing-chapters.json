@@ -1,68 +1,6 @@
 {
-  "beyond_source_observed_count": 772,
+  "beyond_source_observed_count": 710,
   "beyond_source_observed_numbers": [
-    781,
-    782,
-    783,
-    784,
-    785,
-    786,
-    787,
-    788,
-    789,
-    790,
-    791,
-    792,
-    793,
-    794,
-    795,
-    796,
-    797,
-    798,
-    799,
-    800,
-    801,
-    802,
-    803,
-    804,
-    805,
-    806,
-    807,
-    808,
-    809,
-    810,
-    811,
-    812,
-    813,
-    814,
-    815,
-    816,
-    817,
-    818,
-    819,
-    820,
-    821,
-    822,
-    823,
-    824,
-    825,
-    826,
-    827,
-    828,
-    829,
-    830,
-    831,
-    832,
-    833,
-    834,
-    835,
-    836,
-    837,
-    838,
-    839,
-    840,
-    841,
-    842,
     843,
     844,
     845,
@@ -775,80 +713,18 @@
     1552
   ],
   "blocking": [
-    "772 manifest row(s) still pending",
-    "cache reaches url-780 of 1276",
-    "496 URL hole(s) inside 1..1276"
+    "710 manifest row(s) still pending",
+    "cache reaches url-842 of 1276",
+    "434 URL hole(s) inside 1..1276"
   ],
   "confirmation_status": "provisional",
   "confirmed": false,
   "confirmed_missing_numbers": [],
   "counts_by_reason": {
-    "beyond_source_observed": 772
+    "beyond_source_observed": 710
   },
-  "coverage_hole_count": 496,
+  "coverage_hole_count": 434,
   "coverage_holes": [
-    781,
-    782,
-    783,
-    784,
-    785,
-    786,
-    787,
-    788,
-    789,
-    790,
-    791,
-    792,
-    793,
-    794,
-    795,
-    796,
-    797,
-    798,
-    799,
-    800,
-    801,
-    802,
-    803,
-    804,
-    805,
-    806,
-    807,
-    808,
-    809,
-    810,
-    811,
-    812,
-    813,
-    814,
-    815,
-    816,
-    817,
-    818,
-    819,
-    820,
-    821,
-    822,
-    823,
-    824,
-    825,
-    826,
-    827,
-    828,
-    829,
-    830,
-    831,
-    832,
-    833,
-    834,
-    835,
-    836,
-    837,
-    838,
-    839,
-    840,
-    841,
-    842,
     843,
     844,
     845,
@@ -1323,259 +1199,18 @@
     733,
     763,
     764,
-    765
+    765,
+    813,
+    814,
+    815,
+    835,
+    836,
+    841,
+    842
   ],
-  "max_observed_title": 780,
+  "max_observed_title": 842,
   "merge_inference": "disabled — drift and nearby split pages never imply a merge",
   "missing": [
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 781
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 782
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 783
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 784
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 785
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 786
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 787
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 788
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 789
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 790
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 791
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 792
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 793
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 794
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 795
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 796
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 797
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 798
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 799
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 800
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 801
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 802
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 803
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 804
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 805
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 806
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 807
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 808
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 809
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 810
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 811
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 812
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 813
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 814
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 815
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 816
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 817
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 818
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 819
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 820
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 821
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 822
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 823
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 824
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 825
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 826
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 827
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 828
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 829
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 830
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 831
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 832
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 833
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 834
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 835
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 836
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 837
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 838
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 839
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 840
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 841
-    },
-    {
-      "reason": "beyond_source_observed",
-      "title_number": 842
-    },
     {
       "reason": "beyond_source_observed",
       "title_number": 843
@@ -4417,14 +4052,14 @@
       "title_number": 1552
     }
   ],
-  "missing_count": 772,
+  "missing_count": 710,
   "numbering": "title_number",
-  "observed_title_key_count": 780,
+  "observed_title_key_count": 842,
   "range": [
     1,
     1552
   ],
-  "snapshot_sha256": "06a0a877c4fc3469cc7d43996c604be8c2d3fda6955ef188d5e7b60299050f34",
+  "snapshot_sha256": "377cc4d3334041cabf6fecc91093f7a2d6603908c43912dffe4437bcb807f5ec",
   "source_last_url": 1276,
   "source_range_fully_parsed": false,
   "source_url_range": [
