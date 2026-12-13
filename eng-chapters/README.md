@@ -17,11 +17,11 @@ Chapters are grouped into folders of 100 by chapter number:
 | `1001-1100/` | 1001–1100 | 100 |
 | `1101-1200/` | 1101–1200 | 100 |
 | `1201-1300/` | 1201–1300 | 100 |
-| `1301-1400/` | 1301–1400 | 99 |
+| `1301-1400/` | 1301–1400 | 100 |
 | `1401-1500/` | 1401–1500 | 100 |
 | `1501-1600/` | 1501–1552 | 52 |
 
-**Total: 1,551 files.**
+**Total: 1,552 files.**
 
 File naming is `chapter-NNNN.md`, where `NNNN` is the chapter number the page title claims
 (not the source URL number — the two drift apart in the later books). Each file carries
@@ -30,16 +30,13 @@ recovered.
 
 Known gaps:
 
-- **1324** — **does not exist in the original work.** Qidian's own catalogue (qidian.com book
-  3022294) numbers two consecutive chapters `1323` — `1323 黑木血心` (*Black Wood Blood Heart*)
-  then `1323 光门` (*Light Door*) — and then jumps straight to `1325 进入魔渊`. There is no
-  `第1324章`. The duplicate is the author's numbering, not a translation loss.
-  Every English mirror carries **1,551** chapters, which matches this collection: they kept
-  `Light Door` and did not carry the first `1323` (*Black Wood Blood Heart*). That chapter is the
-  one piece of story text with no English rendering found anywhere; recovering it would need a
-  fresh Chinese→English translation, which this project deliberately does not do.
-- **1135** — this is a source URL number, not a title number; the chapter it used to hold
-  ("Chapter 1139: Imminent War") is present as `1101-1200/chapter-1139.md`.
+- **1324** — **a split, by owner decision.** The original work has no `第1324章`: Qidian numbers
+  two consecutive chapters `1323` (`黑木血心` *Black Wood Blood Heart*, then `光门` *Light Door*) and
+  continues at `1325`. The English edition carries only *Light Door*. To keep the numbering
+  continuous, that chapter is published here as two files split at its natural scene break
+  (the sky vortex re-activating): `chapter-1323.md` = *Light Door*, `chapter-1324.md` =
+  *Light Door (Part 2)*. Both share `url_number: 1323` and the same `source:` URL, so provenance is
+  unambiguous. No prose was added, removed, or reordered by the split.
 
 **Status (owner decision, 2026-12-13):** this collection is **complete as published**. 1,551
 chapters is the full extent of the English edition on every host; the untranslated first `1323`
