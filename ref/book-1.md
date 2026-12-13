@@ -109,6 +109,7 @@
 | English (eng) | Burmese (Fixed) | Ch. | Note |
 |:---|:---|:---|:---|
 | **Scarlet Dragon** / Scarlet Serpent Dragon | **နဂါးနီ** | 53 | Book 1 ၏ ရှေးဟောင်းနဂါးသားရဲ — Scarlet Serpent Dragon (53, 105) နှင့် တစ်ကောင်တည်း။ |
+| **Night Crawlers** / Yecha | **ညတွားသွားတစ္ဆေ** / **ယဲ့ချာ** | 10 | တစ္ဆေတစ်ရာပုံထဲရှိ စစ်သားအဆင့် တစ္ဆေ။ |
 
 ## Techniques & Methods (ကျင့်စဉ်နှင့် မန္တန်များ)
 | English (eng) | Burmese (Fixed) | Ch. | Note |
@@ -156,3 +157,5 @@
 | **Yuan Qi** | **ယွမ်ချီ** | 5 | ယွမ်လီကျင့်သူ၏ စွမ်းအား။ |
 | **The Man with a Hundred Faces** | **မျက်နှာတစ်ရာလူသား** | 7 | ကူလောင်ဆန်၏ ယခင်ဘွဲ့အမည်။ |
 | **Skin Washer** | **အရေပြားဆေးရည်** | 7 | အသားအရေ ဖြူစင်စေသော ဆေးရည်။ |
+| **Hundred Ghost Diagram** | **တစ္ဆေတစ်ရာပုံ** | 10 | တစ္ဆေ ၁၀၈ မျိုး ပါဝင်သော ပုံ/ကျမ်း။ |
+| **Soldier rank** / Captain rank / General rank | **စစ်သားအဆင့်** / **တပ်မှူးအဆင့်** / **စစ်သူကြီးအဆင့်** | 10 | တစ္ဆေများ၏ အဆင့်သတ်မှတ်ချက်။ |
