@@ -329,7 +329,7 @@ def run_pipeline(snap: Snapshot, expected: int, last_known: int, timeout: int,
                                      "--all-downloaded", "--raw-dir", snap.raw_dir,
                                      "--out-dir", snap.eng, "--progress", snap.progress],
                          cwd=snap.work, out_path=logs / "convert.out", timeout=timeout))
-    if not snap.eng.exists() or not any(snap.eng.glob("chapter-*.md")):
+    if not snap.eng.exists() or not any(snap.eng.rglob("chapter-*.md")):
         return steps + [StepResult("validate", 127, "", "skipped: no Markdown produced")]
     result = run_cli("validate", [py, snap.scripts / "validate.py", "--out-dir", snap.eng,
                                   "--progress", snap.progress, "--raw-dir", snap.raw_dir,

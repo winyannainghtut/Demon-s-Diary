@@ -557,7 +557,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         print(f"error: {args.out_dir} does not exist — run scripts/convert.py first",
               file=sys.stderr)
         return 2
-    files = {path.name: path for path in args.out_dir.glob("chapter-*.md")}
+    files = {path.name: path for path in args.out_dir.rglob("chapter-*.md")}
     if args.chapters:
         wanted = set(dd.parse_int_list(args.chapters))
         files = {name: path for name, path in files.items()
