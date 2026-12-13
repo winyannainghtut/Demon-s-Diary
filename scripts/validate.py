@@ -8,9 +8,12 @@ pipeline produced a clean, faithful file:
 * frontmatter has exactly the five spec keys, in order, with the required
   quoting, and ``chapter:`` agrees with the filename
 * the body starts with a single ``# `` heading
+* ``source:`` is an https chapter URL for this novel on a host in ``SOURCE_PATTERNS``
+  whose path number agrees with ``url_number`` (``chapter`` when absent)
 * word count clears the floor (``--min-words``, default 300) and is flagged when
   thin (``--warn-words``, default 800)
-* no HTML tags, no JS/ad boilerplate fragments (``queueAdLoad`` et al.), no
+* no HTML tags, no JS/ad boilerplate fragments (``queueAdLoad`` et al.; the English
+  words ``window``/``document``/``function`` only count inside code shapes), no
   mojibake from a charset mistake, no leftover entities
 * dialogue quotes stay balanced within ``--quote-tolerance``
 
@@ -33,6 +36,7 @@ import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Optional, Sequence
+from urllib.parse import urlsplit
 
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -52,11 +56,53 @@ FM_KEYS: tuple[tuple[str, bool], ...] = (
 )
 FM_EXPECTED = {"novel": "Demon's Diary", "author": "Wang Yu", "language": "en"}
 
-#: Fragments that must never survive into a chapter body.
+#: Chapter URLs this collection is legitimately published from, mapped to the path
+#: pattern that host's chapter URLs must match. ``n`` is the URL page number and must
+#: agree with the frontmatter ``url_number``. This table is the single authority for
+#: the ``source-url`` check: a new source host must be added here deliberately (with
+#: the series path spelled out) rather than accepted implicitly.
+SOURCE_PATTERNS: dict[str, re.Pattern[str]] = {
+    "wuxiadreams.com": re.compile(r"^/novel/demon-s-diary/chapter-(?P<n>\d+)/?$"),
+    "freewebnovel.net": re.compile(r"^/demons-diary/chapter-(?P<n>\d+)-[a-z0-9][a-z0-9\-]*\.html$"),
+    "wuxiaworld.site": re.compile(r"^/novel/demons-diary/chapter-(?P<n>\d+)/?$"),
+}
+
+#: Fragments that are unambiguously code and must never survive into a chapter body.
 SCRIPT_MARKERS: tuple[str, ...] = (
-    "function ", "queueAdLoad", "addEventListener", "document.", "window.", "querySelector",
-    "__adInvokeQueue", "data-ad-slot", "setTimeout", "innerHTML", "<script", "onerror=",
+    "queueAdLoad", "addEventListener", "querySelector", "__adInvokeQueue", "data-ad-slot",
+    "setTimeout", "innerHTML", "<script", "onerror=",
 )
+#: ``window`` and ``document`` are ordinary English words in this translation, so they
+#: only count as boilerplate when a DOM member name follows the dot with no space —
+#: "she looked out the window. Later…" and "the document. was signed" stay prose.
+DOM_MEMBERS: tuple[str, ...] = (
+    "addEventListener", "querySelector", "querySelectorAll", "getElementById",
+    "getElementsByClassName", "getElementsByTagName", "createElement", "cookie", "writeln",
+    "write", "location", "documentElement", "body", "style", "scripts",
+)
+DOM_MEMBER_RE = re.compile(r"\b(?:window|document)\.(?:" + "|".join(DOM_MEMBERS) + r")\b")
+#: Likewise ``function`` — a noun here ("its function was to protect the village") — so it
+#: only counts as boilerplate inside a paragraph that also looks like a JS signature.
+FUNCTION_WORD_RE = re.compile(r"\bfunction\b")
+PARAGRAPH_SPLIT_RE = re.compile(r"\n\s*\n")
+
+
+def looks_like_js_statement(paragraph: str) -> bool:
+    """A paragraph carries a code shape only if it has a call and a body/arrow."""
+    return "(" in paragraph and ")" in paragraph and ("{" in paragraph or "=>" in paragraph)
+
+
+def find_script_fragments(body: str) -> list[str]:
+    """Boilerplate markers that fire on ``body``, with English words gated on code context."""
+    hits = [marker for marker in SCRIPT_MARKERS if marker in body]
+    for match in DOM_MEMBER_RE.finditer(body):
+        if match.group(0) not in hits:
+            hits.append(match.group(0))
+    if any(FUNCTION_WORD_RE.search(paragraph) and looks_like_js_statement(paragraph)
+           for paragraph in PARAGRAPH_SPLIT_RE.split(body)):
+        hits.append("function ")
+    return hits
+
 HTML_TAG_RE = re.compile(r"</?[A-Za-z][A-Za-z0-9:_\-]*(?:\s[^<>]*)?/?>|<!--")
 ENTITY_RE = re.compile(r"&(?:[A-Za-z][A-Za-z0-9]{1,9}|#\d{1,6}|#x[0-9A-Fa-f]{1,5});")
 #: Signatures of a charset mistake: UTF-8 bytes decoded as ISO-8859-1 turn a curly
@@ -243,7 +289,7 @@ def check_body(body: str, number: int, args: argparse.Namespace, report: Chapter
     tags = HTML_TAG_RE.findall(body)
     if tags:
         report.add(ERROR, "html-tags", f"{len(tags)} HTML tag(s) left, e.g. {tags[0][:40]!r}")
-    fragments = [marker for marker in SCRIPT_MARKERS if marker in body]
+    fragments = find_script_fragments(body)
     if fragments:
         report.add(ERROR, "script-fragment", f"boilerplate fragments: {fragments}")
     if MOJIBAKE_RE.search(body):
@@ -272,6 +318,41 @@ def check_body(body: str, number: int, args: argparse.Namespace, report: Chapter
         report.add(NOTE, "number-mismatch",
                    f'title says "Chapter {match.group(1)}" but the URL index is {number} '
                    f"(source numbering offset)")
+
+
+def check_source_url(source: str, expected_number: int, report: ChapterReport,
+                     adapter: Optional[dd.Adapter] = None) -> None:
+    """Accept only an https chapter URL for this novel on an allowed host, numbered right.
+
+    ``SOURCE_PATTERNS`` is the authority for which hosts are allowed; ``adapter`` is used
+    only to name the canonical URL in the message, so a rejection says what was expected.
+    """
+    parts = urlsplit(source)
+    host = (parts.hostname or "").lower()
+    if parts.scheme != "https":
+        report.add(ERROR, "source-url",
+                   f"source {source!r} is not an https URL (scheme {parts.scheme!r})")
+        return
+    if host not in SOURCE_PATTERNS:
+        allowed = ", ".join(sorted(SOURCE_PATTERNS))
+        canonical = ""
+        if adapter is not None and adapter.chapter_url_pattern:
+            canonical = f"; expected e.g. {adapter.chapter_url(expected_number)}"
+        report.add(ERROR, "source-url",
+                   f"host '{host}' from source {source!r} is not an allowed source host "
+                   f"(allowed: {allowed}){canonical}")
+        return
+    path_match = SOURCE_PATTERNS[host].fullmatch(parts.path)
+    if path_match is None:
+        report.add(ERROR, "source-url",
+                   f"source {source!r} does not match the {host} chapter path pattern")
+        return
+    found = int(path_match.group("n"))
+    if found != expected_number:
+        report.add(ERROR, "source-url",
+                   f"source {source!r} names chapter {found} on {host} but the frontmatter "
+                   f"number is {expected_number}")
+    return None
 
 
 def validate_file(path: Path, args: argparse.Namespace, adapter: dd.Adapter) -> ChapterReport:
@@ -314,10 +395,8 @@ def validate_file(path: Path, args: argparse.Namespace, adapter: dd.Adapter) -> 
                            f"{URL_NUMBER_KEY} {report.url_number} != filename part suffix "
                            f"{part_url}")
         url_key = report.url_number if report.url_number else number
-        expected_url = adapter.chapter_url(url_key)
-        if report.source and report.source != expected_url:
-            report.add(ERROR, "source-url",
-                       f"source {report.source} != adapter pattern {expected_url}")
+        if report.source:
+            check_source_url(report.source, url_key, report, adapter)
     if not body.strip():
         report.add(ERROR, "empty-body", "no content after the frontmatter")
     else:
@@ -561,7 +640,9 @@ def build_parser() -> argparse.ArgumentParser:
                              "(default logs/manifest.json; a --chapters run will not overwrite it)")
     parser.add_argument("--log", type=Path, default=dd.VALIDATION_LOG_PATH,
                         help="validation report file (appended)")
-    parser.add_argument("--source", default=None, help="adapter id for URL checks")
+    parser.add_argument("--source", default=None,
+                        help="adapter id naming the canonical source (used in source-url "
+                             "hints only; SOURCE_PATTERNS decides which hosts are accepted)")
     parser.add_argument("--chapters", default=None, metavar="SPEC", help="restrict to numbers")
     parser.add_argument("--min-words", type=int, default=300, help="error below this word count")
     parser.add_argument("--warn-words", type=int, default=800, help="warn below this word count")

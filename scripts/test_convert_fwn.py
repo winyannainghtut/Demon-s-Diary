@@ -43,6 +43,7 @@ FIXTURES = Path(__file__).resolve().parent / "fixtures"
 SAMPLE = FIXTURES / "fwn_sample.html"
 ENTITIES = FIXTURES / "fwn_entities_br.html"
 DIALOGUE = FIXTURES / "fwn_patreon_dialogue.html"
+WW_CLASS = FIXTURES / "ww_class_container.html"
 
 URL = "https://freewebnovel.net/demons-diary/chapter-1285-secret-realm-opening.html"
 
@@ -89,6 +90,30 @@ class TestJunkFilter(unittest.TestCase):
         self.assertEqual(1, dropped[cf.RULE_NOTE.kind])
         self.assertEqual(1, dropped[cf.RULE_FOOTER.kind])
         self.assertEqual(1, dropped[cf.RULE_PROMO.kind])
+
+    def test_container_matched_by_class_keeps_its_story_paragraphs(self):
+        """Spec case (e): class-only container -> exactly its 2 story paragraphs.
+
+        wuxiaworld.site puts the body in ``class="chapter-content"`` with no id and
+        paints an *empty* element of the same class first, so this also pins that the
+        populated container is the one read and that the sponsor footer is dropped
+        (by the promo rule, which is evaluated before the footer lead).
+        """
+        paragraphs, dropped = cf.extract_paragraphs(WW_CLASS.read_text(encoding="utf-8"))
+        self.assertEqual([
+            "There was a loud noise !",
+            "\u201cThe cost of these materials is not a small amount,\u201d Qing Songzi "
+            "said with a gloomy face.",
+        ], paragraphs)
+        self.assertEqual(1, dropped[cf.RULE_PROMO.kind])
+        for paragraph in paragraphs:
+            self.assertNotIn("Patreon", paragraph)
+            self.assertNotIn("Demon", paragraph)
+
+    def test_class_lookup_does_not_match_other_hosts_classes(self):
+        """``chapter-content-container`` is a different token and must not match."""
+        html = '<div class="chapter-content-container"><p>From another host.</p></div>'
+        self.assertEqual([], cf.extract_paragraphs(html)[0])
 
     def test_note_prefix_variants_dropped(self):
         for text in ("TL: a note", "TL : a note", "T/N: a note", "TN: a note",

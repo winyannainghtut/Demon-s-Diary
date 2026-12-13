@@ -71,6 +71,21 @@ and reported, not silently filled**.
 | `freewebnovel.com`, `novelfull.net`, `novgo.net` (chapter) | **403 Cloudflare** / Content-Signal `ai-train=no` on novgo |
 | `readnovel.eu`, `wuxia.click` | fetchable (robots allows `/chapter/`), same translation, but only **to title 1478** (URL 1334) — a partial fallback |
 
+### 3.w `wuxiaworld.site` — fills 1185–1188; 1324 is a duplicate page
+
+- **[observed] 2026-12-13:** `robots.txt` → `User-agent: * / Allow: /`;
+  `Content-Signal: search=yes,ai-train=no,use=reference`; only named AI-training crawlers are
+  disallowed. Chapter pages → **200** with full bodies under `class="chapter-content"` (no id).
+- **[observed] filled:** titles **1185 `Shocking Might`, 1186 `Old Age`, 1187 `Flying Silver
+  Zombie`, 1188 `Things Are Different`** — 1,777–2,052 words each, continuous with 1184 → 1189.
+- **[observed] 1324 is NOT this chapter:** the page at `/chapter-1324` renders the body of
+  **1323 `Light Door`** (same opening: “A few miles away from the Grand Glacier Canyon…”).
+  It was **rejected as a duplicate**, not published.
+- **Corroboration that 1324 does not exist separately:** the Indonesian mirror lists
+  `1323 Light Door` **twice** and then jumps to `1325 Entering The Demon Abyss`; freewebnovel.net
+  and readnovel.eu also skip 1324. Reading: 1324 is a **numbering artifact**, not a lost chapter.
+- **Verdict:** used only for 1185–1188.
+
 ---
 
 ## 2. First-hand HTTP evidence log

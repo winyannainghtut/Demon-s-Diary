@@ -2,19 +2,22 @@
 """Deterministic HTML -> Markdown conversion for cached freewebnovel.net pages.
 
 Reads ``logs/raw-fwn/{n}.html`` (as written by ``scripts/fetch_fwn.sh``), pulls the
-story text out of ``div#chapter-content``, drops the site's own chrome, and writes
+story text out of the ``chapter-content`` container (matched by ``id``, else by
+``class``), drops the site's own chrome, and writes
 ``eng-chapters/chapter-{n:04d}.md`` with the same frontmatter schema the published
 tree already uses.
 
 freewebnovel.net carries the **same** translation as wuxiadreams.com, so this is a
 fill path for gap chapters only -- it never re-names, re-orders or re-numbers what
-``convert.py`` already published.
+``convert.py`` already published. A few pages in that cache were fetched from
+wuxiaworld.site, which is why the container is also matched by ``class``; the URL
+each file came from is still taken from ``manifest.tsv``, never guessed.
 
 Mechanical transform, same contract as ``convert.py``:
 
-* only ``<p>`` inside ``#chapter-content`` survives; ``<script>``/``<style>``
-  subtrees are removed before any text is read, and an inner ``<br>`` starts a
-  new paragraph
+* only ``<p>`` inside the ``chapter-content`` container survives;
+  ``<script>``/``<style>`` subtrees are removed before any text is read, and an
+  inner ``<br>`` starts a new paragraph
 * entities are unescaped, whitespace inside a paragraph is collapsed, the
   paragraph is stripped; wording is never changed and nothing is invented
 * the heading is the page's own title text verbatim (``Chapter 1285: Secret Realm
@@ -311,14 +314,32 @@ def _emit_block(node: Tag, out: list[str], dropped: dict[str, int]) -> None:
         out.append(cleaned)
 
 
+def find_container(soup: BeautifulSoup) -> Optional[Tag]:
+    """The story container, matched by ``id`` first and then by ``class``.
+
+    ``wuxiaworld.site`` carries no id on its container and emits an *empty*
+    ``article.chapter-content`` skeleton ahead of the populated one, so the class
+    match has to be the candidate that actually holds paragraphs rather than the
+    first one in document order.
+    """
+    container = soup.find(id=CONTENT_ID)
+    if container is not None:
+        return container
+    candidates = soup.find_all(class_=CONTENT_ID)
+    for candidate in candidates:
+        if candidate.find("p") is not None:
+            return candidate
+    return candidates[0] if candidates else None
+
+
 def extract_paragraphs(html: str) -> tuple[list[str], dict[str, int]]:
-    """Pull the story paragraphs out of ``#chapter-content``.
+    """Pull the story paragraphs out of the chapter-content container.
 
     Returns the surviving paragraphs and a per-rule count of what was dropped.
     """
     soup = BeautifulSoup(html, "html.parser")
     dropped: dict[str, int] = {rule.kind: 0 for rule in JUNK_RULES}
-    container = soup.find(id=CONTENT_ID)
+    container = find_container(soup)
     if container is None:
         return [], dropped
     for tag in container(_DROP_TAGS):
@@ -561,7 +582,7 @@ def convert_one(number: int, raw: Path, row: Optional[ManifestRow], out_dir: Pat
     dropped = {k: v for k, v in dropped.items() if v}
     if not paragraphs:
         return Result(number, STATUS_EMPTY, target=target, dropped=dropped,
-                      detail=f"#{CONTENT_ID} yielded no story paragraphs")
+                      detail=f"{CONTENT_ID} container yielded no story paragraphs")
     text = render_markdown(number, extract_title(html), url, paragraphs)
     if not dry_run:
         try:
