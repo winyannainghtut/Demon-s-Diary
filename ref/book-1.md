@@ -256,6 +256,7 @@
 | **Soaring Sky Technique** | **ကောင်းကင်ပျံကျင့်စဉ်** | 22 |  |
 | **Ghost Spirit Method** | **တစ္ဆေဝိညာဉ်ကျင့်စဉ်** | 24 |  |
 | **Soul Shackling Chain** | **ဝိညာဉ်သံကြိုးချည်မန္တန်** | 25 |  |
+| **Fire Python** | **မီးစပါးကြီးမြွေ** | 91 | ဖေး ဆရာတူညီမလေး၏ မီးဓာတ် လျှို့ဝှက်ကျင့်စဉ်။ |
 | **Spirit Communication Technique** / Spirit Communication Method | **ဝိညာဉ်ဆက်သွယ်ကျင့်စဉ်** | 25 | ဝိညာဉ်သတ္တဝါနှင့် ဆက်သွယ်ခြင်း။ |
 | **Icicle Technique** | **ရေခဲချွန်မန္တန်** | 32 |  |
 | **Wind Blade Technique** | **လေဓားမန္တန်** | 33 |  |
