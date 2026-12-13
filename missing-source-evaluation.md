@@ -31,6 +31,20 @@ call: broad task approval is not email-send approval. The draft is retained at
 `outreach/webnovel-inquiry.md` for the record. Any reply is still pending, so the gap stays **open
 and reported, not silently filled**.
 
+### 3.x `novellunar.com/novel/demons-diary/chapter/1` — BLOCKED (Cloudflare)
+
+- **[observed] 2026-12-13:** `robots.txt` → **502** (`error code: 502`); `/sitemap.xml` → **502**;
+  site root and `/novel/demons-diary` → **403** with `<title>Just a moment...</title>` and a
+  `challenges.cloudflare.com` reference. Also tried a plain `Mozilla/5.0` UA — same 403/502.
+- **Reading:** Cloudflare bot challenge + a broken origin for static files. No crawl policy, no
+  terms, no chapter metadata, and **no chapter text** was retrievable. Whether the site even hosts
+  full text is **[unknown]** — nothing readable was returned.
+- **Action:** **not used**, and **not bypassed**. Solving the challenge or using a browser to defeat
+  it would be circumvention of an access control, which is out of scope. If the owner wants this
+  source considered, it needs an operator-side grant (or the site unblocking plain requests), not a
+  workaround from here.
+- **Verdict:** **excluded** — blocked at the edge; coverage unknown.
+
 ---
 
 ## 2. First-hand HTTP evidence log
