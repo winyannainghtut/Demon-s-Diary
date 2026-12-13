@@ -52,6 +52,7 @@
 | **First Yuan Heavy Water** | **မူလယွမ် ရေလေး** | 208 | အလွန်လေးလံသော ရေမှော်ပစ္စည်း။ |
 | **Heavy Water Droplet** / Heavy Water Bead | **ရေလေးစက်** | 443 |  |
 | **Water Flag** | **ရေအလံ** | 222 |  |
+| **Fantasy of a Thousand Faces** | **မျက်နှာတစ်ထောင် မာယာမျက်နှာဖုံး** | 163 | မျက်နှာပြောင်းလဲနိုင်သော တစ်ခါသုံး မျက်နှာဖုံး ရတနာ။ |
 
 ## Terms & Events (ဝေါဟာရနှင့် ဖြစ်ရပ်များ)
 | English (eng) | Burmese (Fixed) | Ch. | Note |
