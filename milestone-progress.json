@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "downloaded": 539,
+    "pending": 1013
+  },
+  "expected_chapters": 1552,
+  "rows": 1552,
+  "snapshot_sha256": "63fc04f272e2960f1781a6c8f6e6b7ddffdee2944558435706215f8e1ddfafac",
+  "source": "wuxiadreams",
+  "unverified_cache": 0,
+  "validated": 448,
+  "verified_cache": 539
+}

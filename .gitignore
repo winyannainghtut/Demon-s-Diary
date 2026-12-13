@@ -1,0 +1,79 @@
+# Demon's Diary — publication boundary
+#
+# The retrieval corpus (chapter text) and the live pipeline state stay LOCAL.
+# sources.md records this fan translation as "Not for redistribution", and
+# only a fixed allowlist of reviewed scripts/docs/reports is ever committed.
+
+# Converted chapter text — never published
+/eng-chapters/
+
+# Live pipeline state owned by the demons-diary-bulk service (read-only for us)
+/logs/
+/progress.json
+
+# Accidental leftover from an earlier mkdir, empty and not part of the project
+/{eng-chapters,scripts,logs}/
+
+# Private staging for milestone_sync: verified copies, separate output,
+# URL-named backup before promotion, persistent state and the offline lock
+/.sync/
+
+# Committed reports are allowlisted by name; everything else in reports/ is local
+/reports/*
+!/reports/milestone_latest.json
+!/reports/milestone_latest.md
+!/reports/url_to_actual.csv
+!/reports/missing_chapters.json
+!/reports/duplicate_groups.json
+!/reports/checksums.sha256
+!/reports/state_summary.json
+
+# Operator-owned pipeline script (deployment belongs to the parent)
+/bulk_run.sh
+
+# Python environments, caches and build residue
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+/.venv/
+/venv/
+/virtualenv/
+/pytest-of-*/
+.pytest_cache/
+.mypy_cache/
+
+# Atomic-write temporaries and editor/OS droppings
+*.tmp
+*.tmp.*
+.*.tmp
+.*.tmp.*
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Credentials and secrets — never commit, never handled by these scripts
+/.env
+/.env.*
+.env
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+known_hosts
+known_hosts.old
+authorized_keys
+.git-credentials
+.git/credentials
+.ssh/
+*_token
+*_secret
+service_account*.json
