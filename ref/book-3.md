@@ -23,6 +23,7 @@
 | **Yan Luo** | **ယန်လော့** | 390 |  |
 | **Xiao Wu** | **ရှောင်ဝူ** | 395 | Liu Ming ၏ မိတ်ဆွေ (wiki)။ |
 | **Xin Yuan** | **ရှင်ယွမ်** | 397 | သံတုတ်ကြီးသုံးသော ပိန်ပိန်ပါးပါး လူငယ်။ |
+| **Bai Fan Zi** | **ပိုင်ဖန်ကျစ်** | 241 | ရွှမ်ကျင်းမှ ပုဂ္ဂိုလ်။ |
 
 ## Sects, Clans & Organisations (ဂိုဏ်း၊ မျိုးနွယ်နှင့် အဖွဲ့အစည်းများ)
 | English (eng) | Burmese (Fixed) | Ch. | Note |
@@ -36,6 +37,7 @@
 | **Ten Thousand Bones** / *wiki:* Ten Thousand Bones Cave | **အရိုးသောင်းချီဂူ** | 241 | Seventh Blue Pure Aura ပါသော Aura Pit တည်ရှိရာ (Ch. 241)။ |
 | **endless desert** | **အဆုံးမဲ့ကန္တာရ** | 313 | Lan Xi ဦးဆောင်၍ ဖြတ်ကျော်သော ကန္တာရ (Ch. 423)။ |
 | **Bieyuan Island** | **ပျဲ့ယွမ်ကျွန်း** | 330 |  |
+| **Ten Thousand Barbarian mountain range** | **လူရိုင်းသောင်းချီတောင်တန်း** | 241 | မဟာရွှမ်နိုင်ငံနှင့် ကျီယွဲ့နိုင်ငံ နယ်စပ်ရှိ တောင်တန်းကြီး။ |
 
 ## Techniques & Methods (ကျင့်စဉ်နှင့် မန္တန်များ)
 | English (eng) | Burmese (Fixed) | Ch. | Note |
