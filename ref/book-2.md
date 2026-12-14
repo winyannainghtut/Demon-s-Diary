@@ -61,6 +61,7 @@
 | **Interchangeable Bone Technique** | **အရိုးလဲလှယ်ကျင့်စဉ်** | 163 |  |
 | **Thirteen Puppet Tricks** | **ရုပ်သေး ၁၃ လှည့်ကွက်** | 202 |  |
 | **Lightning Python** | **မိုးကြိုးစပါးကြီးမြွေ** | 159 | လေ့ ဝိညာဉ်ဆရာ၏ လျှပ်စီးတိုက်ခိုက်မှု။ |
+| **Bone Transformation Technique** | **အရိုးပြောင်းကျင့်စဉ်** | 172 | ခန္ဓာကိုယ် အရပ်အမောင်းကို ပြောင်းလဲနိုင်သော ကျင့်စဉ်။ |
 
 ## Treasures, Items & Pills (ရတနာ၊ ပစ္စည်းနှင့် ဆေးလုံးများ)
 | English (eng) | Burmese (Fixed) | Ch. | Note |
