@@ -1,10 +1,10 @@
 # Translation Track (Demon's Diary / 魔天记)
 
-Last updated: 2026-12-13 (UTC)
+Last updated: 2026-12-14 (UTC)
 
 ## Progress Summary
 - **Total English chapters available:** 1,552 (`eng/0001-0100/0001.md` – `eng/1501-1600/1552.md`)
-- **Burmese translated chapters:** 163 / 1552 (10.5%)
+- **Burmese translated chapters:** 164 / 1552 (10.6%)
 - **Status:** IN PROGRESS
 
 ## File Layout
