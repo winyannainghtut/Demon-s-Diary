@@ -97,6 +97,7 @@
 | **Bone Transformation Technique** | **အရိုးပြောင်းကျင့်စဉ်** | 172 | ခန္ဓာကိုယ် အရပ်အမောင်းကို ပြောင်းလဲနိုင်သော ကျင့်စဉ်။ |
 | **Communication Formation** | **ဆက်သွယ်ရေးမှော်အစီအရင်** | 178 | ဂိုဏ်းထံ သတင်းအချက်အလက် ချက်ချင်းပေးပို့နိုင်သော မှော်အစီအရင်။ |
 | **Great Symbol Sword Embryo** | **ထိုက်ကန်း ဓားသန္ဓေ** | 181 | ထိုက်ကန်း ဓားသန္ဓေ (Tai Gang Sword Embryo) ၏ အမည်ကွဲ။ |
+| **Four Elements Vajra Formation** | **ဓာတ်လေးပါး ဝဇီရာ မှော်အစီအရင်** | 191 | ခံစစ်အားကောင်းသော မှော်အစီအရင်။ |
 
 ## Treasures, Items & Pills (ရတနာ၊ ပစ္စည်းနှင့် ဆေးလုံးများ)
 | English (eng) | Burmese (Fixed) | Ch. | Note |
