@@ -74,6 +74,7 @@
 | **Tianmen Convention** / Tianmen Conference / *wiki:* Heavenly Gate Convention | **ထျန်မန် ညီလာခံ** | 570 | ကြီးကျယ်သော ပြိုင်ပွဲ/ညီလာခံ။ |
 | **Wangjiao Cliff** | **ဝမ်ကျောင်ချောက်ကမ်းပါး** | 440 | ဖုန်းကျန် တိုက်ခိုက်ခံခဲ့ရသော နေရာ။ |
 | **Gongde Hall** | **ကုန်းတယ်ခန်းမ** | 440 | ချန်ဖုန်းအသင်း၏ တာဝန်ခန်းမ။ |
+| **Valley of Fire** | **မီးချိုင့်ဝှမ်း** | 442 | တောင်ပင်လယ်ဒေသရှိ နာမည်ကြီး ချိုင့်ဝှမ်း။ |
 
 ## Races, Beings & Creatures (မျိုးနွယ်၊ သတ္တဝါနှင့် သားရဲများ)
 | English (eng) | Burmese (Fixed) | Ch. | Note |
