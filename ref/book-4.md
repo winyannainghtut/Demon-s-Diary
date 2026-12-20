@@ -173,6 +173,7 @@
 | **Blue Python Nine Turn Technique** / Blue Pythons Nine Turn Technique | **စပါးကြီးပြာ ကိုးလှည့်ကျင့်စဉ်** | 459 | တုကူယွီ၏ တပည့် ကျင့်ကြံသော ကျင့်စဉ်။ |
 | **Ten Thousand Spiritual Silence Technique** | **ဝိညာဉ်တစ်သောင်း တိတ်ဆိတ်ကျင့်စဉ်** | 463 | မျောင်ယင်းကျောင်းတော်၏ လျှို့ဝှက်ကျင့်စဉ်။ |
 | **Green Sound Mystic Art** | **စိမ်းလန်းအသံ နက်နဲကျင့်စဉ်** | 466 | မျောင်ယင်းကျောင်းတော်၏ အထူးနက်နဲကျင့်စဉ်။ |
+| **Sky Water Protection Array** | **ကောင်းကင်ရေ ကာကွယ်ရေးမှော်အစီအရင်** | 495 | ချန်တုန်း အသုံးပြုသော ရေဓာတ် ကာကွယ်ရေး မှော်အစီအရင်။ |
 
 ## Treasures, Items & Pills (ရတနာ၊ ပစ္စည်းနှင့် ဆေးလုံးများ)
 | English (eng) | Burmese (Fixed) | Ch. | Note |
