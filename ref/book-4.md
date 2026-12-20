@@ -22,7 +22,8 @@
 | **Zang Xuan** | **ဇန်ရွှမ်** | 484 | မျက်လုံးခရမ်း လူမျိုးခြား သွေးပါသူ။ |
 | **Sha Tongtian** | **ရှာထုန်းထျန်** | 506 | "Senior Fellow Apprentice Sha" — ယခင်ရန်သူ (wiki)။ |
 | **Jin Lieyang** | **ကျင်လျဲ့ယန်** | 568 | Jin Lieyang (568) / Jin Tianci (584) — eng တွင် ပေါ်သည့် အမည်အတိုင်း ခွဲပြန်ပါ။ |
-| **Jin Tianci** | **ကျင်ထျန်ချီ** | 584 |  |
+| **Jin Tianci** / Jin Tianchi | **ကျင်ထျန်ချီ** | 584 |  |
+| **Luo Jihu** | **လော့ကျီဟူ** | 584 | ထိုက်ချင်းဂိုဏ်းမှ အမြုတေစစ်အဆင့် ကျင့်ကြံသူ။ |
 | **Kui Mu** | **ခွေ့မူ** | 570 | "Venerable Kui Mu of Tian Yao Valley"။ |
 | **Ouyang Qian** | **အိုယန်ချန်** | 570 | အိုယန်မျိုးနွယ်၏ ခရမ်းရောင်ဝတ် အမျိုးသမီး — Liu Ming ၏ မိတ်ဆွေ (wiki)။ |
 | **Wei Yun** | **ဝေ့ယွင်** | 434 | ချန်ဖုန်းအသင်း၏ ဧည့်သည်။ |
@@ -185,6 +186,7 @@
 | **Small Flame World** / Flame World / *wiki:* Small Fire World | **မီးလျှံလောကငယ်** | 485 | ထိုက်ချင်းဂိုဏ်းနှင့် ဆက်စပ်သော လောကငယ် (wiki: Grand Purity Sect category)။ |
 | **Green Sky Illusory Palace** / *wiki:* Green Sky Illusionary Palace | **ကောင်းကင်စိမ်း မာယာနန်းတော်** | 554 | စွန့်စားခန်း နေရာ (Ch. 554+)။ |
 | **Tianjian Peak** | **ထျန်ကျန့်တောင်ထွတ်** | 563 |  |
+| **Taiyue Peak** | **ထိုက်ယွဲ့တောင်ထွတ်** | 584 | မြေဓာတ် ဝိညာဉ်ဆင့်ခေါ်သူများ များပြားရာ တောင်ထွတ်။ |
 | **Tianmen Convention** / Tianmen Conference / *wiki:* Heavenly Gate Convention | **ထျန်မန် ညီလာခံ** | 570 | ကြီးကျယ်သော ပြိုင်ပွဲ/ညီလာခံ။ |
 | **Wangjiao Cliff** | **ဝမ်ကျောင်ချောက်ကမ်းပါး** | 440 | ဖုန်းကျန် တိုက်ခိုက်ခံခဲ့ရသော နေရာ။ |
 | **Gongde Hall** | **ကုန်းတယ်ခန်းမ** | 440 | ချန်ဖုန်းအသင်း၏ တာဝန်ခန်းမ။ |
