@@ -72,6 +72,8 @@
 | **Green Sky Illusory Palace** / *wiki:* Green Sky Illusionary Palace | **ကောင်းကင်စိမ်း မာယာနန်းတော်** | 554 | စွန့်စားခန်း နေရာ (Ch. 554+)။ |
 | **Tianjian Peak** | **ထျန်ကျန့်တောင်ထွတ်** | 563 |  |
 | **Tianmen Convention** / Tianmen Conference / *wiki:* Heavenly Gate Convention | **ထျန်မန် ညီလာခံ** | 570 | ကြီးကျယ်သော ပြိုင်ပွဲ/ညီလာခံ။ |
+| **Wangjiao Cliff** | **ဝမ်ကျောင်ချောက်ကမ်းပါး** | 440 | ဖုန်းကျန် တိုက်ခိုက်ခံခဲ့ရသော နေရာ။ |
+| **Gongde Hall** | **ကုန်းတယ်ခန်းမ** | 440 | ချန်ဖုန်းအသင်း၏ တာဝန်ခန်းမ။ |
 
 ## Races, Beings & Creatures (မျိုးနွယ်၊ သတ္တဝါနှင့် သားရဲများ)
 | English (eng) | Burmese (Fixed) | Ch. | Note |
@@ -89,6 +91,7 @@
 | **Void Sword** | **ဟင်းလင်းဓား** | 449 |  |
 | **Sumeru Void Sword Embryo** | **ဆူမေရု ဟင်းလင်းဓားသန္ဓေ** | 473 |  |
 | **Three Shadowy Mirages Technique** | **အရိပ်မာယာ သုံးပါးကျင့်စဉ်** | 593 |  |
+| **Air Trap Water Wave Array** | **လေထောင်ချောက် ရေလှိုင်းမှော်အစီအရင်** | 440 | ထျန်ရှန့်နန်းဆောင်၏ မှော်အစီအရင်။ |
 
 ## Treasures, Items & Pills (ရတနာ၊ ပစ္စည်းနှင့် ဆေးလုံးများ)
 | English (eng) | Burmese (Fixed) | Ch. | Note |
