@@ -129,6 +129,7 @@
 | **Mountain River Pearl** | **တောင်မြစ် ပုလဲ** | 971 |  |
 | **Mother Son Yin Soul Swords** | **မိခင်နှင့်သား ယင်ဝိညာဉ် ဓားများ** | 1057 |  |
 | **Celestial Mirror** | **ကောင်းကင် မှန်** | 1137 |  |
+| **Yin Yang Separation and Reunion Mirror** | **ယင်ယန်ခွဲခြားပေါင်းစည်း မှန်** | 608 | ထိုက်ချင်းဂိုဏ်း၏ ပုံဆောင်ခဲအဆင့် တက်လှမ်းရာတွင် ကူညီပေးသော ထိပ်တန်းရတနာ။ |
 
 ## Terms & Events (ဝေါဟာရနှင့် ဖြစ်ရပ်များ)
 | English (eng) | Burmese (Fixed) | Ch. | Note |
