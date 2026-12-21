@@ -88,14 +88,14 @@ The Burmese rendering of a name is **identical** in `ref.md`, the book files and
 - **Liu Ming (လျိုမင်း):** cautious, calculating, low-key, patient; repays kindness and never forgets an enemy; scholarly (his father made him memorise ancient texts) and ruthless (Savage Island). Speaks briefly, reveals little.
   - To seniors and powerful strangers, especially early: humble — `"အငယ်တန်း"` or `"ကျွန်တော်"`; addresses them `"ဝါရင့်သခင်"`, `"ဦးရီးတော်"`, `"ဒေါ်လေး"`.
   - To his own masters: `"တပည့်"` for himself, `"ဆရာသခင်"` for them.
-  - To peers: courteous but guarded — `"ကျွန်တော်"` with `"မိတ်ဆွေ X"`, `"ကို X"`, `"ဆရာတူအကိုကြီး"`.
+  - To peers: courteous but guarded — `"ကျွန်တော်"` with `"မိတ်ဆွေ X"`, `"အကို X"`, `"ဆရာတူအကိုကြီး"`.
   - To enemies, juniors, and once powerful: curt — `"ငါ"` / `"မင်း"`.
   - To Jia Lan and Ye Tianmei once intimate: `"ကိုယ်"` / `"မင်း"`. Before that, Ye Tianmei is his senior: `"ကျွန်တော်"` / `"ယဲ့ ဒေါ်လေး"`.
   - To Qian Ruping: protective elder brother — himself `"ကို"`, her by name (`"ရူဖျင်"`) or "little sister" → `"ညီမလေး"`.
   - When disguised (Bai Chongtian, Yang Yuan, Qian Ming): match the persona of that scene.
-- **Jia Lan (ကျာလန်):** alluring, clever, restrained, loyal — `"ကျွန်မ"`; "Brother Liu" → `"ကိုလျို"`.
+- **Jia Lan (ကျာလန်):** alluring, clever, restrained, loyal — `"ကျွန်မ"`; "Brother Liu" → `"အကိုလျို"`.
 - **Ye Tianmei (ယဲ့ထျန်မေ):** cold, proud, righteous, owes no one. As his senior: `"ငါ"` / `"မင်း"`, curt. Later as his wife: `"ကျွန်မ"` / `"ရှင်"`, still dignified and terse.
-- **Qian Ruping (ချန်ရူဖျင်):** sincere, devoted, younger-sister tone — `"ညီမ"` or `"ကျွန်မ"`; calls him `"ကိုမင်း"`.
+- **Qian Ruping (ချန်ရူဖျင်):** sincere, devoted, younger-sister tone — `"ညီမ"` or `"ကျွန်မ"`; calls him `"အကိုမင်း"`.
 - **Ancient spirits and demons** (Luo Hu, later Mo Tian): aloof, terse or mocking — `"ငါ"`, and `"မင်း"` or `"ကောင်လေး"` for Liu Ming.
 - **Princesses and proud young women** (e.g. Zhao Qianying): `"ကျွန်မ"` / `"ရှင်"` with equals, `"ငါ"` with subordinates.
 - **Sect masters and elders:** measured and authoritative — `"ငါ"` or a third-person title; old men may use `"အဘိုးကြီး"` (this old man).
@@ -103,6 +103,7 @@ The Burmese rendering of a name is **identical** in `ref.md`, the book files and
 - **Servants, subordinates, lower disciples** to Liu Ming: `"ကျွန်တော်"` / `"ကျွန်မ"` with `"သခင်"`, `"အကြီးအကဲ"` or `"ဝါရင့်သခင်"`, per the eng title.
 - **Yang Qian (ယန်ချန်):** follow the pronoun eng uses in each chapter; where eng is neutral use `"သူ"`. Do not reveal the character's gender early.
 - **Narration:** `"သူ"` for everyone; use the name when the referent would be unclear.
+- **English `Brother X`** (address): **`အကို X`**, attached — `အကိုလျို`, `အကိုယန်`, `အကိုမင်း`. Never the bare `ကို X` (`ကိုလျို`); this applies to every name (fixed 2026-12-21). "Senior Brother X" stays `ဆရာတူအကိုကြီး X`; "Big Brother X" stays `အစ်ကိုကြီး X`; "Younger Brother" stays `ညီလေး`.
 - **Iconic lines:** each `ref/book-N.md` lists the fixed Burmese rendering of that Book's well-known lines (e.g. Ch. 6, 10, 13, 923, 1249, 1552). Use them verbatim when the line appears.
 
 ## 6. Glossary-Consistency Rules

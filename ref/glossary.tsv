@@ -57,9 +57,9 @@ boy	ကောင်လေး		1	1	honorific
 brat	ကောင်စုတ်လေး		1	1	honorific/variant
 breakthrough	အဆင့်တက်လှမ်းခြင်း		12	1	substage
 Broken Sword Mountain	ကျိုးဓားတောင်		872	5	place
-Brother Bai	ကိုပိုင်		70	1	address
-Brother Liu	ကိုလျို		67	1	address
-Brother Ming	ကိုမင်း		169	2	address
+Brother Bai	အကိုပိုင်		70	1	address
+Brother Liu	အကိုလျို		67	1	address
+Brother Ming	အကိုမင်း		169	2	address
 cave house	ဂူအိမ်		344	3	grade
 Celestial Dharma	ဓမ္မပုံရိပ်ကြီး		-	5	term/wiki
 Celestial Mirror	ကောင်းကင် မှန်		1137	5	treasure
@@ -1271,7 +1271,7 @@ Yue Xueshou	ယွဲ့ရွှယ်ရှို		195	2	character
 Ground Wind Hall	မြေပြင်လေခန်းမ		195	2	faction
 Sir Gui	ကွေ့ သခင်		195	2	character
 Blood Boiling Pill	သွေးဆူဆေးလုံး		195	2	pill/variant
-Brother Nan	ကိုနန်		195	2	character
+Brother Nan	အကိုနန်		195	2	character
 Spirit Bamboo	ဝိညာဉ်ဝါး		195	2	term
 Destruction Magic Column	ဖျက်ဆီးခြင်း မှော်တိုင်		196	2	treasure
 Destructing Magic Column	ဖျက်ဆီးခြင်း မှော်တိုင်		196	2	treasure/variant
@@ -1717,8 +1717,8 @@ Wuhua Pill	ဝူဟွာဆေးလုံး		382	3	pill/variant
 Bronze Gong Clan	ကြေးမောင်း မျိုးနွယ်		383	3	clan
 Second Brother Sha	ဒုတိယအကို ရှာ		384	3	character
 Madman Sha	အရူး ရှာ		384	3	character
-Brother Shi	ကိုရှစ်		384	3	character
-Brother Gu	ကိုကူ		384	3	character
+Brother Shi	အကိုရှစ်		384	3	character
+Brother Gu	အကိုကူ		384	3	character
 Physique Cultivator	ခန္ဓာကျင့်ကြံသူ		384	3	term
 Yuan Meng	ယွမ်မုန့်		385	3	character
 Boss Sha	ရှာ ခေါင်းဆောင်		386	3	character
