@@ -82,7 +82,7 @@ The Burmese rendering of a name is **identical** in `ref.md`, the book files and
   | muttered to himself | တစ်ယောက်တည်း ရေရွတ်လိုက်၏ |
   | made a hand seal / pinched an incantation | လက်ဟန် ဖွဲ့လိုက်၏ / လက်ဟန်ဖွဲ့ကာ မန္တန်ရွတ်လိုက်၏ |
   | closed-door / secluded cultivation | တံခါးပိတ် ကျင့်ကြံခြင်း |
-  | "Haha" / "Hehe" / "Tsk tsk" | "ဟားဟား" / "ဟဲဟဲ" / "စုတ်စုတ်" |
+  | "Haha" / "Hehe" / "Tsk tsk" | "ဟားဟား" / "ဟဲဟဲ" / "ကျွတ်ကျွတ်" |
 
 ## 5. Voice & Pronouns
 - **Liu Ming (လျိုမင်း):** cautious, calculating, low-key, patient; repays kindness and never forgets an enemy; scholarly (his father made him memorise ancient texts) and ruthless (Savage Island). Speaks briefly, reveals little.
