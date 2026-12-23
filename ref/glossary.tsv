@@ -3,8 +3,8 @@ english	burmese	chinese	first_chapter	book	category
 Air Closure Technique	လေပိတ်ကျင့်စဉ်		1	1	technique
 alchemy	ဆေးဖော်စပ်ခြင်း		20	1	term
 Amano Ancient City	အာမာနို ရှေးဟောင်းမြို့		616	5	place
-ancient demon	ရှေးဟောင်းမာရ်		138	1	being
-Ancient Demon Realm	ရှေးဟောင်းမာရ်လောက		1329	6	world
+ancient demon	ရှေးဟောင်းမိစ္ဆာ		138	1	being
+Ancient Demon Realm	ရှေးဟောင်းမိစ္ဆာလောက		1329	6	world
 Anyuan City	အန်ယွမ်မြို့		1551	7	place
 Aphrodite Body	ချစ်နတ်ဒေဝီ ခန္ဓာ		14	1	term
 array	မှော်အစီအရင်		1	1	grade
@@ -94,31 +94,31 @@ Cyan Moon Sword	စိမ်းပြာလ ဓား		105	1	treasure
 Da Xuan	မဟာရွှမ်နိုင်ငံ		1	1	place/variant
 Da Xuan Country	မဟာရွှမ်နိုင်ငံ		1	1	place
 Daiyue Jade Boat	တိုင်ယွဲ့ ကျောက်စိမ်းလှေ		609	5	treasure
-Dance Of Demons	မာရ်တို့၏ အက		1178	6	book
+Dance Of Demons	မိစ္ဆာတို့၏ အက		1178	6	book
 Dancing Ghost Faction	တစ္ဆေက ဂိုဏ်းခွဲ		20	1	faction
 Dark Abyss Incense	အေးချောက် နံ့သာ		-	6	pill/wiki
 Dark Bone Method	ငရဲအရိုးကျင့်စဉ်		24	1	method
 Dark Prison	အမှောင်ထောင်		250	3	method
 Dead Sea	သေပင်လယ်		1	1	place
 Deadly Island	လူရိုင်းကျွန်း		375	1	place/variant
-demon	မာရ်		13	6	being/variant
-Demon Abyss	မာရ်ချောက်နက်		1294	6	place
-Demon Abyss Key	မာရ်ချောက်နက် သော့		1308	6	treasure
-Demon Abyss Tower	မာရ်ချောက်နက် မျှော်စင်		1328	6	place
+demon	မိစ္ဆာ		13	6	being/variant
+Demon Abyss	မိစ္ဆာချောက်နက်		1294	6	place
+Demon Abyss Key	မိစ္ဆာချောက်နက် သော့		1308	6	treasure
+Demon Abyss Tower	မိစ္ဆာချောက်နက် မျှော်စင်		1328	6	place
 Demon Cultivation	မိစ္ဆာကျင့်စဉ်	妖修	-	-	path/wiki
-Demon Destroy Whip	မာရ်ဖျက် ကြာပွတ်		1308	6	treasure
-Demon Emperor	မာရ်ဧကရာဇ်		278	3	title
-Demon Flying Skull	မာရ်ဦးခေါင်းခွံပျံ		359	1	companion/variant
-Demon Mystic Sect	မာရ်နက်နဲဂိုဏ်း		541	4	sect
-demon race	မာရ်မျိုးနွယ်		1226	6	being
-Demon Subduing Chain	မာရ်နှိမ် သံကြိုး		87	1	treasure
-demonic crystal	မာရ်ပုံဆောင်ခဲ		316	3	grade
-Demonic Cultivation	မာရ်ကျင့်စဉ်	魔修	-	-	path/wiki
-Demonic Heart Method	မာရ်နှလုံးကျင့်စဉ်		151	2	technique
-demonic qi	မာရ်ငွေ့		228	2	term
-demonic source	မာရ်အရင်းအမြစ်		910	3	grade/variant
-Devil	မာရ်		22	6	being/variant
-Devil Bloodline	မာရ်သွေး		-	-	term/wiki
+Demon Destroy Whip	မိစ္ဆာဖျက် ကြာပွတ်		1308	6	treasure
+Demon Emperor	မိစ္ဆာဧကရာဇ်		278	3	title
+Demon Flying Skull	မိစ္ဆာဦးခေါင်းခွံပျံ		359	1	companion/variant
+Demon Mystic Sect	မိစ္ဆာနက်နဲဂိုဏ်း		541	4	sect
+demon race	မိစ္ဆာမျိုးနွယ်		1226	6	being
+Demon Subduing Chain	မိစ္ဆာနှိမ် သံကြိုး		87	1	treasure
+demonic crystal	မိစ္ဆာပုံဆောင်ခဲ		316	3	grade
+Demonic Cultivation	မိစ္ဆာကျင့်စဉ်	魔修	-	-	path/wiki
+Demonic Heart Method	မိစ္ဆာနှလုံးကျင့်စဉ်		151	2	technique
+demonic qi	မိစ္ဆာငွေ့		228	2	term
+demonic source	မိစ္ဆာအရင်းအမြစ်		910	3	grade/variant
+Devil	မိစ္ဆာ		22	6	being/variant
+Devil Bloodline	မိစ္ဆာသွေး		-	-	term/wiki
 disciple	တပည့်		10	1	honorific
 Divine Thought	ဝိညာဉ်အာရုံ		360	3	term
 domain	နယ်ပယ်		283	3	term
@@ -202,7 +202,7 @@ Great Symbol Sword Technique	ထိုက်ကန်း ဓားသိုင�
 Great Xuan	မဟာရွှမ်နိုင်ငံ		148	1	place/variant
 Great Xuan Kingdom	မဟာရွှမ်နိုင်ငံ		148	1	place/variant
 Green Bull Beastkin	နွားစိမ်းမိစ္ဆာ		735	5	creature
-Green Demon Marrow Blade	မာရ်စိမ်း ရိုးတွင်းခြင် ဓား		1347	6	treasure
+Green Demon Marrow Blade	မိစ္ဆာစိမ်း ရိုးတွင်းခြင် ဓား		1347	6	treasure
 Green Sky Illusionary Palace	ကောင်းကင်စိမ်း မာယာနန်းတော်		-	4	place/wiki
 Green Sky Illusory Palace	ကောင်းကင်စိမ်း မာယာနန်းတော်		554	4	place
 Green Sky Mirror	ကောင်းကင်စိမ်း မှန်		554	4	treasure
@@ -257,8 +257,8 @@ Huangfu Zhantian	ဟွမ်ဖူကျန်ထျန်		1312	6	character
 Human Realm	လူ့လောက		151	2	world
 Hundred Spirit House	ဝိညာဉ်ရာချီအိမ်တော်		171	2	clan
 Icicle Technique	ရေခဲချွန်မန္တန်		32	1	technique
-Illusive Demonic Domain	မာယာမာရ် နယ်ပယ်		1277	6	technique
-Illusive Demonic Pupil	မာယာမာရ် မျက်ဆန်		433	3	technique
+Illusive Demonic Domain	မာယာမိစ္ဆာ နယ်ပယ်		1277	6	technique
+Illusive Demonic Pupil	မာယာမိစ္ဆာ မျက်ဆန်		433	3	technique
 Immortal	မသေမျိုးသခင်		171	2	honorific
 Immortal Magic Weapon	မသေမျိုး မှော်ရတနာ		-	-	grade
 Immortal Realm	ထာဝရအသက်အဆင့်	永生境	-	5	realm/wiki
@@ -326,7 +326,7 @@ Luo City	လော့မြို့		1220	6	place
 Luo Hu	လော့ဟူ		431	3	character
 Luo Tiancheng	လော့ထျန်ချိန်း		753	5	character
 Madam Zhen	ကျန့်ကတော်		1164	5	character
-Magic Cultivation	မာရ်ကျင့်စဉ်	魔修	-	-	path/wiki
+Magic Cultivation	မိစ္ဆာကျင့်စဉ်	魔修	-	-	path/wiki
 Magic Weapon	မှော်ရတနာ		542	4	grade
 Magic Weapon Prototype	မှော်ရတနာ မူကြမ်း		542	4	grade
 Martial Ancestor	ဆရာဘိုးတော် / ဆရာဖွားတော်		105	1	honorific
@@ -365,7 +365,7 @@ Mu Xian Yun	မူယွင်ရှန်	牧云仙	34	1	character/variant
 Mu Yun Xian	မူယွင်ရှန်	牧云仙	35	1	character/variant
 Mu Yunxian	မူယွင်ရှန်	牧云仙	18	1	character
 Murong Family	မူရုံမျိုးနွယ်		770	5	family
-Myriad Devil Continent	မာရ်သောင်းချီတိုက်		-	5	region/wiki
+Myriad Devil Continent	မိစ္ဆာသောင်းချီတိုက်		-	5	region/wiki
 mysterious bubble	လျှို့ဝှက်ပူဖောင်း		41	1	treasure
 Mysterious Glyph	လျှို့ဝှက်အင်းသင်္ကေတ ဂိုဏ်းခွဲ		-	1	faction/wiki
 Mysterious Glyphs Faction	လျှို့ဝှက်အင်းသင်္ကေတ ဂိုဏ်းခွဲ		94	1	faction
@@ -415,7 +415,7 @@ Poisonous Spirit Faction	အဆိပ်ဝိညာဉ် ဂိုဏ်းခ
 Practitioner	ယွမ်လီကျင့်သူ		3	1	being
 practitioner	ကျင့်ကြံသူ		13	1	being
 Practitioner Weapon	ယွမ်လီကျင့်သူ လက်နက်		3	1	grade
-Primal Demon Lord	မူလမာရ်သခင်		1464	7	character
+Primal Demon Lord	မူလမိစ္ဆာသခင်		1464	7	character
 Primal Reincarnation	မူလသံသရာ		1460	7	book
 Princess	မင်းသမီး		208	2	honorific
 prison	အကျဉ်းထောင်		838	5	treasure
@@ -558,7 +558,7 @@ this junior	အငယ်တန်း		26	1	honorific
 this king	ဤဘုရင်		444	4	honorific
 this old man	အဘိုးကြီး		20	1	honorific
 Thousands Association Chamber of Commerce	ထောင်ချီအသင်း ကုန်သည်အသင်းချုပ်		533	4	sect
-Thousands Demons Continent	မာရ်သောင်းချီတိုက်		894	5	region
+Thousands Demons Continent	မိစ္ဆာသောင်းချီတိုက်		894	5	region
 Thousands Spirit Mountain	ဝိညာဉ်ထောင်ချီတောင်တန်း		466	4	place
 Three Illumination Water	အလင်းသုံးပါး ရေ		1287	6	pill
 Three Shadowy Mirages Technique	အရိပ်မာယာ သုံးပါးကျင့်စဉ်		593	4	technique
@@ -583,7 +583,7 @@ Totem	တိုတမ်		22	1	grade
 Transcendent	ကျော်လွန်သခင်		1136	5	honorific
 tribulation	ဘေးဒဏ်		300	3	term
 True Core	အမြုတေစစ်အဆင့်	真丹境	-	3	realm/wiki
-true demonic qi	စစ်မှန်သောမာရ်ငွေ့		428	2	term/variant
+true demonic qi	စစ်မှန်သောမိစ္ဆာငွေ့		428	2	term/variant
 True Pill	အမြုတေစစ်အဆင့်	真丹境	268	3	realm/variant
 True Spirit Orb	စစ်မှန်ဝိညာဉ် ပုလဲလုံး		958	5	treasure
 Truth Hearing Talent	အမှန်တရားကြားသိနိုင်သော အရည်အချင်း		1335	6	term
@@ -600,7 +600,7 @@ Vast Ocean	ပင်လယ်ပြင်ကျယ်		278	3	region
 Venerable	အရှင်သခင်		570	4	honorific
 voice transmission	အသံလွှင့်ပို့ခြင်း		400	3	grade
 Void Bamboo	ဟင်းလင်းဝါး		449	4	method
-Void Demonic Cauldron	ဟင်းလင်းမာရ် ကြေးအိုး		1422	6	treasure
+Void Demonic Cauldron	ဟင်းလင်းမိစ္ဆာ ကြေးအိုး		1422	6	treasure
 Void Spirit Tower	ဟင်းလင်းဝိညာဉ်မျှော်စင်		469	4	place
 Void Sword	ဟင်းလင်းဓား		449	4	method
 Walls of Shadows	အရိပ်တံတိုင်း		153	2	place
@@ -722,7 +722,7 @@ Ghost Barbarian Sect	လူရိုင်းတစ္ဆေဂိုဏ်း		
 Spirit Convergence Stage	ဝိညာဉ်စုစည်းစင်မြင့်		13	1	place
 Evil Spirit group	ဝိညာဉ်ဆိုး ဂိုဏ်းခွဲ		13	1	faction
 Junior Bin	ပင်း ဆရာတူညီမလေး		13	1	character
-Demon Calculator	မာရ်တွက်ချက်သူ		13	1	title
+Demon Calculator	မိစ္ဆာတွက်ချက်သူ		13	1	title
 Green Jade Forest	စိမ်းပြာကျောက်စိမ်းတော		13	1	place
 Ghost Dove Technique	တစ္ဆေခို ကျင့်စဉ်		14	1	technique
 Dove Eye Technique	ခိုမျက်လုံး မန္တန်		14	1	technique
@@ -747,7 +747,7 @@ Six Yin	လျိုယင်		20	1	character/variant
 Scripture Pavilion	ကျမ်းစာတိုက်		22	1	place/variant
 Scriptures Pavilion	ကျမ်းစာတိုက်		22	1	place/variant
 Godspeed Glyph	နတ်အမြန် အင်းသင်္ကေတ		22	1	treasure
-Dark Styx Devil Method	မှောင်မိုက်စတစ် မာရ်ကျင့်စဉ်		22	1	method
+Dark Styx Devil Method	မှောင်မိုက်စတစ် မိစ္ဆာကျင့်စဉ်		22	1	method
 Earth Spirit Method	မြေဝိညာဉ် ကျင့်စဉ်		22	1	method
 Dark Sunflower Method	နေကြာနက် ကျင့်စဉ်		22	1	method
 Hu Enforcer	ဟူ အာဏာထိန်း		22	1	character
@@ -1055,7 +1055,7 @@ Ranking Challenge	အဆင့်သတ်မှတ်စိန်ခေါ်�
 Heavenly Spirit Body of Intelligence	ကောင်းကင်ဉာဏ်ပညာ ဝိညာဉ်ခန္ဓာ		97	1	term
 Direct Disciple	တိုက်ရိုက်တပည့်		97	1	title
 Glyph Armor	အင်းသင်္ကေတ ချပ်ဝတ်		98	1	treasure
-Demon-Subduing Chain	မာရ်နှိမ်သံကြိုး		98	1	treasure
+Demon-Subduing Chain	မိစ္ဆာနှိမ်သံကြိုး		98	1	treasure
 Hu Fei	ဟူဖေး		99	1	character
 Falling Rock Technique	ကျောက်တုံးကျကျင့်စဉ်		99	1	technique
 Ice Mystery Cloud Ruler	ရေခဲနက်နဲတိမ်တိုက်ပေတံ		101	1	treasure
@@ -1067,9 +1067,9 @@ Zhen Er	ကျန့်အာ		101	1	character
 Illusion Dispelling Glyph	မာယာပယ်ဖျောက် အင်းသင်္ကေတ		101	1	treasure
 Illusion Dispelling Light Shroud	မာယာပယ်ဖျောက် အလင်းကာ		102	1	technique
 Miasmic Thunder	အဆိပ်ငွေ့မိုးကြိုး		102	1	technique
-Demonic Flying Head	မာရ်ဦးခေါင်းပျံ		102	1	creature
-Suppressing Devil Chain	မာရ်နှိမ်နင်းသံကြိုး		102	1	treasure
-Enslaving Devil Technique	မာရ်ကျွန်ပြုကျင့်စဉ်		102	1	technique
+Demonic Flying Head	မိစ္ဆာဦးခေါင်းပျံ		102	1	creature
+Suppressing Devil Chain	မိစ္ဆာနှိမ်နင်းသံကြိုး		102	1	treasure
+Enslaving Devil Technique	မိစ္ဆာကျွန်ပြုကျင့်စဉ်		102	1	technique
 Black Spirit Inscription	ဝိညာဉ်နက်သင်္ကေတ		102	1	technique
 Capitulation Ghost Technique	တစ္ဆေအညံ့ခံကျင့်စဉ်		102	1	technique
 Baleful Blood Ghost Bone Sword	သွေးဆိုးတစ္ဆေအရိုးဓား		104	1	technique
@@ -1154,7 +1154,7 @@ Golden Ginseng	ရွှေဂျင်ဆင်း		145	1	treasure
 Crimson Fireball	ကြက်သွေးရောင် မီးလုံး		145	1	technique
 Firestorm Pillar	မီးမုန်တိုင်းတိုင်		145	1	technique
 Shou Lie	ရှိုလျဲ့		148	1	character
-Ancient Giant Demon	ရှေးဟောင်းမာရ်ဘီလူးကြီး		148	1	being
+Ancient Giant Demon	ရှေးဟောင်းမိစ္ဆာဘီလူးကြီး		148	1	being
 Murong Xuan	မူရုန်ရွှမ်		148	1	character/variant
 Transformation Technique	ပုံပြောင်းကျင့်စဉ်		148	1	technique
 Bone Transformation Technique	အရိုးပြောင်းကျင့်စဉ်		172	2	technique
@@ -1175,7 +1175,7 @@ Yinwu Pure Aura Qi	ယင်ဝူ သန့်စင်အော်ရာငွ
 Yinwu Pure Fiendish Qi	ယင်ဝူ သန့်စင်အော်ရာငွေ့		154	2	term/variant
 Gray Market	မှောင်ခိုဈေး		154	2	place
 Black Water Country	ရေနက်နိုင်ငံ		157	2	place
-Demonic Cultivator	မာရ်ကျင့်ကြံသူ		158	2	being
+Demonic Cultivator	မိစ္ဆာကျင့်ကြံသူ		158	2	being
 Heaven's Secret Mountain	ကောင်းကင်လျှို့ဝှက်ချက် တောင်		158	2	place
 Secret Realm	လျှို့ဝှက်နယ်မြေ		158	2	place
 Supervising Disciple	ကြီးကြပ်သူတပည့်		158	2	title
@@ -1220,7 +1220,7 @@ Ninth Prince	နဝမမင်းသား		175	2	title
 Shadow Guards	တစ္ဆေအရိပ် အစောင့်တပ်		175	2	organisation/variant
 Gold Spirit Tier	ရွှေဝိညာဉ်အဆင့်		175	2	grade
 Silver Scale Tier	ငွေကြေးခွံအဆင့်		175	2	grade
-Suppressing Demon Chains	မာရ်နှိမ်နင်းသံကြိုး		177	2	treasure
+Suppressing Demon Chains	မိစ္ဆာနှိမ်နင်းသံကြိုး		177	2	treasure
 Essence Blood Pool	သွေးအနှစ်ရေကန်		177	2	place
 Loose Cultivator	လွတ်လပ်ကျင့်ကြံသူ		178	2	character/variant
 Communication Formation	ဆက်သွယ်ရေးမှော်အစီအရင်		178	2	method
@@ -1279,10 +1279,10 @@ Destruction Magic Web	ဖျက်ဆီးခြင်း မှော်ပိ
 Mechanical Flying Ship	စက်ပစ္စည်း ပျံသန်းသင်္ဘော		196	2	treasure
 Pure Fire Aura	မီးသန့်စင်အော်ရာငွေ့		197	2	term/variant
 Green Cave Flying Ship	လိုဏ်စိမ်း ပျံသန်းသင်္ဘော		197	2	treasure
-Old Devil Shi	ရှစ်မာရ်အိုကြီး		197	2	character
+Old Devil Shi	ရှစ်မိစ္ဆာအိုကြီး		197	2	character
 Fire Wings	မီးတောင်ပံ		197	2	treasure
 Butterfly Dance Technique	လိပ်ပြာအက ကျင့်စဉ်		197	2	technique
-Rock Sculpture Devil Technique	ကျောက်ရုပ်မာရ် ကျင့်စဉ်		197	2	technique
+Rock Sculpture Devil Technique	ကျောက်ရုပ်မိစ္ဆာ ကျင့်စဉ်		197	2	technique
 Heavenly Star Aura	ကောင်းကင်ကြယ်တာရာ အော်ရာငွေ့		197	2	term
 South Bamboo Temple	တောင်ပိုင်းဝါးဘုရားကျောင်း		198	2	place
 Iron Mountain	သံတောင်		198	2	place
@@ -1359,7 +1359,7 @@ Great Iron Tungsten	မဟာတန်စတင်သံမဏိ		225	2	treasur
 Black Spirit Sect	ဝိညာဉ်နက်အဖွဲ့		226	2	organisation/variant
 Five Sects	ဂိုဏ်းကြီးငါးဂိုဏ်း		226	2	organisation
 Burrow Glyph	မြေအောက်တူး အင်းသင်္ကေတ		227	2	treasure
-Flying Demon Head	ပျံသန်းမာရ်ခေါင်း		227	2	treasure
+Flying Demon Head	ပျံသန်းမိစ္ဆာခေါင်း		227	2	treasure
 Cyan Sword Qi	စိမ်းပြာဓားငွေ့		227	2	technique
 Phantom Demon	မာယာတစ္ဆေ		227	2	being
 Night maid	ညအစေခံ		228	2	character
@@ -1371,7 +1371,7 @@ Aura Zombie	အော်ရာဖုတ်ကောင်		230	2	creature
 Beast Transformation Technique	သားရဲအသွင်ပြောင်း ကျင့်စဉ်		230	2	method/variant
 Cyan Wind Blade	စိမ်းပြာလေဓား		232	2	technique
 Gold Light Talisman	ရွှေအလင်း အင်းစာ		232	2	treasure
-Demonic Ape	မာရ်မျောက်		232	2	creature
+Demonic Ape	မိစ္ဆာမျောက်		232	2	creature
 Great Strength Ghost King	မဟာခွန်အား တစ္ဆေဘုရင်		234	2	being
 Wind Lightning Seal	လေမိုးကြိုးတံဆိပ်		234	2	treasure
 Ten Thousand Refinement House	သန့်စင်ခြင်းတစ်သောင်းအိမ်တော်		234	2	organisation
@@ -1476,7 +1476,7 @@ Saint Beast	သူတော်စင်သားရဲ		281	3	creature
 Golden Hercules Talisman	ရွှေမဟာခွန်အား အင်းစာ		282	3	treasure
 Extinguishing Finger	ချေမှုန်းခြင်း လက်ညှိုး		282	3	technique
 Consciousness Flames	အသိဉာဏ်မီးလျှံ		283	3	technique
-Demon Domain	မာရ်နယ်မြေ		283	3	region
+Demon Domain	မိစ္ဆာနယ်မြေ		283	3	region
 Immortal Six Yin	လျိုယင် ဆရာဘိုးတော်		283	3	character/variant
 Glazed Fire Gold	ဖန်မီးရွှေ		284	3	treasure
 Golden Essence Dirt	ရွှေနားခိုမြေ		284	3	treasure/variant
@@ -1524,7 +1524,7 @@ Eight-legged Sea Monster	ခြေရှစ်ချောင်း ပင်လ
 Xiao Yuebai	ရှောင်ယွဲ့ပိုင်		302	3	character
 Shan Gan	ရှန်းကန်		302	3	character
 Yuan Mo Mountain	ယွမ်မော်တောင်		302	3	place
-Giant Demonic	ဧရာမာရ်		302	3	place
+Giant Demonic	ဧရာမမိစ္ဆာ		302	3	place
 Sacred Beast	သူတော်စင်သားရဲ		302	3	term/variant
 Eight-legged Beast	ခြေရှစ်ချောင်း ပင်လယ်မိစ္ဆာသားရဲ		302	3	term/variant
 Suppressing Demon Tower	မိစ္ဆာနှိမ်နင်းမျှော်စင်		302	3	place/variant
@@ -1533,11 +1533,11 @@ Dragon and Tiger Form	နဂါးကျား ပုံသဏ္ဌာန်		3
 Xu Xiaowen	ရွှီရှောင်ဝမ်		303	3	character
 Guan Zhiyang	ကွမ်းကျစ်ယန်		304	3	character
 Rou Er	ရိုအာ		305	3	character
-Demon Calling Spell	မာရ်ခေါ်မန္တန်		305	3	technique
+Demon Calling Spell	မိစ္ဆာခေါ်မန္တန်		305	3	technique
 Barbarian Demonic Sect	ယွမ်မော်ဂိုဏ်း		304	3	sect/variant
 Snow Calling spell	နှင်းခေါ်မန္တန်		306	3	method
 Snow Blowing Spell	နှင်းခေါ်မန္တန်		306	3	method/variant
-Demonic Heart Stone	မာရ်နှလုံးကျောက်		307	3	treasure
+Demonic Heart Stone	မိစ္ဆာနှလုံးကျောက်		307	3	treasure
 Wan Mo Sect	ယွမ်မော်ဂိုဏ်း		307	3	sect/variant
 Primordial Demon	ယွမ်မော်		307	3	title/variant
 Barbarian Demon Sect	လူရိုင်းတစ္ဆေဂိုဏ်း		307	3	sect/variant
@@ -1562,18 +1562,18 @@ Space Crack	ဟင်းလင်းပြင် အက်ကွဲကြော�
 Optimus Giant Foot	ဧရာမခြေထောက်ကြီး		317	3	term
 Three-legged Golden Crow	ခြေသုံးချောင်း ရွှေကျီးကန်း		317	3	creature
 Gathering Hall	စုဝေးခန်းမ		319	3	place
-Black Demonic Hall	မာရ်နက်ခန်းမ		319	3	place
-Black Demon Hall	မာရ်နက်ခန်းမ		319	3	place/variant
+Black Demonic Hall	မိစ္ဆာနက်ခန်းမ		319	3	place
+Black Demon Hall	မိစ္ဆာနက်ခန်းမ		319	3	place/variant
 Master Xin	ရှင် ဆရာသခင်		319	3	character
 Suppressing Demon Tower	မိစ္ဆာနှိမ်နင်းမျှော်စင်		319	3	place/variant
 Needle of Blue Shade	စိမ်းပြာရိပ်အပ်		320	3	treasure
 Earth Grade	မြေအဆင့်		320	3	grade
 Heaven Grade	ကောင်းကင်အဆင့်		320	3	grade
-Green-haired Demonic Mouse	အမွေးစိမ်း မာရ်ကြွက်		320	3	creature
+Green-haired Demonic Mouse	အမွေးစိမ်း မိစ္ဆာကြွက်		320	3	creature
 Flying Needle	ပျံသန်းအပ်		320	3	treasure
 Fire Bomb technique	မီးဗုံးမန္တန်		320	3	technique
 Ice Cone technique	ရေခဲကတော့မန္တန်		320	3	technique
-Demonic Eyes	မာရ်မျက်လုံး		321	3	term
+Demonic Eyes	မိစ္ဆာမျက်လုံး		321	3	term
 Seven-color Seal Chains	ခုနစ်ရောင် ချိတ်ပိတ်သံကြိုး		321	3	treasure
 Embryo of the Plough Sword	ထိုက်ကန်း ဓားသန္ဓေ		321	3	method/variant
 Giant Hand	ဧရာမလက်ကြီး		321	3	term
@@ -1876,7 +1876,7 @@ Life and Death List	အသေအရှင် စာရင်း		479	4	term
 Life and Death Pavilion	အသေအရှင် နန်းဆောင်		479	4	place
 Wanling Mountain	ဝမ်လင်တောင်		480	4	place
 Taoist Chi Yue	ချီယွဲ့ တာအိုဆရာ		480	4	character
-red robe demon	ဝတ်ရုံနီ မာရ်		480	4	character
+red robe demon	ဝတ်ရုံနီ မိစ္ဆာ		480	4	character
 Xuanmu Cult	ရွှမ်မူဂိုဏ်း		480	4	sect/variant
 Fengling Courtyard	ဖုန်းလင်ဝင်း		480	4	place
 Xiaoxiang Courtyard	ရှောင်ရှန်ဝင်း		480	4	place
@@ -1944,7 +1944,7 @@ Xu Family	ရွှီမျိုးနွယ်		524	4	clan
 Xu Kaiyang	ရွှီခိုင်ယန်		524	4	character
 Xu Yunzhen	ရွှီယွင်ကျန့်		524	4	character
 yellow dew tea	နှင်းရည်ဝါ လက်ဖက်		524	4	term
-Night Parade of One Hundred Demons	မာရ်တစ်ရာ ညချီတက်ပွဲ		524	4	term
+Night Parade of One Hundred Demons	မိစ္ဆာတစ်ရာ ညချီတက်ပွဲ		524	4	term
 Xu Ye	ရွှီယဲ့		525	4	character
 Five Star Shield	ကြယ်ငါးပွင့် ဒိုင်း		525	4	treasure
 green face ghost	မျက်နှာစိမ်း တစ္ဆေ		526	4	creature
@@ -2009,7 +2009,7 @@ hua ying fruit	ဟွာယင်းသီး		544	4	term
 Master Li	လီ ဆရာသခင်		546	4	character
 Master Hua	ဟွာ ဆရာသခင်		546	4	character
 Nine Skull Shield	ဦးခေါင်းခွံကိုးလုံး ဒိုင်း		546	4	treasure/variant
-Yin Yang Strong Demon	ယင်ယန် မာရ်ကြမ်း		547	4	character
+Yin Yang Strong Demon	ယင်ယန် မိစ္ဆာကြမ်း		547	4	character
 Diviner	နိမိတ်ဖတ်သူ		547	4	title
 Dan Teng	တန်ထန်		547	4	character
 Gu Tianqi	ကူထျန်ချီ		547	4	character
@@ -2078,7 +2078,7 @@ Beidou Pavilion	ခုနစ်စင်ကြယ်ဆောင်		595	4	sect/
 Ling Ji Pavilion	လင်ကျိနန်းဆောင်		595	4	sect/variant
 Black Water Market	ရေနက်ဈေး		595	4	place
 Seven Star Spirit Tea	ကြယ်ခုနစ်လုံး ဝိညာဉ်လက်ဖက်ရည်		595	4	term
-Bloodaxe Frenzy Demon	သွေးပုဆိန် ရူးသွပ်မာရ်		595	4	character
+Bloodaxe Frenzy Demon	သွေးပုဆိန် ရူးသွပ်မိစ္ဆာ		595	4	character
 Withered Bone Monk	အရိုးခြောက် ရဟန်း		596	4	character
 Demonic Bee Shang Ren	မိစ္ဆာပျား ရှန့်ရန်		596	4	character
 Purple Smoke Sea	ခရမ်းမြူပင်လယ်		596	4	place
@@ -2091,7 +2091,7 @@ Yan Tiandu	ယန်ထျန်တု		605	5	character
 yin-gathering deep illusory great array	ယင်စုစည်း နက်ရှိုင်းမာယာ မဟာအစီအရင်		605	5	term
 Sky Wind Valley	ကောင်းကင်လေချိုင့်ဝှမ်း		606	5	place
 Mystic Spirit Art	နက်နဲဝိညာဉ်ပညာ		606	5	technique
-Peng Demon Double Fury	ဖုန်မာရ် ဒေါသနှစ်ဖော်		607	5	character
+Peng Demon Double Fury	ဖုန်မိစ္ဆာ ဒေါသနှစ်ဖော်		607	5	character
 Yin Yang Separation and Reunion Mirror	ယင်ယန်ခွဲခြားပေါင်းစည်း မှန်		608	5	treasure
 Shadow Dodge Needle	အရိပ်ရှောင်အပ်		609	5	treasure
 Thundercloud Peak	မိုးကြိုးတိမ်တောင်ထွတ်		609	5	place
@@ -2108,7 +2108,7 @@ Tanguang Temple	ထန်ကွမ်တောင်		613	5	sect/variant
 Yin Luo Flags	ယင်လော့အလံ		613	5	treasure
 Daiyue Flying Boat	တိုင်ယွဲ့ ကျောက်စိမ်းလှေ		616	5	treasure/variant
 Soul Charming Bell Illusion	ဝိညာဉ်ညှို့ ခေါင်းလောင်းမာယာ		616	5	technique
-Bloody Zone Bell Demon	သွေးနယ် ခေါင်းလောင်းမာရ်		617	5	character
+Bloody Zone Bell Demon	သွေးနယ် ခေါင်းလောင်းမိစ္ဆာ		617	5	character
 Master Jade Bone Zen	ကျောက်စိမ်းအရိုး ဇင်ဆရာ		617	5	character
 Li Xiao	လီရှောင်		617	5	creature
 Main Pavilion	ပင်မဆောင်		619	5	place
@@ -2120,8 +2120,8 @@ Tu Yuanzhen	တူယွမ်ကျန့်		621	5	character
 Heihe	ဟေဟယ်		621	5	place
 Five Evils	မကောင်းဆိုးဝါးငါးဖော်		621	5	faction
 Sky Escape Talisman	ကောင်းကင်လွတ်မြောက် အင်းစာ		625	5	treasure
-Demon Leading Compass	မာရ်လမ်းညွှန် အိမ်မြှောင်		625	5	treasure
-Demon Green Mountain	တောင်စိမ်းမာရ်		625	5	character
+Demon Leading Compass	မိစ္ဆာလမ်းညွှန် အိမ်မြှောင်		625	5	treasure
+Demon Green Mountain	တောင်စိမ်းမိစ္ဆာ		625	5	character
 Old Green Monster	အစိမ်းရောင် မိစ္ဆာအိုကြီး		625	5	character
 Ghost Spirit Technique	တစ္ဆေဝိညာဉ်ကျင့်စဉ်		625	5	technique/variant
 Sun Tu	ဆွန်တူ		631	5	character
@@ -2198,11 +2198,11 @@ Miasma Mist Sea	အဆိပ်ငွေ့မြူပင်လယ်		663	5	pl
 stone devourer rat	ကျောက်စားကြွက်		663	5	creature
 Sky Bull Sect	ကောင်းကင်နွားဂိုဏ်း		664	5	sect
 Green Savage Tribe	အစိမ်းရောင်လူရိုင်းမျိုးနွယ်စု		664	5	faction
-Wind Demon Mo Jie	လေမာရ် မော်ကျယ်		664	5	character
+Wind Demon Mo Jie	လေမိစ္ဆာ မော်ကျယ်		664	5	character
 Southern Savage	တောင်ပိုင်း တောရိုင်းဒေသ		664	5	region/variant
 Jie Luo	ကျယ်လော့		668	5	character
-demonic marrow ferrolite	မာရ်ခြင်ဆီ သံမဏိ		668	5	term
-Demonic Bone Rod	မာရ်အရိုး တုတ်တံ		668	5	treasure
+demonic marrow ferrolite	မိစ္ဆာခြင်ဆီ သံမဏိ		668	5	term
+Demonic Bone Rod	မိစ္ဆာအရိုး တုတ်တံ		668	5	treasure
 Wind Thunder Fan	လေမိုးကြိုး ယပ်တောင်		668	5	treasure
 Xiaoyao Bipolar Rod	ရှောင်ယောင် ဝင်ရိုးနှစ်ခွ တုတ်တံ		668	5	treasure
 huayuan pill	ဟွာယွမ် ဆေးလုံး		668	5	pill
