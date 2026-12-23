@@ -108,7 +108,7 @@ Demon Abyss Tower	မာရ်ချောက်နက် မျှော်စ�
 Demon Cultivation	မိစ္ဆာကျင့်စဉ်	妖修	-	-	path/wiki
 Demon Destroy Whip	မာရ်ဖျက် ကြာပွတ်		1308	6	treasure
 Demon Emperor	မာရ်ဧကရာဇ်		278	3	title
-Demon Flying Skull	မာရ်ပျံဦးခေါင်းခွံ		359	1	companion/variant
+Demon Flying Skull	မာရ်ဦးခေါင်းခွံပျံ		359	1	companion/variant
 Demon Mystic Sect	မာရ်နက်နဲဂိုဏ်း		541	4	sect
 demon race	မာရ်မျိုးနွယ်		1226	6	being
 Demon Subduing Chain	မာရ်နှိမ် သံကြိုး		87	1	treasure
@@ -170,7 +170,7 @@ Firestorm Way	မီးမုန်တိုင်းလမ်းဂိုဏ်
 First Yuan Heavy Water	မူလယွမ် ရေလေး		208	2	treasure
 Fissure Eagle Race	အက်ကွဲလင်းယုန်မျိုးနွယ်		962	5	race
 Five Spirits Sect	ဝိညာဉ်ငါးပါးဂိုဏ်း		439	4	organisation
-Flying Head	ပျံဦးခေါင်း		98	1	companion
+Flying Head	ဦးခေါင်းပျံ		98	1	companion
 formation	မှော်အစီအရင်		1	1	grade/variant
 four ancient sects	ရှေးဟောင်းဂိုဏ်းကြီး လေးဂိုဏ်း		463	4	sect
 Fusion Sect	ပေါင်းစည်းဂိုဏ်း		111	1	sect
@@ -1067,7 +1067,7 @@ Zhen Er	ကျန့်အာ		101	1	character
 Illusion Dispelling Glyph	မာယာပယ်ဖျောက် အင်းသင်္ကေတ		101	1	treasure
 Illusion Dispelling Light Shroud	မာယာပယ်ဖျောက် အလင်းကာ		102	1	technique
 Miasmic Thunder	အဆိပ်ငွေ့မိုးကြိုး		102	1	technique
-Demonic Flying Head	မာရ်ပျံဦးခေါင်း		102	1	creature
+Demonic Flying Head	မာရ်ဦးခေါင်းပျံ		102	1	creature
 Suppressing Devil Chain	မာရ်နှိမ်နင်းသံကြိုး		102	1	treasure
 Enslaving Devil Technique	မာရ်ကျွန်ပြုကျင့်စဉ်		102	1	technique
 Black Spirit Inscription	ဝိညာဉ်နက်သင်္ကေတ		102	1	technique
@@ -1389,7 +1389,7 @@ Heavy Water Pearl	ရေလေးပုလဲ		236	2	treasure
 Glazed Wom	ကြွေရောင်ပိုးကောင်		236	2	creature
 Fan Bai Zi	ဖန်ပိုင်ကျစ်		238	2	character/variant
 Black Crow Pill	ကျီးနက်ဆေးလုံး		240	2	pill
-Flying Skull	ပျံဦးခေါင်း		240	2	companion/variant
+Flying Skull	ဦးခေါင်းပျံ		240	2	companion/variant
 Bai Fan Zi	ပိုင်ဖန်ကျစ်		241	3	character
 Ten Thousand Barbarian mountain range	လူရိုင်းသောင်းချီတောင်တန်း		241	3	place
 Green Moon Sword	စိမ်းပြာလ ဓား		241	3	treasure/variant
@@ -1578,7 +1578,7 @@ Seven-color Seal Chains	ခုနစ်ရောင် ချိတ်ပိတ�
 Embryo of the Plough Sword	ထိုက်ကန်း ဓားသန္ဓေ		321	3	method/variant
 Giant Hand	ဧရာမလက်ကြီး		321	3	term
 Jiaolong Spirit Armor	ကျောင်းလုံ ဝိညာဉ်ချပ်ဝတ်		322	3	technique
-Villain’s Flying Skull	ပျံဦးခေါင်း		323	3	companion/variant
+Villain’s Flying Skull	ဦးခေါင်းပျံ		323	3	companion/variant
 Submerge Seal	နစ်မြုပ်တံဆိပ်		324	3	technique
 Dragon and Tiger Hell Tricks	နဂါးကျား ငရဲထောင်ကျင့်စဉ်		325	3	method/variant
 Heavy Water Drops	ရေလေးစက်		325	3	treasure/variant
