@@ -434,6 +434,7 @@
 | **Heavenly Thunder Spell** | **ကောင်းကင်မိုးကြိုးမန္တန်** | 643 |  |
 | **Starlight Magnetic Refine Method** / *wiki:* Starlight Magnetic Refining Technique | **ကြယ်အလင်းသံလိုက် သန့်စင်နည်း** | 651 |  |
 | **Sword Maru** | **ဓားလုံး** | 654 | ဓားကို လုံးဝိုင်းအဖြစ် မွေးမြူထားခြင်း။ |
+| **Void Sword Maru** | **လေဟာနယ် ဓားလုံး** | 1070 | ချိပ်ပိတ်ထားသော အစွမ်းထက် ဓားလုံး။ |
 | **Che Huan Totem** / *wiki:* Great Ox Constellation Totem | **ချဲဟွမ်း တိုတမ်** | 688 | Liu Ming ၏ ဘယ်ပခုံးပေါ်ရှိ တိုတမ် — ကျင့်စဉ်အဆင့်နှင့် အော်ရာကို ဖုံးကွယ်ပေးသည် (Ch. 688)။ |
 | **Ninth Heaven Divine Thunder** | **ကိုးထပ်ကောင်းကင် နတ်မိုးကြိုး** | 732 |  |
 | **Hell Soul Search** | **ငရဲဝိညာဉ်ရှာဖွေခြင်း** | 845 |  |
