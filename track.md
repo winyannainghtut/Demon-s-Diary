@@ -4,7 +4,7 @@ Last updated: 2026-12-25 (UTC)
 
 ## Progress Summary
 - **Total English chapters available:** 1,552 (`eng/0001-0100/0001.md` – `eng/1501-1600/1552.md`)
-- **Burmese translated chapters:** 1170 / 1552 (75.4%)
+- **Burmese translated chapters:** 1171 / 1552 (75.5%)
 - **Status:** IN PROGRESS
 
 ## File Layout
