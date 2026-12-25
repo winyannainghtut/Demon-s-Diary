@@ -4,7 +4,7 @@ Last updated: 2026-12-25 (UTC)
 
 ## Progress Summary
 - **Total English chapters available:** 1,552 (`eng/0001-0100/0001.md` – `eng/1501-1600/1552.md`)
-- **Burmese translated chapters:** 1150 / 1552 (74.1%)
+- **Burmese translated chapters:** 1151 / 1552 (74.2%)
 - **Status:** IN PROGRESS
 
 ## File Layout
@@ -40,7 +40,7 @@ Last updated: 2026-12-25 (UTC)
 - **Batch 23 — Chapters 1101–1150** (`eng/1101-1200/1101.md` – `1150.md`): DONE
 
 ## Upcoming Batch Queue
-- **Batch 24 — Chapters 1151–1200** (`eng/1101-1200/1151.md` – `1200.md`): PENDING
+- **Batch 24 — Chapters 1151–1200** (`eng/1101-1200/1151.md` – `1200.md`): IN PROGRESS
 - **Batch 25 — Chapters 1201–1250** (`eng/1201-1300/1201.md` – `1250.md`): PENDING
 - **Batch 26 — Chapters 1251–1300** (`eng/1201-1300/1251.md` – `1300.md`): PENDING
 - **Batch 27 — Chapters 1301–1350** (`eng/1301-1400/1301.md` – `1350.md`): PENDING
