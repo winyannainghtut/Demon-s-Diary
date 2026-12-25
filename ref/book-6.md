@@ -71,6 +71,8 @@
 | **Illusive Demonic Domain** | **မာယာမိစ္ဆာ နယ်ပယ်** | 1277 |  |
 | **Heavenly Illusive Technique** | **ကောင်းကင်မာယာကျင့်စဉ်** | 1283 |  |
 | **Moon Destruction Sword Aura Slash** / *wiki:* Moon Destruction Aura Slash | **လဖျက် ဓားရောင်ခုတ်** | 1417 |  |
+| **Blood River Scripture** / Blood River Sutra | **သွေးမြစ်ကျမ်းစာ** | 1178 | သွေးဘိုးဘေး၏ ကျင့်စဉ်ကျမ်းစာ။ |
+| **Blood Spirit Technique** | **သွေးဝိညာဉ်ကျင့်စဉ်** | 1178 | သွေးအနှစ်ကို လောင်ကျွမ်းစေ၍ ခန္ဓာကိုယ်ခွန်အား ၃၀% တိုးမြှင့်ပေးသော တားမြစ်ကျင့်စဉ်။ |
 
 ## Treasures, Items & Pills (ရတနာ၊ ပစ္စည်းနှင့် ဆေးလုံးများ)
 | English (eng) | Burmese (Fixed) | Ch. | Note |
