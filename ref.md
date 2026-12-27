@@ -209,6 +209,8 @@
 | **personal disciple** |  | **ကိုယ်ပိုင်တပည့်** |  |
 | **core disciple** |  | **အဓိကတပည့်** |  |
 | **esoteric disciple** |  | **လျှို့ဝှက်တပည့်** | ထိုက်ချင်းဂိုဏ်း၏ အမြင့်ဆုံး တပည့်အဆင့်။ |
+| **Marquis** | 侯 | **နယ်စား** | Third Marquis = တတိယ နယ်စား။ အသံလှယ် `မာကွစ်` မသုံးရ။ Demon Marquis = မိစ္ဆာနယ်စား။ |
+| **Marquis X** |  | **X နယ်စား** | ဥပမာ Marquis Liu = လျို နယ်စား။ |
 
 ## 4.1 How Others Address Liu Ming (Liu Ming ကို ခေါ်ပုံ)
 | English (eng) | **Burmese (Fixed)** | Speaker / Note |
