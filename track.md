@@ -4,8 +4,8 @@ Last updated: 2026-12-27 (UTC)
 
 ## Progress Summary
 - **Total English chapters available:** 1,552 (`eng/0001-0100/0001.md` – `eng/1501-1600/1552.md`)
-- **Burmese translated chapters:** 1551 / 1552 (99.9%)
-- **Status:** IN PROGRESS
+- **Burmese translated chapters:** 1552 / 1552 (100.0%)
+- **Status:** COMPLETE
 
 ## File Layout
 - English source: `eng/<group>/<NNNN>.md` — groups of 100 (`0001-0100/`, `0101-0200/`, … `1501-1600/`).
@@ -46,9 +46,10 @@ Last updated: 2026-12-27 (UTC)
 - **Batch 29 — Chapters 1401–1450** (`eng/1401-1500/1401.md` – `1450.md`): DONE
 - **Batch 30 — Chapters 1451–1500** (`eng/1401-1500/1451.md` – `1500.md`): DONE
 - **Batch 31 — Chapters 1501–1550** (`eng/1501-1600/1501.md` – `1550.md`): DONE
+- **Batch 32 — Chapters 1551–1552** (`eng/1501-1600/1551.md` – `1552.md`): DONE
 
 ## Upcoming Batch Queue
-- **Batch 32 — Chapters 1551–1552** (`eng/1501-1600/1551.md` – `1552.md`): IN PROGRESS
+- None (all batches done).
 
 ## Notes
 - **1323 / 1324:** the original has no `第1324章` (Qidian numbers two chapters `1323`). The English
