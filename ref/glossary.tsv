@@ -168,7 +168,7 @@ Feng Chan	ဖုန်းချန်		88	1	character
 Feng Zhan	ဖုန်းကျန်		439	4	character
 Fireball Technique	မီးလုံးမန္တန်		41	1	technique
 Firestorm Way	မီးမုန်တိုင်းလမ်းဂိုဏ်း		7	1	sect
-First Yuan Heavy Water	မူလယွမ် ရေလေး		208	2	treasure
+First Yuan Heavy Water	First Yuan Heavy Water		208	2	treasure
 Fissure Eagle Race	အက်ကွဲလင်းယုန်မျိုးနွယ်		962	5	race
 Five Spirits Sect	ဝိညာဉ်ငါးပါးဂိုဏ်း		439	4	organisation
 Flying Head	ဦးခေါင်းပျံ		98	1	companion
@@ -237,8 +237,8 @@ Heavenly Palace	ကောင်းကင်နန်းတော်		-	5	sect/wi
 Heavenly Punishment	ကောင်းကင်ဒဏ်ခတ်		1487	7	treasure
 Heavenly Thunder Spell	ကောင်းကင်မိုးကြိုးမန္တန်		643	5	technique
 Heavenly Tribulation	ကောင်းကင်ဘေးဒဏ်		1498	3	term/variant
-Heavy Water Bead	ရေလေးစက်		250	2	treasure/variant
-Heavy Water Droplet	ရေလေးစက်		443	2	treasure/variant
+Heavy Water Bead	Heavy Water Bead		250	2	treasure/variant
+Heavy Water Droplet	Heavy Water Droplet		443	2	treasure/variant
 Hell Bone Secret	ငရဲအရိုးကျင့်စဉ်		515	1	method/variant
 Hell Prison	ငရဲထောင်		360	3	method
 Hell River	ငရဲမြစ်		1073	5	place
@@ -1385,12 +1385,12 @@ Master Chu	ချူ ဆရာသခင်		235	2	character
 Shopkeeper Meng	မုန် ဆိုင်ရှင်		235	2	character
 Guyin Aura Qi	ကူယင် အော်ရာငွေ့		235	2	term
 Glazed Magma Metal	ကြွေရောင် ချော်ရည်သတ္တု		236	2	treasure
-Second Yuan Heavy Water	ဒုတိယယွမ် ရေလေး		236	2	treasure
-Third Yuan Heavy Water	တတိယယွမ် ရေလေး		236	2	treasure
+Second Yuan Heavy Water	Second Yuan Heavy Water		236	2	treasure
+Third Yuan Heavy Water	Third Yuan Heavy Water		236	2	treasure
 Guo brothers	ကောညီအစ်ကို		236	2	character
 Bloodsucking Crossbow	သွေးစုပ်ဒူးလေး		236	2	treasure
 Exploding Needles	ပေါက်ကွဲအပ်		236	2	treasure
-Heavy Water Pearl	ရေလေးပုလဲ		236	2	treasure
+Heavy Water Pearl	Heavy Water Pearl		236	2	treasure
 Glazed Wom	ကြွေရောင်ပိုးကောင်		236	2	creature
 Fan Bai Zi	ဖန်ပိုင်ကျစ်		238	2	character/variant
 Black Crow Pill	ကျီးနက်ဆေးလုံး		240	2	pill
@@ -1586,7 +1586,7 @@ Jiaolong Spirit Armor	ကျောင်းလုံ ဝိညာဉ်ချပ
 Villain’s Flying Skull	ဦးခေါင်းပျံ		323	3	companion/variant
 Submerge Seal	နစ်မြုပ်တံဆိပ်		324	3	technique
 Dragon and Tiger Hell Tricks	နဂါးကျား ငရဲထောင်ကျင့်စဉ်		325	3	method/variant
-Heavy Water Drops	ရေလေးစက်		325	3	treasure/variant
+Heavy Water Drops	Heavy Water Drops		325	3	treasure/variant
 Ghost Dancer	တစ္ဆေအက		325	3	faction
 Secret Hill	လျှို့ဝှက်တောင်		325	3	faction
 Three True and Six Disciples	သစ္စာသုံးပါးနှင့် တပည့်ခြောက်ဦး		325	3	term
@@ -2798,7 +2798,7 @@ Hell Prison Serene King	ငရဲထောင် ငြိမ်သက်ဘု�
 Cold Flame Marrow Jade	အအေးမီးလျှံ ခြင်ဆီကျောက်စိမ်း		1086	5	term
 ghost hell herb	တစ္ဆေငရဲဆေးပင်		1086	5	term
 mystic blood crystal	နက်နဲသွေးပုံဆောင်ခဲ		1086	5	term
-hell river heavy water	ငရဲမြစ် ရေလေး		1086	5	term
+hell river heavy water	hell river heavy water		1086	5	term
 Shi Ku	ရှစ်ခူ		1087	5	character
 Jian Wu	ကျန့်ဝူ		1087	5	character
 Huo Hu	ဟော့ဟူ		1087	5	character

@@ -356,8 +356,8 @@
 |:---|:---|:---|:---|
 | Golden Fallen Sand | **ရွှေကျသဲ** | 359 | 37 |
 | Xin Yuan | **ရှင်ယွမ်** | 397 | 30 |
-| First Yuan Heavy Water | **မူလယွမ် ရေလေး** | 208 | 18 |
-| Heavy Water Droplet / Heavy Water Bead | **ရေလေးစက်** | 443 |  |
+| First Yuan Heavy Water | **First Yuan Heavy Water** | 208 | 18 |
+| Heavy Water Droplet / Heavy Water Bead | **Heavy Water Droplet** | 443 |  |
 | Nine Skulls Shield | **ဦးခေါင်းခွံကိုးလုံး ဒိုင်း** | 349 | 17 |
 | Round Sky Stele / Celestial Tablet | **ကောင်းကင်ကျောက်ပြား** | 322 | 14 |
 | Siren King | **ပင်လယ်မိစ္ဆာဘုရင်** | 337 | 14 |

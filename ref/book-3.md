@@ -363,8 +363,8 @@
 | Gui Ru Quan / Gui Ruquan | **ကွေ့ရူချွမ်** | 31 | 11 |
 | Leng Yue | **လန်ယွဲ့** | 38 | 11 |
 | Yang Qian | **ယန်ချန်** | 85 | 10 |
-| First Yuan Heavy Water | **မူလယွမ် ရေလေး** | 208 | 8 |
-| Heavy Water Droplet / Heavy Water Bead | **ရေလေးစက်** | 443 |  |
+| First Yuan Heavy Water | **First Yuan Heavy Water** | 208 | 8 |
+| Heavy Water Droplet / Heavy Water Bead | **Heavy Water Droplet** | 443 |  |
 | Xuanjing | **ရွှမ်ကျင်း** | 158 | 8 |
 | Nine Infant Mountain / Nine Infants Mountain | **ကလေးကိုးဦးတောင်** | 25 | 7 |
 | Pure Aura Qi / Pure Aura / Earthly Aura Qi | **သန့်စင်အော်ရာငွေ့** | 152 | 7 |
