@@ -41,7 +41,7 @@ The Burmese rendering of a name is **identical** in `ref.md`, the book files and
    - Burmese digits (၀၁၂၃၄၅၆၇၈၉) in the Burmese part, Arabic digits in the English part.
    - **English Title** = the eng title exactly as written. Normalise only the prefix: drop a leading `Book N-`, and turn `Chapter N:` / `Chapter N -` / `Chapter N ` into `Chapter N - `.
    - **Chinese title:** eng carries no Chinese chapter titles and none are confirmed, so **omit ` / <Chinese Title>`**. Never guess one.
-   - **Untitled chapters (282, 287–301):** do not invent a title. Write `# အခန်း ၂၈၇ (Chapter 287)`.
+   - **Editor-supplied titles (282, 287–301):** the English source had no title; these chapters carry invented titles in the files. Keep them exactly as they are; only write `# အခန်း NNN (Chapter NNN)` for a chapter that has no title.
    - Examples:
      - `# Chapter 1 Escapee from Savage Island` → `# အခန်း ၁ - လူရိုင်းကျွန်းမှ ထွက်ပြေးသူ (Chapter 1 - Escapee from Savage Island)`
      - `# Book 2- Chapter 153: Pure Aura Qi` → `# အခန်း ၁၅၃ - သန့်စင်အော်ရာငွေ့ (Chapter 153 - Pure Aura Qi)`
@@ -118,7 +118,7 @@ The Burmese rendering of a name is **identical** in `ref.md`, the book files and
 ## 7. Quality Checklist (before saving)
 - [ ] Path is `burmese/<same group>/<same NNNN>.md`.
 - [ ] Frontmatter identical to eng: `diff <(head -8 eng/G/N.md) <(head -8 burmese/G/N.md)` prints nothing.
-- [ ] Exactly **one** `# ` heading, on line 9, in the §3 format; no Chinese title; no invented title for 282 / 287–301.
+- [ ] Exactly **one** `# ` heading, on line 9, in the §3 format; no Chinese title; 282 and 287–301 keep their editor-supplied titles.
 - [ ] **Completeness:** no paragraph, dialogue, thought, number or list missing, summarised or merged. Non-empty line counts match: `grep -c . eng/G/N.md burmese/G/N.md` (allow ±1–2 only where §3 says a line stays as is or is skipped, e.g. Ch. 1303–1305).
 - [ ] Every name and term uses the **fixed Burmese** from the glossary files; translator variants unified.
 - [ ] 魔 / 妖 / 鬼 → မိစ္ဆာ / မိစ္ဆာ / တစ္ဆေ applied correctly. 魔 default = မိစ္ဆာ; exceptions စိတ်မာရ် (心魔), မာရ်နတ် (魔神), ကောင်းကင်မာရ်နတ် (天魔), transliterated names (ယွမ်မော်) left untouched; 魔帝 = မိစ္ဆာဧကရာဇ်; 妖兽/Demonic Beast = မိစ္ဆာသားရဲ; other 妖 = မိစ္ဆာ, or မိစ္ဆာသားရဲ when contrasting with 魔 in the same sentence.
